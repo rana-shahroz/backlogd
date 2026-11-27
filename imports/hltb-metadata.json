@@ -1,0 +1,2062 @@
+{
+  "library-ace-attorney-investigations-collection": {
+    "hltb": {
+      "main": 48.2,
+      "extra": 51.9,
+      "complete": 61.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/152373",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Ace Attorney Investigations Collection"
+  },
+  "library-alan-wake": {
+    "hltb": {
+      "main": 11.2,
+      "extra": 14.4,
+      "complete": 27.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/319",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Alan Wake"
+  },
+  "library-the-alters": {
+    "hltb": {
+      "main": 19.8,
+      "extra": 25.2,
+      "complete": 50.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/109255",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Alters"
+  },
+  "library-assassin-s-creed-iii-remastered": {
+    "hltb": {
+      "main": 14.7,
+      "extra": 30.4,
+      "complete": 57.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65940",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Assassin's Creed III: Remastered"
+  },
+  "library-assassin-s-creed-odyssey": {
+    "hltb": {
+      "main": 45.7,
+      "extra": 85.6,
+      "complete": 145.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57503",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Assassin's Creed Odyssey"
+  },
+  "library-assassin-s-creed-valhalla": {
+    "hltb": {
+      "main": 61.4,
+      "extra": 99.6,
+      "complete": 153.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/77729",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Assassin's Creed Valhalla"
+  },
+  "library-atomic-heart": {
+    "hltb": {
+      "main": 16.2,
+      "extra": 25.2,
+      "complete": 37.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/56297",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Atomic Heart"
+  },
+  "library-balatro": {
+    "hltb": {
+      "main": 7.8,
+      "extra": 46.3,
+      "complete": 250.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/132112",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Balatro"
+  },
+  "library-black-myth-wukong": {
+    "hltb": {
+      "main": 37.7,
+      "extra": 48.3,
+      "complete": 67.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/82089",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Black Myth: Wukong"
+  },
+  "library-cities-skylines-ii": {
+    "hltb": {
+      "main": 28.3,
+      "extra": 53.0,
+      "complete": 101.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/125076",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Cities: Skylines II"
+  },
+  "library-citizen-sleeper": {
+    "hltb": {
+      "main": 6.9,
+      "extra": 10.5,
+      "complete": 13.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/94117",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Citizen Sleeper"
+  },
+  "library-citizen-sleeper-2-starward-vector": {
+    "hltb": {
+      "main": 9.9,
+      "extra": 14.8,
+      "complete": 17.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/130017",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Citizen Sleeper 2: Starward Vector"
+  },
+  "library-danganronpa-another-episode-ultra-despair-girls": {
+    "hltb": {
+      "main": 16.3,
+      "extra": 19.5,
+      "complete": 25.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/29671",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Danganronpa Another Episode: Ultra Despair Girls"
+  },
+  "library-danganronpa-s-ultimate-summer-camp": {
+    "hltb": {
+      "main": 24.0,
+      "extra": 30.2,
+      "complete": 95.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/94166",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Danganronpa S: Ultimate Summer Camp"
+  },
+  "library-danganronpa-v3-killing-harmony": {
+    "hltb": {
+      "main": 39.4,
+      "extra": 52.4,
+      "complete": 98.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/44389",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Danganronpa V3: Killing Harmony"
+  },
+  "library-dark-souls-iii": {
+    "hltb": {
+      "main": 31.2,
+      "extra": 48.4,
+      "complete": 100.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/26803",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dark Souls III"
+  },
+  "library-dave-the-diver": {
+    "hltb": {
+      "main": 25.1,
+      "extra": 34.1,
+      "complete": 51.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/115577",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dave The Diver"
+  },
+  "library-days-gone": {
+    "hltb": {
+      "main": 36.6,
+      "extra": 50.6,
+      "complete": 65.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/38003",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Days Gone"
+  },
+  "library-deus-ex-mankind-divided": {
+    "hltb": {
+      "main": 16.1,
+      "extra": 31.1,
+      "complete": 52.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/25434",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Deus Ex: Mankind Divided"
+  },
+  "library-devil-may-cry-5": {
+    "hltb": {
+      "main": 11.1,
+      "extra": 16.9,
+      "complete": 78.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57514",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Devil May Cry 5"
+  },
+  "library-diablo-iv": {
+    "hltb": {
+      "main": 25.8,
+      "extra": 49.1,
+      "complete": 191.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/71960",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Diablo IV"
+  },
+  "library-divinity-original-sin-enhanced-edition": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/43538",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "divinity original sin enhanced edition"
+  },
+  "library-divinity-original-sin-2-definitive-edition": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/61316",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Divinity: Original Sin II - Definitive Edition"
+  },
+  "library-dragon-age-the-veilguard": {
+    "hltb": {
+      "main": 28.9,
+      "extra": 62.1,
+      "complete": 78.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/82090",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dragon Age: The Veilguard"
+  },
+  "library-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
+    "hltb": {
+      "main": 57.7,
+      "extra": 89.7,
+      "complete": 129.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/69743",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition"
+  },
+  "library-dragon-s-dogma-2": {
+    "hltb": {
+      "main": 31.6,
+      "extra": 57.0,
+      "complete": 93.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/109526",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dragon's Dogma II"
+  },
+  "library-dredge": {
+    "hltb": {
+      "main": 9.7,
+      "extra": 12.9,
+      "complete": 20.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/94128",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dredge"
+  },
+  "library-dying-light": {
+    "hltb": {
+      "main": 18.2,
+      "extra": 36.7,
+      "complete": 64.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/21252",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dying Light"
+  },
+  "library-elden-ring": {
+    "hltb": {
+      "main": 60.1,
+      "extra": 101.4,
+      "complete": 136.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/68151",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Elden Ring"
+  },
+  "library-elden-ring-nightreign": {
+    "hltb": {
+      "main": 28.5,
+      "extra": 41.1,
+      "complete": 68.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/160589",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Elden Ring: Nightreign"
+  },
+  "library-the-elder-scrolls-iv-oblivion-remastered": {
+    "hltb": {
+      "main": 18.0,
+      "extra": 52.3,
+      "complete": 94.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/166969",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Elder Scrolls IV: Oblivion Remastered"
+  },
+  "library-the-elder-scrolls-online": {
+    "hltb": {
+      "main": 47.9,
+      "extra": 209.3,
+      "complete": 605.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/17596",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Elder Scrolls Online"
+  },
+  "library-the-elder-scrolls-v-skyrim-special-edition": {
+    "hltb": {
+      "main": 25.9,
+      "extra": 110.6,
+      "complete": 203.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/14996",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Elder Scrolls V: Skyrim - Special Edition"
+  },
+  "library-enshrouded": {
+    "hltb": {
+      "main": 30.0,
+      "extra": 66.6,
+      "complete": 102.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/128121",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Enshrouded"
+  },
+  "library-fallout-4": {
+    "hltb": {
+      "main": 27.8,
+      "extra": 83.2,
+      "complete": 160.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/26729",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Fallout 4"
+  },
+  "library-fallout-76": {
+    "hltb": {
+      "main": 36.6,
+      "extra": 118.1,
+      "complete": 317.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57416",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Fallout 76"
+  },
+  "library-fate-stay-night-remastered": {
+    "hltb": {
+      "main": 58.7,
+      "extra": 78.7,
+      "complete": 103.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/3416",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Fate/stay night"
+  },
+  "library-final-fantasy-vii-rebirth": {
+    "hltb": {
+      "main": 48.4,
+      "extra": 91.4,
+      "complete": 160.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/109434",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy VII Rebirth"
+  },
+  "library-final-fantasy-vii-remake-intergrade": {
+    "hltb": {
+      "main": 32.3,
+      "extra": 41.1,
+      "complete": 85.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57686",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy VII Remake"
+  },
+  "library-final-fantasy-xv-windows-edition": {
+    "hltb": {
+      "main": 27.5,
+      "extra": 56.6,
+      "complete": 116.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/53305",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy XV: Royal Edition"
+  },
+  "library-final-fantasy-x-x-2-hd-remaster": {
+    "hltb": {
+      "main": 50.4,
+      "extra": 79.8,
+      "complete": 162.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/16449",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy X/X-2 HD Remaster"
+  },
+  "library-the-first-berserker-khazan": {
+    "hltb": {
+      "main": 32.8,
+      "extra": 46.7,
+      "complete": 57.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/141849",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The First Berserker: Khazan"
+  },
+  "library-frostpunk-2": {
+    "hltb": {
+      "main": 11.5,
+      "extra": 21.4,
+      "complete": 54.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/96821",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Frostpunk 2"
+  },
+  "library-ghost-of-tsushima-director-s-cut": {
+    "hltb": {
+      "main": 25.2,
+      "extra": 46.3,
+      "complete": 62.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/51225",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Ghost of Tsushima"
+  },
+  "library-god-of-war": {
+    "hltb": {
+      "main": 20.6,
+      "extra": 32.9,
+      "complete": 51.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/38050",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "God of War"
+  },
+  "library-god-of-war-ragnarok": {
+    "hltb": {
+      "main": 26.6,
+      "extra": 40.7,
+      "complete": 55.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/83146",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "God of War: Ragnar\u00f6k"
+  },
+  "library-grim-dawn": {
+    "hltb": {
+      "main": 21.7,
+      "extra": 49.5,
+      "complete": 244.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/11847",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Grim Dawn"
+  },
+  "library-hades": {
+    "hltb": {
+      "main": 23.6,
+      "extra": 48.7,
+      "complete": 95.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/62941",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hades"
+  },
+  "library-hades-ii": {
+    "hltb": {
+      "main": 32.0,
+      "extra": 53.9,
+      "complete": 105.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/118218",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hades II"
+  },
+  "library-hi-fi-rush": {
+    "hltb": {
+      "main": 11.2,
+      "extra": 14.1,
+      "complete": 60.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/122891",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hi-Fi Rush"
+  },
+  "library-higurashi-when-they-cry-hou-ch-1-onikakushi": {
+    "hltb": {
+      "main": 10.4,
+      "extra": 12.5,
+      "complete": 13.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/26829",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Higurashi When They Cry - Chapter 1: Onikakushi"
+  },
+  "library-hogwarts-legacy": {
+    "hltb": {
+      "main": 26.7,
+      "extra": 45.3,
+      "complete": 72.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/83145",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hogwarts Legacy"
+  },
+  "library-hollow-knight": {
+    "hltb": {
+      "main": 27.0,
+      "extra": 41.6,
+      "complete": 65.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/26286",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hollow Knight"
+  },
+  "library-hollow-knight-silksong": {
+    "hltb": {
+      "main": 28.2,
+      "extra": 47.4,
+      "complete": 65.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65945",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Hollow Knight: Silksong"
+  },
+  "library-horizon-zero-dawn-complete-edition": {
+    "hltb": {
+      "main": 28.9,
+      "extra": 52.2,
+      "complete": 75.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/53247",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Horizon Zero Dawn - Complete Edition"
+  },
+  "library-the-hundred-line-last-defense-academy": {
+    "hltb": {
+      "main": 35.5,
+      "extra": 79.1,
+      "complete": 165.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/152379",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Hundred Line: Last Defense Academy"
+  },
+  "library-indiana-jones-and-the-great-circle": {
+    "hltb": {
+      "main": 16.2,
+      "extra": 25.9,
+      "complete": 39.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/144234",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Indiana Jones and the Great Circle"
+  },
+  "library-katawa-shoujo": {
+    "hltb": {
+      "main": 8.0,
+      "extra": 25.4,
+      "complete": 37.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/4943",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Katawa Shoujo"
+  },
+  "library-kingdom-come-deliverance-ii": {
+    "hltb": {
+      "main": 55.6,
+      "extra": 101.2,
+      "complete": 148.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/148973",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Kingdom Come: Deliverance II"
+  },
+  "library-konosuba-god-s-blessing-on-this-wonderful-world-love-for-these-clothes-of-desire": {
+    "hltb": {
+      "main": 8.1,
+      "extra": 20.2,
+      "complete": 46.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/130075",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Konosuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!"
+  },
+  "library-the-legend-of-heroes-trails-from-zero": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/76722",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails from Zero"
+  },
+  "library-trails-in-the-sky-1st-chapter": {
+    "hltb": {
+      "main": 40.7,
+      "extra": 58.0,
+      "complete": 74.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/156025",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Trails in the Sky 1st Chapter"
+  },
+  "library-the-legend-of-heroes-trails-into-reverie": {
+    "hltb": {
+      "main": 43.6,
+      "extra": 86.4,
+      "complete": 117.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/82480",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails into Reverie"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-ii": {
+    "hltb": {
+      "main": 46.2,
+      "extra": 70.8,
+      "complete": 101.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/23196",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel II"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iii": {
+    "hltb": {
+      "main": 60.2,
+      "extra": 97.1,
+      "complete": 122.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/55663",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel III"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iv": {
+    "hltb": {
+      "main": 60.8,
+      "extra": 103.1,
+      "complete": 137.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/69471",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel IV"
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak": {
+    "hltb": {
+      "main": 56.5,
+      "extra": 88.2,
+      "complete": 110.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/94547",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails through Daybreak"
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak-ii": {
+    "hltb": {
+      "main": 45.3,
+      "extra": 73.4,
+      "complete": 94.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/115699",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails through Daybreak II"
+  },
+  "library-the-legend-of-heroes-trails-to-azure": {
+    "hltb": {
+      "main": 43.0,
+      "extra": 67.5,
+      "complete": 100.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/10598",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Heroes: Trails to Azure"
+  },
+  "library-lies-of-p": {
+    "hltb": {
+      "main": 28.4,
+      "extra": 36.3,
+      "complete": 58.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/92418",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Lies of P"
+  },
+  "library-life-is-strange-2": {
+    "hltb": {
+      "main": 16.1,
+      "extra": 18.1,
+      "complete": 19.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57795",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Life Is Strange 2"
+  },
+  "library-life-is-strange-before-the-storm-remastered": {
+    "hltb": {
+      "main": 10.0,
+      "extra": 11.6,
+      "complete": 13.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/46418",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Life Is Strange: Before the Storm"
+  },
+  "library-life-is-strange-double-exposure": {
+    "hltb": {
+      "main": 11.1,
+      "extra": 14.4,
+      "complete": 20.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/152014",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Life Is Strange: Double Exposure"
+  },
+  "library-life-is-strange-remastered": {
+    "hltb": {
+      "main": 14.1,
+      "extra": 16.4,
+      "complete": 18.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/21702",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Life Is Strange"
+  },
+  "library-like-a-dragon-infinite-wealth": {
+    "hltb": {
+      "main": 57.0,
+      "extra": 84.0,
+      "complete": 118.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/113583",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Like a Dragon: Infinite Wealth"
+  },
+  "library-mafia-definitive-edition": {
+    "hltb": {
+      "main": 10.6,
+      "extra": 13.2,
+      "complete": 24.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/78135",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mafia: Definitive Edition"
+  },
+  "library-mafia-ii-definitive-edition": {
+    "hltb": {
+      "main": 11.3,
+      "extra": 15.6,
+      "complete": 36.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/78142",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mafia II: Definitive Edition"
+  },
+  "library-mafia-the-old-country": {
+    "hltb": {
+      "main": 12.2,
+      "extra": 14.8,
+      "complete": 24.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/155658",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mafia: The Old Country"
+  },
+  "library-magical-girl-witch-trials": {
+    "hltb": {
+      "main": 27.6,
+      "extra": 32.6,
+      "complete": 42.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/172053",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mahou Shoujo no Majo Saiban"
+  },
+  "library-mandate-of-heaven": {
+    "hltb": {
+      "main": null,
+      "extra": 9.2,
+      "complete": 16.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/177506",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mandate of Heaven"
+  },
+  "library-manor-lords": {
+    "hltb": {
+      "main": 10.7,
+      "extra": 18.8,
+      "complete": 30.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/100045",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Manor Lords"
+  },
+  "library-mass-effect-legendary-edition": {
+    "hltb": {
+      "main": 61.4,
+      "extra": 101.8,
+      "complete": 138.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/84851",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mass Effect Legendary Edition"
+  },
+  "library-metaphor-refantazio": {
+    "hltb": {
+      "main": 65.5,
+      "extra": 88.4,
+      "complete": 109.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/129956",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Metaphor: ReFantazio"
+  },
+  "library-metro-2033-redux": {
+    "hltb": {
+      "main": 9.1,
+      "extra": 11.6,
+      "complete": 23.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/20737",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Metro 2033 Redux"
+  },
+  "library-middle-earth-shadow-of-war": {
+    "hltb": {
+      "main": 21.1,
+      "extra": 36.5,
+      "complete": 57.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/44022",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Middle-Earth: Shadow of War"
+  },
+  "library-missed-messages": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/68297",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "missed messages."
+  },
+  "library-monster-hunter-world": {
+    "hltb": {
+      "main": 46.6,
+      "extra": 115.7,
+      "complete": 432.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/52493",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Monster Hunter: World"
+  },
+  "library-mortal-kombat-1": {
+    "hltb": {
+      "main": 7.1,
+      "extra": 15.3,
+      "complete": 60.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/128891",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mortal Kombat 1"
+  },
+  "library-mount-blade-ii-bannerlord": {
+    "hltb": {
+      "main": 58.3,
+      "extra": 93.3,
+      "complete": 189.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/32401",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Mount & Blade II: Bannerlord"
+  },
+  "library-murders-on-the-yangtze-river": {
+    "hltb": {
+      "main": 14.5,
+      "extra": 17.6,
+      "complete": 18.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/144932",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Murders on the Yangtze River"
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-4": {
+    "hltb": {
+      "main": 9.0,
+      "extra": 20.0,
+      "complete": 39.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/34139",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Naruto Shippuden: Ultimate Ninja Storm 4"
+  },
+  "library-the-necromancer-s-tale": {
+    "hltb": {
+      "main": 29.9,
+      "extra": 30.0,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/143645",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Necromancer's Tale"
+  },
+  "library-no-man-s-sky": {
+    "hltb": {
+      "main": 32.5,
+      "extra": 76.7,
+      "complete": 155.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/20074",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "No Man's Sky"
+  },
+  "library-no-rest-for-the-wicked": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/141835",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "No Rest for the Wicked"
+  },
+  "library-nobunaga-s-ambition-sphere-of-influence": {
+    "hltb": {
+      "main": 33.8,
+      "extra": 72.1,
+      "complete": 1647.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/29866",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Nobunaga's Ambition: Sphere of Influence"
+  },
+  "library-outer-wilds": {
+    "hltb": {
+      "main": 17.1,
+      "extra": 22.8,
+      "complete": 29.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57527",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Outer Wilds"
+  },
+  "library-pacific-drive": {
+    "hltb": {
+      "main": 21.5,
+      "extra": 31.8,
+      "complete": 48.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/113597",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Pacific Drive"
+  },
+  "library-palworld": {
+    "hltb": {
+      "main": 66.0,
+      "extra": 106.1,
+      "complete": 129.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/102201",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Palworld"
+  },
+  "library-path-of-exile": {
+    "hltb": {
+      "main": 29.9,
+      "extra": 109.3,
+      "complete": 809.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/6938",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Path of Exile"
+  },
+  "library-pentiment": {
+    "hltb": {
+      "main": 14.8,
+      "extra": 19.2,
+      "complete": 24.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/109237",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Pentiment"
+  },
+  "library-persona-3-reload": {
+    "hltb": {
+      "main": 65.5,
+      "extra": 86.0,
+      "complete": 100.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/129805",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 3 Reload"
+  },
+  "library-persona-4-golden": {
+    "hltb": {
+      "main": 66.9,
+      "extra": 84.3,
+      "complete": 132.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/6974",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 4 Golden"
+  },
+  "library-persona-5-strikers": {
+    "hltb": {
+      "main": 35.2,
+      "extra": 45.9,
+      "complete": 70.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/72069",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 5 Strikers"
+  },
+  "library-persona-5-tactica": {
+    "hltb": {
+      "main": 24.1,
+      "extra": 30.5,
+      "complete": 39.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/129806",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 5 Tactica"
+  },
+  "library-persona-5-the-phantom-x": {
+    "hltb": {
+      "main": 50.9,
+      "extra": 143.7,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/130122",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 5: The Phantom X"
+  },
+  "library-phantom-blade-zero": {
+    "hltb": {
+      "main": 31.6,
+      "extra": 43.2,
+      "complete": 47.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/129235",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Phantom Blade Zero"
+  },
+  "library-pillars-of-eternity": {
+    "hltb": {
+      "main": 36.3,
+      "extra": 64.4,
+      "complete": 111.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/13434",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Pillars of Eternity"
+  },
+  "library-pillars-of-eternity-ii-deadfire": {
+    "hltb": {
+      "main": 41.7,
+      "extra": 65.9,
+      "complete": 98.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/44045",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Pillars of Eternity II: Deadfire"
+  },
+  "library-ready-or-not": {
+    "hltb": {
+      "main": 16.1,
+      "extra": 30.2,
+      "complete": 59.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/85975",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Ready or Not"
+  },
+  "library-remnant-ii": {
+    "hltb": {
+      "main": 18.3,
+      "extra": 29.3,
+      "complete": 81.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/118248",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Remnant II"
+  },
+  "library-resident-evil-village": {
+    "hltb": {
+      "main": 9.9,
+      "extra": 13.0,
+      "complete": 38.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/80038",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Resident Evil Village"
+  },
+  "library-re-zero-starting-life-in-another-world-the-prophecy-of-the-throne": {
+    "hltb": {
+      "main": 16.5,
+      "extra": 21.1,
+      "complete": 24.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/79530",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Re:ZERO - Starting Life in Another World: The Prophecy of the Throne"
+  },
+  "library-risk-of-rain-2": {
+    "hltb": {
+      "main": 11.0,
+      "extra": 44.4,
+      "complete": 149.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65967",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Risk of Rain 2"
+  },
+  "library-satisfactory": {
+    "hltb": {
+      "main": 111.3,
+      "extra": 147.9,
+      "complete": 219.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65835",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Satisfactory"
+  },
+  "library-shadow-tactics-blades-of-the-shogun": {
+    "hltb": {
+      "main": 24.9,
+      "extra": 30.5,
+      "complete": 56.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/38300",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Shadow Tactics: Blades of the Shogun"
+  },
+  "library-shadowrun-dragonfall-director-s-cut": {
+    "hltb": {
+      "main": 20.6,
+      "extra": 29.5,
+      "complete": 41.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/21118",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Shadowrun: Dragonfall - Director's Cut"
+  },
+  "library-shadowrun-returns": {
+    "hltb": {
+      "main": 11.6,
+      "extra": 14.4,
+      "complete": 17.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/8367",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Shadowrun Returns"
+  },
+  "library-the-shell-part-i-inferno": {
+    "hltb": {
+      "main": 17.4,
+      "extra": 25.0,
+      "complete": 31.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/132320",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Shell Part I: Inferno"
+  },
+  "library-the-shell-part-ii-purgatorio": {
+    "hltb": {
+      "main": 30.3,
+      "extra": 43.5,
+      "complete": 48.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/149000",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Shell Part II: Purgatorio"
+  },
+  "library-the-shell-part-iii-paradiso": {
+    "hltb": {
+      "main": 16.5,
+      "extra": 33.1,
+      "complete": 34.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/90548",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Shell Part III: Paradiso"
+  },
+  "library-sid-meier-s-civilization-vii": {
+    "hltb": {
+      "main": 19.2,
+      "extra": 31.2,
+      "complete": 103.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/151866",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Sid Meier's Civilization VII"
+  },
+  "library-silent-hill-f": {
+    "hltb": {
+      "main": 10.8,
+      "extra": 16.5,
+      "complete": 34.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/114901",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Silent Hill f"
+  },
+  "library-slay-the-spire-2": {
+    "hltb": {
+      "main": 12.4,
+      "extra": 51.7,
+      "complete": 126.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/148484",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Slay the Spire II"
+  },
+  "library-solasta-crown-of-the-magister": {
+    "hltb": {
+      "main": 39.3,
+      "extra": 47.9,
+      "complete": 68.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/72265",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Solasta: Crown of the Magister"
+  },
+  "library-starfield": {
+    "hltb": {
+      "main": 24.1,
+      "extra": 75.0,
+      "complete": 149.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57445",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Starfield"
+  },
+  "library-subnautica": {
+    "hltb": {
+      "main": 29.6,
+      "extra": 42.3,
+      "complete": 51.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/23740",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Subnautica"
+  },
+  "library-tainted-grail-the-fall-of-avalon": {
+    "hltb": {
+      "main": 27.4,
+      "extra": 55.8,
+      "complete": 70.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/93631",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Tainted Grail: The Fall of Avalon"
+  },
+  "library-the-thaumaturge": {
+    "hltb": {
+      "main": 16.7,
+      "extra": 25.8,
+      "complete": 38.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/124745",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Thaumaturge"
+  },
+  "library-total-war-shogun-2": {
+    "hltb": {
+      "main": 27.7,
+      "extra": 71.8,
+      "complete": 216.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/10548",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Total War: Shogun 2"
+  },
+  "library-total-war-three-kingdoms": {
+    "hltb": {
+      "main": 45.1,
+      "extra": 70.1,
+      "complete": 673.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/53677",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Total War: Three Kingdoms"
+  },
+  "library-total-war-warhammer": {
+    "hltb": {
+      "main": 33.8,
+      "extra": 71.0,
+      "complete": 185.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/34457",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Total War: Warhammer"
+  },
+  "library-total-war-warhammer-ii": {
+    "hltb": {
+      "main": 40.2,
+      "extra": 166.9,
+      "complete": 801.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/47252",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Total War: Warhammer II"
+  },
+  "library-trails-in-the-sky-2nd-chapter": {
+    "hltb": {
+      "main": 47.5,
+      "extra": 77.6,
+      "complete": 88.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/179203",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Trails in the Sky 2nd Chapter"
+  },
+  "library-troubleshooter-abandoned-children": {
+    "hltb": {
+      "main": 84.5,
+      "extra": 111.0,
+      "complete": 163.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/59875",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Troubleshooter: Abandoned Children"
+  },
+  "library-two-point-museum": {
+    "hltb": {
+      "main": 44.9,
+      "extra": 62.8,
+      "complete": 95.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/155380",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Two Point Museum"
+  },
+  "library-tyranny": {
+    "hltb": {
+      "main": 20.5,
+      "extra": 35.1,
+      "complete": 56.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/36184",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Tyranny"
+  },
+  "library-undertale": {
+    "hltb": {
+      "main": 7.0,
+      "extra": 11.3,
+      "complete": 20.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/30385",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Undertale"
+  },
+  "library-v-rising": {
+    "hltb": {
+      "main": 50.6,
+      "extra": 67.7,
+      "complete": 84.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/100069",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "V Rising"
+  },
+  "library-valheim": {
+    "hltb": {
+      "main": 110.8,
+      "extra": 162.2,
+      "complete": 260.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/87873",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Valheim"
+  },
+  "library-victoria-3": {
+    "hltb": {
+      "main": 70.7,
+      "extra": 195.7,
+      "complete": 655.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/92518",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Victoria 3"
+  },
+  "library-warhammer-40-000-rogue-trader": {
+    "hltb": {
+      "main": 73.7,
+      "extra": 104.7,
+      "complete": 157.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/108941",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Warhammer 40,000: Rogue Trader"
+  },
+  "library-warhammer-end-times-vermintide": {
+    "hltb": {
+      "main": 8.4,
+      "extra": 28.2,
+      "complete": 146.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/30662",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Warhammer: End Times - Vermintide"
+  },
+  "library-warhammer-vermintide-2": {
+    "hltb": {
+      "main": 10.8,
+      "extra": 28.5,
+      "complete": 124.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/51768",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Warhammer: Vermintide 2"
+  },
+  "library-wasteland-3": {
+    "hltb": {
+      "main": 36.2,
+      "extra": 49.5,
+      "complete": 75.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/42532",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Wasteland 3"
+  },
+  "library-watch-dogs-2": {
+    "hltb": {
+      "main": 19.5,
+      "extra": 31.8,
+      "complete": 46.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/37861",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Watch Dogs 2"
+  },
+  "library-where-winds-meet": {
+    "hltb": {
+      "main": 36.2,
+      "extra": 100.9,
+      "complete": 144.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/112678",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Where Winds Meet"
+  },
+  "library-witch-on-the-holy-night": {
+    "hltb": {
+      "main": 23.6,
+      "extra": 27.1,
+      "complete": 34.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65500",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Witch on the Holy Night"
+  },
+  "library-wuchang-fallen-feathers": {
+    "hltb": {
+      "main": 30.2,
+      "extra": 39.0,
+      "complete": 48.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/152015",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Wuchang: Fallen Feathers"
+  },
+  "library-xcom-2": {
+    "hltb": {
+      "main": 33.3,
+      "extra": 48.2,
+      "complete": 89.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/28279",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "XCOM 2"
+  },
+  "library-yakuza-0-director-s-cut": {
+    "hltb": {
+      "main": 30.9,
+      "extra": 55.2,
+      "complete": 121.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/174903",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Yakuza 0 Director's Cut"
+  },
+  "library-yakuza-like-a-dragon": {
+    "hltb": {
+      "main": 46.1,
+      "extra": 68.0,
+      "complete": 103.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/71931",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Yakuza: Like a Dragon"
+  },
+  "library-one-piece-odyssey": {
+    "hltb": {
+      "main": 34.0,
+      "extra": 46.3,
+      "complete": 59.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/106222",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "One Piece Odyssey"
+  },
+  "library-red-dead-redemption-2": {
+    "hltb": {
+      "main": 50.7,
+      "extra": 84.6,
+      "complete": 196.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/27100",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Red Dead Redemption 2"
+  },
+  "library-persona-5-royal": {
+    "hltb": {
+      "main": 101.3,
+      "extra": 122.6,
+      "complete": 140.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/66630",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Persona 5 Royal"
+  },
+  "library-monster-hunter-stories-2-wings-of-ruin": {
+    "hltb": {
+      "main": 41.4,
+      "extra": 60.1,
+      "complete": 140.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/83164",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Monster Hunter Stories 2: Wings of Ruin"
+  },
+  "library-melty-blood-type-lumina": {
+    "hltb": {
+      "main": 4.2,
+      "extra": 11.8,
+      "complete": 20.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/98230",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Melty Blood: Type Lumina"
+  },
+  "library-marvel-s-spider-man-remastered": {
+    "hltb": {
+      "main": 17.9,
+      "extra": 28.9,
+      "complete": 44.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/70093",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Marvel's Spider-Man Remastered"
+  },
+  "library-indika": {
+    "hltb": {
+      "main": 4.1,
+      "extra": 4.5,
+      "complete": 5.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/139446",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Indika"
+  },
+  "library-heavy-rain": {
+    "hltb": {
+      "main": 10.0,
+      "extra": 12.1,
+      "complete": 22.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/4377",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Heavy Rain"
+  },
+  "library-granblue-fantasy-relink": {
+    "hltb": {
+      "main": 15.6,
+      "extra": 32.0,
+      "complete": 132.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/66500",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Granblue Fantasy: Relink"
+  },
+  "library-fate-samurai-remnant": {
+    "hltb": {
+      "main": 31.4,
+      "extra": 40.5,
+      "complete": 63.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/120441",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Fate/Samurai Remnant"
+  },
+  "library-detroit-become-human": {
+    "hltb": {
+      "main": 12.1,
+      "extra": 15.8,
+      "complete": 32.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/31388",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Detroit: Become Human"
+  },
+  "library-death-stranding-director-s-cut": {
+    "hltb": {
+      "main": 38.1,
+      "extra": 59.8,
+      "complete": 111.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/93457",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Death Stranding: Director's Cut"
+  },
+  "library-darkest-dungeon-ii": {
+    "hltb": {
+      "main": 33.2,
+      "extra": 70.1,
+      "complete": 99.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/85972",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Darkest Dungeon II"
+  },
+  "library-crime-boss-rockay-city": {
+    "hltb": {
+      "main": 11.7,
+      "extra": 18.1,
+      "complete": 46.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/118228",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Crime Boss: Rockay City"
+  },
+  "library-coral-island": {
+    "hltb": {
+      "main": 56.6,
+      "extra": 120.5,
+      "complete": 183.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/92087",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Coral Island"
+  },
+  "library-call-of-cthulhu": {
+    "hltb": {
+      "main": 8.2,
+      "extra": 9.8,
+      "complete": 13.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/62073",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Call of Cthulhu"
+  },
+  "library-blue-prince": {
+    "hltb": {
+      "main": 18.4,
+      "extra": 36.6,
+      "complete": 104.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/136426",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Blue Prince"
+  },
+  "library-a-space-for-the-unbound": {
+    "hltb": {
+      "main": 10.0,
+      "extra": 10.9,
+      "complete": 12.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/78881",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "A Space For The Unbound"
+  },
+  "library-story-of-seasons-a-wonderful-life": {
+    "hltb": {
+      "main": 25.0,
+      "extra": 73.9,
+      "complete": 108.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/113545",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Story of Seasons: A Wonderful Life"
+  },
+  "library-still-wakes-the-deep": {
+    "hltb": {
+      "main": 4.6,
+      "extra": 5.6,
+      "complete": 8.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/129960",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Still Wakes The Deep"
+  },
+  "library-stellar-blade": {
+    "hltb": {
+      "main": 22.7,
+      "extra": 37.4,
+      "complete": 57.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/97758",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Stellar Blade"
+  },
+  "library-baldur-s-gate-3": {
+    "hltb": {
+      "main": 73.2,
+      "extra": 117.4,
+      "complete": 181.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/68033",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Baldur's Gate 3"
+  },
+  "library-mindseye": {
+    "hltb": {
+      "main": 10.3,
+      "extra": 11.9,
+      "complete": 12.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/158232",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "MindsEye"
+  },
+  "library-ai-the-somnium-files-nirvana-initiative": {
+    "hltb": {
+      "main": 26.4,
+      "extra": 31.3,
+      "complete": 36.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/94740",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "AI: The Somnium Files - nirvanA Initiative"
+  },
+  "library-vampire-the-masquerade-bloodlines-2": {
+    "hltb": {
+      "main": 17.4,
+      "extra": 26.0,
+      "complete": 33.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/65968",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Vampire: The Masquerade - Bloodlines 2"
+  },
+  "library-cyberpunk-2077": {
+    "hltb": {
+      "main": 26.2,
+      "extra": 63.3,
+      "complete": 109.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/2127",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Cyberpunk 2077"
+  },
+  "library-the-crew-motorfest": {
+    "hltb": {
+      "main": 21.7,
+      "extra": 36.9,
+      "complete": 43.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/130044",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Crew Motorfest"
+  },
+  "library-nickelodeon-all-star-brawl-2": {
+    "hltb": {
+      "main": 4.4,
+      "extra": 7.7,
+      "complete": 22.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/132131",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Nickelodeon All-Star Brawl 2"
+  },
+  "library-ea-sports-fc-26": {
+    "hltb": {
+      "main": 30.0,
+      "extra": 74.4,
+      "complete": 156.8
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/171044",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "EA Sports FC 26"
+  },
+  "library-grounded": {
+    "hltb": {
+      "main": 33.8,
+      "extra": 70.8,
+      "complete": 108.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/77857",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Grounded"
+  },
+  "library-clair-obscur-expedition-33": {
+    "hltb": {
+      "main": 29.3,
+      "extra": 46.3,
+      "complete": 68.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/152016",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Clair Obscur: Expedition 33"
+  },
+  "library-final-fantasy-tactics-the-ivalice-chronicles": {
+    "hltb": {
+      "main": 37.7,
+      "extra": 46.0,
+      "complete": 62.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/169173",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy Tactics: The Ivalice Chronicles"
+  },
+  "library-life-is-strange-true-colors": {
+    "hltb": {
+      "main": 10.2,
+      "extra": 12.1,
+      "complete": 13.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/89877",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Life Is Strange: True Colors"
+  },
+  "library-dragon-quest-iii-hd-2d-remake": {
+    "hltb": {
+      "main": 32.7,
+      "extra": 43.9,
+      "complete": 66.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/92790",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dragon Quest III HD-2D Remake"
+  },
+  "library-dragon-quest-i-ii-hd-2d-remake": {
+    "hltb": {
+      "main": 32.7,
+      "extra": 43.9,
+      "complete": 66.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/92790",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Dragon Quest III HD-2D Remake"
+  },
+  "library-steins-gate-re-boot": {
+    "hltb": {
+      "main": 25.0,
+      "extra": null,
+      "complete": 34.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/177552",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Steins;Gate RE:BOOT"
+  },
+  "library-until-then": {
+    "hltb": {
+      "main": 16.0,
+      "extra": 21.4,
+      "complete": 28.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/144799",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Until Then"
+  },
+  "library-final-fantasy-xvi": {
+    "hltb": {
+      "main": 38.3,
+      "extra": 59.5,
+      "complete": 82.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/83152",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Final Fantasy XVI"
+  },
+  "library-vampire-survivors": {
+    "hltb": {
+      "main": 16.4,
+      "extra": 30.6,
+      "complete": 58.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/102750",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Vampire Survivors"
+  },
+  "library-sid-meier-s-civilization-vi": {
+    "hltb": {
+      "main": 23.3,
+      "extra": 101.4,
+      "complete": 399.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/37867",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Sid Meier's Civilization VI"
+  },
+  "library-nier-replicant-ver-1-22474487139": {
+    "hltb": {
+      "main": 20.1,
+      "extra": 40.7,
+      "complete": 70.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/76406",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "NieR Replicant ver.1.22474487139..."
+  },
+  "library-melatonin": {
+    "hltb": {
+      "main": 2.1,
+      "extra": 3.3,
+      "complete": 9.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/109178",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Melatonin"
+  },
+  "library-frostpunk": {
+    "hltb": {
+      "main": 10.6,
+      "extra": 25.2,
+      "complete": 56.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/41585",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Frostpunk"
+  },
+  "library-danganronpa-trigger-happy-havoc": {
+    "hltb": {
+      "main": null,
+      "extra": null,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/44293",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Danganronpa Trigger Happy Havoc"
+  },
+  "library-the-outlast-trials": {
+    "hltb": {
+      "main": 13.5,
+      "extra": 35.8,
+      "complete": 83.0
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/86515",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Outlast Trials"
+  },
+  "library-firewatch": {
+    "hltb": {
+      "main": 4.1,
+      "extra": 4.7,
+      "complete": 5.2
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/26806",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Firewatch"
+  },
+  "library-forza-horizon-5": {
+    "hltb": {
+      "main": 21.3,
+      "extra": 46.8,
+      "complete": 143.4
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/93948",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Forza Horizon 5"
+  },
+  "library-disco-elysium-the-final-cut": {
+    "hltb": {
+      "main": 23.7,
+      "extra": 33.3,
+      "complete": 48.5
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57335",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Disco Elysium"
+  },
+  "library-the-crew-2": {
+    "hltb": {
+      "main": 21.8,
+      "extra": 46.2,
+      "complete": 79.3
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/46427",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Crew 2"
+  },
+  "library-sekiro-shadows-die-twice": {
+    "hltb": {
+      "main": 30.2,
+      "extra": 43.0,
+      "complete": 69.7
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/57415",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Sekiro: Shadows Die Twice"
+  },
+  "library-the-legend-of-zelda-breath-of-the-wild": {
+    "hltb": {
+      "main": 50.3,
+      "extra": 98.4,
+      "complete": 193.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/38019",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Zelda: Breath of the Wild"
+  },
+  "library-xenoblade-chronicles-2": {
+    "hltb": {
+      "main": 61.8,
+      "extra": 104.9,
+      "complete": 254.9
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/42835",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Xenoblade Chronicles 2"
+  },
+  "library-grand-theft-auto-vi": {
+    "hltb": {
+      "main": 48.3,
+      "extra": 71.1,
+      "complete": null
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/104609",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Grand Theft Auto VI"
+  },
+  "library-grand-theft-auto-v": {
+    "hltb": {
+      "main": 32.1,
+      "extra": 51.1,
+      "complete": 89.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/4064",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Grand Theft Auto V"
+  },
+  "library-the-legend-of-zelda-ocarina-of-time-2026": {
+    "hltb": {
+      "main": 20.0,
+      "extra": 24.4,
+      "complete": 28.1
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/187305",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "The Legend of Zelda: Ocarina of Time"
+  }
+}

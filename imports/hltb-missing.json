@@ -1,0 +1,407 @@
+[
+  {
+    "id": "library-black-desert",
+    "title": "Black Desert",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-control-ultimate-edition",
+    "title": "Control Ultimate Edition",
+    "reason": "Edition/title needs review: Control"
+  },
+  {
+    "id": "library-death-stranding",
+    "title": "DEATH STRANDING",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-divinity-original-sin-enhanced-edition",
+    "title": "Divinity: Original Sin - Enhanced Edition",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-divinity-original-sin-2-definitive-edition",
+    "title": "Divinity: Original Sin 2 - Definitive Edition",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-dragon-age-ii",
+    "title": "Dragon Age II",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-dragon-age-inquisition-game-of-the-year-edition",
+    "title": "Dragon Age: Inquisition - Game of the Year Edition",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-dragon-age-origins-ultimate-edition",
+    "title": "Dragon Age: Origins - Ultimate Edition",
+    "reason": "Edition/title needs review: Dragon Age: Origins"
+  },
+  {
+    "id": "library-dragon-quest-vii-reimagined",
+    "title": "DRAGON QUEST VII Reimagined",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-dying-light-2-stay-human",
+    "title": "Dying Light 2 Stay Human",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-esoteric-ebb",
+    "title": "Esoteric Ebb",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-xiv-online-free-trial",
+    "title": "FINAL FANTASY XIV Online Free Trial",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-i-walk-among-zombies-volume-unconfirmed",
+    "title": "I Walk Among Zombies (volume unconfirmed)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-kill-the-shadow",
+    "title": "KILL THE SHADOW",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-legend-of-heroes-trails-beyond-the-horizon",
+    "title": "The Legend of Heroes: Trails beyond the Horizon",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-legend-of-heroes-trails-from-zero",
+    "title": "The Legend of Heroes: Trails from Zero",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-the-legend-of-heroes-trails-of-cold-steel",
+    "title": "The Legend of Heroes: Trails of Cold Steel",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-lords-of-the-fallen-2023",
+    "title": "Lords of the Fallen (2023)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-mafia-iii-definitive-edition",
+    "title": "Mafia III: Definitive Edition",
+    "reason": "Edition/title needs review: Mafia III"
+  },
+  {
+    "id": "library-master-detective-archives-rain-code-plus",
+    "title": "Master Detective Archives: RAIN CODE Plus",
+    "reason": "Edition/title needs review: Master Detective Archives: Rain Code"
+  },
+  {
+    "id": "library-metro-last-light-redux",
+    "title": "Metro: Last Light Redux",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-middle-earth-shadow-of-mordor",
+    "title": "Middle-earth: Shadow of Mordor",
+    "reason": "Edition/title needs review: shadow of mordor"
+  },
+  {
+    "id": "library-missed-messages",
+    "title": "missed messages.",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-naruto-shippuden-ultimate-ninja-storm-3-full-burst",
+    "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-nier-automata-game-of-the-yorha-edition",
+    "title": "NieR:Automata - Game of the YoRHa Edition",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-no-rest-for-the-wicked",
+    "title": "No Rest for the Wicked",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-pathfinder-wrath-of-the-righteous",
+    "title": "Pathfinder: Wrath of the Righteous",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-pragmata",
+    "title": "PRAGMATA",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-resident-evil-2-2019",
+    "title": "Resident Evil 2 (2019)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-resident-evil-3-2020",
+    "title": "Resident Evil 3 (2020)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-resident-evil-4-2023",
+    "title": "Resident Evil 4 (2023)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-resident-evil-resistance",
+    "title": "Resident Evil Resistance",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-sea-of-thieves",
+    "title": "Sea of Thieves",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-shadowrun-hong-kong-extended-edition",
+    "title": "Shadowrun: Hong Kong - Extended Edition",
+    "reason": "Edition/title needs review: Shadowrun: Hong Kong"
+  },
+  {
+    "id": "library-silent-hill-2-2024",
+    "title": "SILENT HILL 2 (2024)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-solasta-ii",
+    "title": "Solasta II",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-windrose",
+    "title": "Windrose",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-yakuza-kiwami",
+    "title": "Yakuza Kiwami",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-yakuza-kiwami-2",
+    "title": "Yakuza Kiwami 2",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-zero-paradox-director-s-cut",
+    "title": "ZERO PARADOX: Director's Cut",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-sakura-wars",
+    "title": "Sakura Wars",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-witcher-3-wild-hunt",
+    "title": "The Witcher 3: Wild Hunt",
+    "reason": "Edition/title needs review: The Witcher 3: Wild Hunt - Complete Edition"
+  },
+  {
+    "id": "library-demon-s-souls-2020",
+    "title": "Demon's Souls (2020)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-bloodborne",
+    "title": "Bloodborne",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-until-dawn-2024",
+    "title": "Until Dawn (2024)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-marathon",
+    "title": "Marathon",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-mlb-the-show-26",
+    "title": "MLB The Show 26",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-warhammer-40-000-darktide",
+    "title": "Warhammer 40,000: Darktide",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-tsukihime-a-piece-of-blue-glass-moon",
+    "title": "TSUKIHIME -A piece of blue glass moon-",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-kingdom-hearts-iii-re-mind-cloud-version",
+    "title": "KINGDOM HEARTS III + Re Mind (Cloud Version)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-kingdom-hearts-melody-of-memory",
+    "title": "KINGDOM HEARTS Melody of Memory",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-kingdom-hearts-hd-1-5-2-5-remix-cloud-version",
+    "title": "KINGDOM HEARTS - HD 1.5 + 2.5 ReMIX (Cloud Version)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-fire-emblem-fortune-s-weave",
+    "title": "Fire Emblem: Fortune's Weave",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-pokemon-legends-z-a",
+    "title": "Pok\u00e9mon Legends: Z-A",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-xenoblade-chronicles-3",
+    "title": "Xenoblade Chronicles 3",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-fire-emblem-three-houses",
+    "title": "Fire Emblem: Three Houses",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-fire-emblem-engage",
+    "title": "Fire Emblem Engage",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-i-pixel-remaster",
+    "title": "FINAL FANTASY I (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-ii-pixel-remaster",
+    "title": "FINAL FANTASY II (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-iii-pixel-remaster",
+    "title": "FINAL FANTASY III (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-iv-pixel-remaster",
+    "title": "FINAL FANTASY IV (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-v-pixel-remaster",
+    "title": "FINAL FANTASY V (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-vi-pixel-remaster",
+    "title": "FINAL FANTASY VI (Pixel Remaster)",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-legend-of-zelda-tears-of-the-kingdom",
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-xenoblade-chronicles-x-definitive-edition",
+    "title": "Xenoblade Chronicles X: Definitive Edition",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-xenoblade-chronicles-definitive-edition",
+    "title": "Xenoblade Chronicles: Definitive Edition",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-onimusha-way-of-the-sword",
+    "title": "Onimusha: Way of the Sword",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-finals",
+    "title": "THE FINALS",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-apex-legends",
+    "title": "Apex Legends",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-final-fantasy-xvi-echoes-of-the-fallen",
+    "title": "FINAL FANTASY XVI: Echoes of the Fallen",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-final-fantasy-xvi-the-rising-tide",
+    "title": "FINAL FANTASY XVI: The Rising Tide",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-forza-horizon-6",
+    "title": "Forza Horizon 6",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-marvel-rivals",
+    "title": "Marvel Rivals",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-danganronpa-trigger-happy-havoc",
+    "title": "Danganronpa: Trigger Happy Havoc",
+    "reason": "No reported single-player estimates"
+  },
+  {
+    "id": "library-arc-raiders",
+    "title": "ARC Raiders",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-dota-2",
+    "title": "Dota 2",
+    "reason": "No finite single-player story estimate; multiplayer investment times are not completion times"
+  },
+  {
+    "id": "library-persona-3-reload-episode-aigis-the-answer",
+    "title": "Persona 3 Reload: Episode Aigis -The Answer-",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-dispatch",
+    "title": "Dispatch",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-witcher-3-wild-hunt-blood-and-wine",
+    "title": "The Witcher 3: Wild Hunt - Blood and Wine",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-the-witcher-3-wild-hunt-hearts-of-stone",
+    "title": "The Witcher 3: Wild Hunt - Hearts of Stone",
+    "reason": "No verified exact edition/page match"
+  },
+  {
+    "id": "library-cyberpunk-2077-phantom-liberty",
+    "title": "Cyberpunk 2077: Phantom Liberty",
+    "reason": "No verified exact edition/page match"
+  }
+]

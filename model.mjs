@@ -17,7 +17,7 @@ export function normalizeGame(raw){
   playingOn:PLATFORMS.includes(raw.playingOn??raw.playingon)?(raw.playingOn??raw.playingon):copies[0].platform,
   collections:(Array.isArray(raw.collections)?raw.collections:String(raw.collections||'').split(';')).map(x=>text(x,100).trim()).filter(Boolean).slice(0,30),
   series:text(raw.series,100),kind:raw.kind==='Expansion'?'Expansion':'Game',parent:text(raw.parent,200),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
-  hltb:{main:num(raw.hltb?.main),extra:num(raw.hltb?.extra),complete:num(raw.hltb?.complete)},hltbUrl:safeUrl(text(raw.hltbUrl,1000)),metadataChecked:date(raw.metadataChecked),
+  hltb:{main:num(raw.hltb?.main??raw.hltbmain??raw.main),extra:num(raw.hltb?.extra??raw.hltbextra??raw.extra),complete:num(raw.hltb?.complete??raw.hltbcomplete??raw.complete)},hltbUrl:safeUrl(text(raw.hltbUrl??raw.hltburl,1000)),hltbChecked:date(raw.hltbChecked??raw.hltbchecked),hltbSourceTitle:text(raw.hltbSourceTitle,200),metadataChecked:date(raw.metadataChecked),
   steamMinutes:num(raw.steamMinutes??raw.playtime_forever),purchaseYear:num(raw.purchaseYear??raw.purchaseyear,2100),exclusive:text(raw.exclusive,100),notes:text(raw.notes,20000),
   sources:(Array.isArray(raw.sources)?raw.sources:[]).map(x=>text(x,1000)).slice(0,100),importNotes:text(raw.importNotes,12000),sample:raw.sample===true,addedAt:text(raw.addedAt||new Date().toISOString(),40),
   playthroughs:(Array.isArray(raw.playthroughs)?raw.playthroughs:[]).slice(0,1000).map(p=>({id:text(p.id||uid(),100),platform:PLATFORMS.includes(p.platform)?p.platform:'Steam',start:date(p.start),end:date(p.end),hours:num(p.hours),rating:num(p.rating,10),notes:text(p.notes,20000)}))};
@@ -30,7 +30,10 @@ export function normalizeLibrary(raw){
 }
 export function filterGames(games,{q='',platform='',access='',status='',view='library',collection='',sort='title'}={}){
  const query=q.toLowerCase().trim();let out=games.filter(g=>(!query||[g.title,g.series,...g.collections].join(' ').toLowerCase().includes(query))&&(!platform||g.copies.some(c=>c.platform===platform))&&(!access||g.copies.some(c=>access==='physical'?c.ownership==='Physical':access==='plus'?c.ownership.startsWith('PS Plus'):access==='review'?['Library access','Bundle code','Bundle code (unredeemed)','PS Plus (unverified)','Unknown'].includes(c.ownership):true))&&(!status||g.status===status)&&(!collection||g.collections.includes(collection)||g.series===collection)&&(view!=='up-next'||g.status==='Up next')&&(view!=='wishlist'||g.status==='Wishlist'));
- return out.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1)||a.title.localeCompare(b.title):sort==='length'?(a.hltb.main??Infinity)-(b.hltb.main??Infinity)||a.title.localeCompare(b.title):sort==='recent'?b.addedAt.localeCompare(a.addedAt):a.title.localeCompare(b.title));
+ const title=(a,b)=>a.title.localeCompare(b.title,undefined,{numeric:true,sensitivity:'base'})||a.id.localeCompare(b.id);
+ const numeric=(get,descending=false)=>(a,b)=>{const x=get(a),y=get(b);if(x==null&&y==null)return title(a,b);if(x==null)return 1;if(y==null)return -1;return (descending?y-x:x-y)||title(a,b);};
+ const sorts={title,'title-desc':(a,b)=>title(b,a),recent:(a,b)=>b.addedAt.localeCompare(a.addedAt)||title(a,b),rating:numeric(g=>g.rating,true),metacritic:numeric(g=>g.metacritic,true),length:numeric(g=>g.hltb.main),'length-desc':numeric(g=>g.hltb.main,true),extra:numeric(g=>g.hltb.extra),'extra-desc':numeric(g=>g.hltb.extra,true),complete:numeric(g=>g.hltb.complete),'complete-desc':numeric(g=>g.hltb.complete,true)};
+ return out.sort(sorts[sort]||title);
 }
 export function parseCSV(s){
  const rows=[];let row=[],cell='',quote=false;for(let i=0;i<s.length;i++){const c=s[i];if(c==='"'){if(quote&&s[i+1]==='"'){cell+='"';i++;}else quote=!quote;}else if(c===','&&!quote){row.push(cell);cell='';}else if((c==='\n'||c==='\r')&&!quote){if(c==='\r'&&s[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell='';}else cell+=c;}
@@ -42,14 +45,14 @@ export function parseImport(content,filename){
  let records,backup=false;if(filename.toLowerCase().endsWith('.csv'))records=parseCSV(content);else{const data=JSON.parse(content);if(data.version===1&&Array.isArray(data.games)){return {games:normalizeLibrary(data).games,backup:true};}records=data.response?.games??data.games??(Array.isArray(data)?data:null);}
  if(!Array.isArray(records)||!records.length)throw Error('No games found. Use a Backlogd backup, Steam API JSON, or CSV with a title column.');
  if(records.length>10000)throw Error('Import is limited to 10,000 games.');
- return {backup,games:records.map(r=>normalizeGame({...r,id:r.id||(r.appid?`steam-${r.appid}`:uid()),cover:r.cover||(r.appid?`https://cdn.akamai.steamstatic.com/steam/apps/${Number(r.appid)}/library_600x900_2x.jpg`:''),sample:false}))};
+ return {backup,games:records.map(r=>({...normalizeGame({...r,id:r.id||(r.appid?`steam-${r.appid}`:uid()),cover:r.cover||(r.appid?`https://cdn.akamai.steamstatic.com/steam/apps/${Number(r.appid)}/library_600x900_2x.jpg`:''),sample:false}),metadataOnly:filename.toLowerCase().endsWith('.csv')&&!r.platform&&!r.copies&&!r.appid&&['main','extra','complete','hltbmain','hltbextra','hltbcomplete'].some(k=>r[k]!=null)}))};
 }
 export function mergeGames(existing,incoming,removeSamples=false){
  const out=existing.filter(g=>!(removeSamples&&g.sample)).map(g=>structuredClone(g));let added=0,skipped=0;
  for(const game of incoming){const match=out.find(g=>g.id===game.id||(game.appid&&g.appid===game.appid)||g.title.toLowerCase()===game.title.toLowerCase());
- if(match){for(const c of game.copies)if(!match.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership))match.copies.push(c);if(game.steamMinutes!=null)match.steamMinutes=game.steamMinutes;skipped++;}
- else{out.push(structuredClone(game));added++;}}
- return {games:out,added,skipped};
+ if(match){for(const c of game.metadataOnly?[]:game.copies)if(!match.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership))match.copies.push(c);if(game.steamMinutes!=null)match.steamMinutes=game.steamMinutes;skipped++;}
+ else if(game.metadataOnly){skipped++;}else{out.push(structuredClone(game));added++;}}
+ return {games:enrichMetadata(out,incoming),added,skipped};
 }
 
 // Explicit reviewed-library upgrade: preserve personal work, discard only untouched demo entries.
@@ -66,8 +69,20 @@ export function mergeCurated(existing, incoming){
    found.collections=[...new Set([...found.collections,...old.collections])];
    if(old.steamMinutes!=null)found.steamMinutes=old.steamMinutes;
    if(old.metacritic!=null)for(const key of ['metacritic','metacriticPlatform','metacriticUrl'])found[key]=old[key];
-   if(Object.values(old.hltb).some(v=>v!=null)){found.hltb=old.hltb;found.hltbUrl=old.hltbUrl;}
+   if(Object.values(old.hltb).some(v=>v!=null)){found.hltb=old.hltb;found.hltbUrl=old.hltbUrl;found.hltbChecked=old.hltbChecked;found.hltbSourceTitle=old.hltbSourceTitle;}
   }
  }
  return result;
+}
+
+// Fill missing estimates only; never overwrite personal edits or merge different HLTB pages.
+export function enrichMetadata(existing,incoming){
+ return existing.map(old=>{
+  const source=incoming.find(g=>g.id===old.id||(g.appid&&g.appid===old.appid)||g.title.toLowerCase()===old.title.toLowerCase());
+  if(!source?.hltbUrl||(old.hltbUrl&&old.hltbUrl!==source.hltbUrl)||(!old.hltbUrl&&Object.values(old.hltb).some(v=>v!=null)))return structuredClone(old);
+  const game=structuredClone(old);let changed=false;
+  for(const key of ['main','extra','complete'])if(game.hltb[key]==null&&source.hltb[key]!=null){game.hltb[key]=source.hltb[key];changed=true;}
+  if(changed)for(const key of ['hltbUrl','hltbChecked','hltbSourceTitle'])game[key]=source[key];
+  return game;
+ });
 }

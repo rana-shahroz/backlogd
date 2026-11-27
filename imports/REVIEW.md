@@ -33,6 +33,6 @@ The import has 281 distinct game/expansion entries and 320 recorded platform/acc
 
 Screenshot crops are used as a reliable fallback. Higher-resolution cover art is used when an exact Steam title match or an official Nintendo product page is available. Steam artwork on a console card does not imply Steam ownership. Sources are stored in `artwork-metadata.json` and each game record.
 
-Eight PC Metacritic values were supplied by Steam app metadata on 2026-11-27. These are critic scores, not the user's Backloggd ratings. No HLTB estimates were guessed.
+Eight PC Metacritic values were supplied by Steam app metadata on 2026-11-27. These are critic scores, not the user's Backloggd ratings. HLTB estimates have now been verified from public game pages for 200 entries. Values are rounded to 0.1 hours from the published seconds, with category submission counts required. The three categories can have different coverage. Multiplayer-only entries and ambiguous editions are excluded; `hltb-missing.json` lists all remaining gaps. Discovery used exact-title catalog links from https://github.com/leinstay/steamdb plus reviewed public HLTB links; numeric estimates came directly from HLTB, not the catalog. Original search API access was denied, so protected search was not used. Successful public game-page responses are cached locally. No HLTB estimates were guessed.
 
 Raw source images remain local and ignored. No professional-homepage files are edited.

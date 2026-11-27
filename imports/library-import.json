@@ -26,7 +26,15 @@
         "Steam screenshot 1, row 1, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 48.2,
+        "extra": 51.9,
+        "complete": 61.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/152373",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Ace Attorney Investigations Collection"
     },
     {
       "id": "library-alan-wake",
@@ -52,7 +60,15 @@
         "Steam screenshot 1, row 1, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.2,
+        "extra": 14.4,
+        "complete": 27.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/319",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Alan Wake"
     },
     {
       "id": "library-the-alters",
@@ -78,7 +94,15 @@
         "Steam screenshot 1, row 1, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 19.8,
+        "extra": 25.2,
+        "complete": 50.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/109255",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Alters"
     },
     {
       "id": "library-assassin-s-creed-iii-remastered",
@@ -106,7 +130,15 @@
         "Steam screenshot 1, row 1, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 14.7,
+        "extra": 30.4,
+        "complete": 57.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65940",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Assassin's Creed III: Remastered"
     },
     {
       "id": "library-assassin-s-creed-odyssey",
@@ -134,7 +166,15 @@
         "Steam screenshot 1, row 1, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 45.7,
+        "extra": 85.6,
+        "complete": 145.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57503",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Assassin's Creed Odyssey"
     },
     {
       "id": "library-assassin-s-creed-valhalla",
@@ -162,7 +202,15 @@
         "Steam screenshot 1, row 1, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 61.4,
+        "extra": 99.6,
+        "complete": 153.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/77729",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Assassin's Creed Valhalla"
     },
     {
       "id": "library-atomic-heart",
@@ -188,7 +236,15 @@
         "Steam screenshot 1, row 1, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.2,
+        "extra": 25.2,
+        "complete": 37.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/56297",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Atomic Heart"
     },
     {
       "id": "library-balatro",
@@ -214,7 +270,15 @@
         "Steam screenshot 1, row 1, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 7.8,
+        "extra": 46.3,
+        "complete": 250.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/132112",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Balatro"
     },
     {
       "id": "library-black-desert",
@@ -266,7 +330,15 @@
         "Steam screenshot 1, row 1, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 37.7,
+        "extra": 48.3,
+        "complete": 67.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/82089",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Black Myth: Wukong"
     },
     {
       "id": "library-cities-skylines-ii",
@@ -292,7 +364,15 @@
         "Steam screenshot 1, row 1, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.3,
+        "extra": 53.0,
+        "complete": 101.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/125076",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Cities: Skylines II"
     },
     {
       "id": "library-citizen-sleeper",
@@ -320,7 +400,15 @@
         "Steam screenshot 1, row 1, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 6.9,
+        "extra": 10.5,
+        "complete": 13.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/94117",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Citizen Sleeper"
     },
     {
       "id": "library-citizen-sleeper-2-starward-vector",
@@ -348,7 +436,15 @@
         "Steam screenshot 1, row 1, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 9.9,
+        "extra": 14.8,
+        "complete": 17.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/130017",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Citizen Sleeper 2: Starward Vector"
     },
     {
       "id": "library-control-ultimate-edition",
@@ -402,7 +498,15 @@
         "Steam screenshot 1, row 2, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.3,
+        "extra": 19.5,
+        "complete": 25.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/29671",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Danganronpa Another Episode: Ultra Despair Girls"
     },
     {
       "id": "library-danganronpa-s-ultimate-summer-camp",
@@ -430,7 +534,15 @@
         "Steam screenshot 1, row 2, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 24.0,
+        "extra": 30.2,
+        "complete": 95.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/94166",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Danganronpa S: Ultimate Summer Camp"
     },
     {
       "id": "library-danganronpa-v3-killing-harmony",
@@ -458,7 +570,15 @@
         "Steam screenshot 1, row 2, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 39.4,
+        "extra": 52.4,
+        "complete": 98.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/44389",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Danganronpa V3: Killing Harmony"
     },
     {
       "id": "library-dark-souls-iii",
@@ -492,7 +612,15 @@
       "metacritic": 89,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/dark-souls-iii?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 31.2,
+        "extra": 48.4,
+        "complete": 100.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/26803",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dark Souls III"
     },
     {
       "id": "library-dave-the-diver",
@@ -518,7 +646,15 @@
         "Steam screenshot 1, row 2, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.1,
+        "extra": 34.1,
+        "complete": 51.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/115577",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dave The Diver"
     },
     {
       "id": "library-days-gone",
@@ -544,7 +680,15 @@
         "Steam screenshot 1, row 2, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 36.6,
+        "extra": 50.6,
+        "complete": 65.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/38003",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Days Gone"
     },
     {
       "id": "library-death-stranding",
@@ -598,7 +742,15 @@
         "Steam screenshot 1, row 2, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.1,
+        "extra": 31.1,
+        "complete": 52.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/25434",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Deus Ex: Mankind Divided"
     },
     {
       "id": "library-devil-may-cry-5",
@@ -624,7 +776,15 @@
         "Steam screenshot 1, row 2, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.1,
+        "extra": 16.9,
+        "complete": 78.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57514",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Devil May Cry 5"
     },
     {
       "id": "library-diablo-iv",
@@ -650,7 +810,15 @@
         "Steam screenshot 1, row 2, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.8,
+        "extra": 49.1,
+        "complete": 191.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/71960",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Diablo IV"
     },
     {
       "id": "library-divinity-original-sin-enhanced-edition",
@@ -678,7 +846,15 @@
         "Steam screenshot 1, row 2, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/43538",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "divinity original sin enhanced edition"
     },
     {
       "id": "library-divinity-original-sin-2-definitive-edition",
@@ -706,7 +882,15 @@
         "Steam screenshot 1, row 2, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/61316",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Divinity: Original Sin II - Definitive Edition"
     },
     {
       "id": "library-dragon-age-ii",
@@ -827,7 +1011,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.9,
+        "extra": 62.1,
+        "complete": 78.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/82090",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dragon Age: The Veilguard"
     },
     {
       "id": "library-dragon-quest-vii-reimagined",
@@ -892,7 +1084,15 @@
         "Steam screenshot 1, row 3, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 57.7,
+        "extra": 89.7,
+        "complete": 129.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/69743",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition"
     },
     {
       "id": "library-dragon-s-dogma-2",
@@ -918,7 +1118,15 @@
         "Steam screenshot 1, row 3, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 31.6,
+        "extra": 57.0,
+        "complete": 93.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/109526",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dragon's Dogma II"
     },
     {
       "id": "library-dredge",
@@ -944,7 +1152,15 @@
         "Steam screenshot 1, row 3, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 9.7,
+        "extra": 12.9,
+        "complete": 20.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/94128",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dredge"
     },
     {
       "id": "library-dying-light",
@@ -972,7 +1188,15 @@
         "Steam screenshot 1, row 3, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 18.2,
+        "extra": 36.7,
+        "complete": 64.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/21252",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dying Light"
     },
     {
       "id": "library-dying-light-2-stay-human",
@@ -1043,7 +1267,15 @@
       "metacritic": 94,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/elden-ring?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 60.1,
+        "extra": 101.4,
+        "complete": 136.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/68151",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Elden Ring"
     },
     {
       "id": "library-elden-ring-nightreign",
@@ -1071,7 +1303,15 @@
         "Steam screenshot 1, row 3, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.5,
+        "extra": 41.1,
+        "complete": 68.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/160589",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Elden Ring: Nightreign"
     },
     {
       "id": "library-the-elder-scrolls-iv-oblivion-remastered",
@@ -1099,7 +1339,15 @@
         "Steam screenshot 1, row 3, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 18.0,
+        "extra": 52.3,
+        "complete": 94.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/166969",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Elder Scrolls IV: Oblivion Remastered"
     },
     {
       "id": "library-the-elder-scrolls-online",
@@ -1127,7 +1375,15 @@
         "Steam screenshot 2, row 1, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 47.9,
+        "extra": 209.3,
+        "complete": 605.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/17596",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Elder Scrolls Online"
     },
     {
       "id": "library-the-elder-scrolls-v-skyrim-special-edition",
@@ -1173,7 +1429,15 @@
         "PlayStation screenshot 4, row 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified. Screenshot title says Skyrim; Special Edition versus Anniversary upgrade is not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.9,
+        "extra": 110.6,
+        "complete": 203.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/14996",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Elder Scrolls V: Skyrim - Special Edition"
     },
     {
       "id": "library-enshrouded",
@@ -1199,7 +1463,15 @@
         "Steam screenshot 2, row 1, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 30.0,
+        "extra": 66.6,
+        "complete": 102.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/128121",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Enshrouded"
     },
     {
       "id": "library-esoteric-ebb",
@@ -1271,7 +1543,15 @@
         "PlayStation screenshot 3, row 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 27.8,
+        "extra": 83.2,
+        "complete": 160.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/26729",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Fallout 4"
     },
     {
       "id": "library-fallout-76",
@@ -1299,7 +1579,15 @@
         "Steam screenshot 2, row 1, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 36.6,
+        "extra": 118.1,
+        "complete": 317.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57416",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Fallout 76"
     },
     {
       "id": "library-fate-stay-night-remastered",
@@ -1327,7 +1615,15 @@
         "Steam screenshot 2, row 1, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 58.7,
+        "extra": 78.7,
+        "complete": 103.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/3416",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Fate/stay night"
     },
     {
       "id": "library-final-fantasy-vii-rebirth",
@@ -1355,7 +1651,15 @@
         "Steam screenshot 2, row 1, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 48.4,
+        "extra": 91.4,
+        "complete": 160.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/109434",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy VII Rebirth"
     },
     {
       "id": "library-final-fantasy-vii-remake-intergrade",
@@ -1383,7 +1687,15 @@
         "Steam screenshot 2, row 1, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.3,
+        "extra": 41.1,
+        "complete": 85.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57686",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy VII Remake"
     },
     {
       "id": "library-final-fantasy-xiv-online-free-trial",
@@ -1439,7 +1751,15 @@
         "Steam screenshot 2, row 1, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 27.5,
+        "extra": 56.6,
+        "complete": 116.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/53305",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy XV: Royal Edition"
     },
     {
       "id": "library-final-fantasy-x-x-2-hd-remaster",
@@ -1467,7 +1787,15 @@
         "Steam screenshot 2, row 1, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 50.4,
+        "extra": 79.8,
+        "complete": 162.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/16449",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy X/X-2 HD Remaster"
     },
     {
       "id": "library-the-first-berserker-khazan",
@@ -1493,7 +1821,15 @@
         "Steam screenshot 2, row 1, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.8,
+        "extra": 46.7,
+        "complete": 57.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/141849",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The First Berserker: Khazan"
     },
     {
       "id": "library-frostpunk-2",
@@ -1519,7 +1855,15 @@
         "Steam screenshot 2, row 2, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.5,
+        "extra": 21.4,
+        "complete": 54.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/96821",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Frostpunk 2"
     },
     {
       "id": "library-ghost-of-tsushima-director-s-cut",
@@ -1563,7 +1907,15 @@
         "PlayStation screenshot 3, row 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified. Screenshot title says Ghost of Tsushima; Director’s Cut edition is not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.2,
+        "extra": 46.3,
+        "complete": 62.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/51225",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Ghost of Tsushima"
     },
     {
       "id": "library-god-of-war",
@@ -1597,7 +1949,15 @@
       "metacritic": 93,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/god-of-war?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 20.6,
+        "extra": 32.9,
+        "complete": 51.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/38050",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "God of War"
     },
     {
       "id": "library-god-of-war-ragnarok",
@@ -1625,7 +1985,15 @@
         "Steam screenshot 2, row 2, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 26.6,
+        "extra": 40.7,
+        "complete": 55.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/83146",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "God of War: Ragnarök"
     },
     {
       "id": "library-grim-dawn",
@@ -1651,7 +2019,15 @@
         "Steam screenshot 2, row 2, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 21.7,
+        "extra": 49.5,
+        "complete": 244.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/11847",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Grim Dawn"
     },
     {
       "id": "library-hades",
@@ -1685,7 +2061,15 @@
       "metacritic": 93,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/hades?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 23.6,
+        "extra": 48.7,
+        "complete": 95.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/62941",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hades"
     },
     {
       "id": "library-hades-ii",
@@ -1713,7 +2097,15 @@
         "Steam screenshot 2, row 2, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.0,
+        "extra": 53.9,
+        "complete": 105.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/118218",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hades II"
     },
     {
       "id": "library-hi-fi-rush",
@@ -1739,7 +2131,15 @@
         "Steam screenshot 2, row 2, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.2,
+        "extra": 14.1,
+        "complete": 60.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/122891",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hi-Fi Rush"
     },
     {
       "id": "library-higurashi-when-they-cry-hou-ch-1-onikakushi",
@@ -1765,7 +2165,15 @@
         "Steam screenshot 2, row 2, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.4,
+        "extra": 12.5,
+        "complete": 13.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/26829",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Higurashi When They Cry - Chapter 1: Onikakushi"
     },
     {
       "id": "library-hogwarts-legacy",
@@ -1806,7 +2214,15 @@
       "metacritic": 83,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/hogwarts-legacy?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 26.7,
+        "extra": 45.3,
+        "complete": 72.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/83145",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hogwarts Legacy"
     },
     {
       "id": "library-hollow-knight",
@@ -1840,7 +2256,15 @@
       "metacritic": 87,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/hollow-knight?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 27.0,
+        "extra": 41.6,
+        "complete": 65.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/26286",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hollow Knight"
     },
     {
       "id": "library-hollow-knight-silksong",
@@ -1868,7 +2292,15 @@
         "Steam screenshot 2, row 2, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.2,
+        "extra": 47.4,
+        "complete": 65.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65945",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Hollow Knight: Silksong"
     },
     {
       "id": "library-horizon-zero-dawn-complete-edition",
@@ -1894,7 +2326,15 @@
         "Steam screenshot 2, row 2, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.9,
+        "extra": 52.2,
+        "complete": 75.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/53247",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Horizon Zero Dawn - Complete Edition"
     },
     {
       "id": "library-the-hundred-line-last-defense-academy",
@@ -1920,7 +2360,15 @@
         "Steam screenshot 2, row 3, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 35.5,
+        "extra": 79.1,
+        "complete": 165.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/152379",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Hundred Line: Last Defense Academy"
     },
     {
       "id": "library-i-walk-among-zombies-volume-unconfirmed",
@@ -1972,7 +2420,15 @@
         "Steam screenshot 2, row 3, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.2,
+        "extra": 25.9,
+        "complete": 39.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/144234",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Indiana Jones and the Great Circle"
     },
     {
       "id": "library-katawa-shoujo",
@@ -1998,7 +2454,15 @@
         "Steam screenshot 2, row 3, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 8.0,
+        "extra": 25.4,
+        "complete": 37.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/4943",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Katawa Shoujo"
     },
     {
       "id": "library-kill-the-shadow",
@@ -2050,7 +2514,15 @@
         "Steam screenshot 2, row 3, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 55.6,
+        "extra": 101.2,
+        "complete": 148.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/148973",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Kingdom Come: Deliverance II"
     },
     {
       "id": "library-konosuba-god-s-blessing-on-this-wonderful-world-love-for-these-clothes-of-desire",
@@ -2076,7 +2548,15 @@
         "Steam screenshot 2, row 3, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 8.1,
+        "extra": 20.2,
+        "complete": 46.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/130075",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Konosuba: God's Blessing on this Wonderful World! Love For These Clothes Of Desire!"
     },
     {
       "id": "library-the-legend-of-heroes-trails-beyond-the-horizon",
@@ -2132,7 +2612,15 @@
         "Steam screenshot 2, row 3, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/76722",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails from Zero"
     },
     {
       "id": "library-trails-in-the-sky-1st-chapter",
@@ -2172,7 +2660,15 @@
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nVisible in the PlayStation library without a PS Plus badge. Purchase versus another entitlement is not independently verified.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 40.7,
+        "extra": 58.0,
+        "complete": 74.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/156025",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Trails in the Sky 1st Chapter"
     },
     {
       "id": "library-the-legend-of-heroes-trails-into-reverie",
@@ -2200,7 +2696,15 @@
         "Steam screenshot 2, row 3, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 43.6,
+        "extra": 86.4,
+        "complete": 117.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/82480",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails into Reverie"
     },
     {
       "id": "library-the-legend-of-heroes-trails-of-cold-steel",
@@ -2256,7 +2760,15 @@
         "Steam screenshot 2, row 3, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 46.2,
+        "extra": 70.8,
+        "complete": 101.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/23196",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel II"
     },
     {
       "id": "library-the-legend-of-heroes-trails-of-cold-steel-iii",
@@ -2284,7 +2796,15 @@
         "Steam screenshot 3, row 1, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 60.2,
+        "extra": 97.1,
+        "complete": 122.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/55663",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel III"
     },
     {
       "id": "library-the-legend-of-heroes-trails-of-cold-steel-iv",
@@ -2312,7 +2832,15 @@
         "Steam screenshot 3, row 1, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 60.8,
+        "extra": 103.1,
+        "complete": 137.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/69471",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails of Cold Steel IV"
     },
     {
       "id": "library-the-legend-of-heroes-trails-through-daybreak",
@@ -2340,7 +2868,15 @@
         "Steam screenshot 3, row 1, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 56.5,
+        "extra": 88.2,
+        "complete": 110.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/94547",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails through Daybreak"
     },
     {
       "id": "library-the-legend-of-heroes-trails-through-daybreak-ii",
@@ -2368,7 +2904,15 @@
         "Steam screenshot 3, row 1, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 45.3,
+        "extra": 73.4,
+        "complete": 94.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/115699",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails through Daybreak II"
     },
     {
       "id": "library-the-legend-of-heroes-trails-to-azure",
@@ -2396,7 +2940,15 @@
         "Steam screenshot 3, row 1, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 43.0,
+        "extra": 67.5,
+        "complete": 100.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/10598",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Heroes: Trails to Azure"
     },
     {
       "id": "library-lies-of-p",
@@ -2422,7 +2974,15 @@
         "Steam screenshot 3, row 1, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 28.4,
+        "extra": 36.3,
+        "complete": 58.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/92418",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Lies of P"
     },
     {
       "id": "library-life-is-strange-2",
@@ -2460,7 +3020,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nOwned digital code from the physical PS5 Life is Strange Collection. User confirms it has not yet been redeemed. Native application version is not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.1,
+        "extra": 18.1,
+        "complete": 19.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57795",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Life Is Strange 2"
     },
     {
       "id": "library-life-is-strange-before-the-storm-remastered",
@@ -2498,7 +3066,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nOwned digital code from the physical PS5 Life is Strange Collection. User confirms it has not yet been redeemed. Native application version is not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.0,
+        "extra": 11.6,
+        "complete": 13.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/46418",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Life Is Strange: Before the Storm"
     },
     {
       "id": "library-life-is-strange-double-exposure",
@@ -2536,7 +3112,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.1,
+        "extra": 14.4,
+        "complete": 20.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/152014",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Life Is Strange: Double Exposure"
     },
     {
       "id": "library-life-is-strange-remastered",
@@ -2574,7 +3158,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nOwned digital code from the physical PS5 Life is Strange Collection. User confirms it has not yet been redeemed. Native application version is not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 14.1,
+        "extra": 16.4,
+        "complete": 18.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/21702",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Life Is Strange"
     },
     {
       "id": "library-like-a-dragon-infinite-wealth",
@@ -2602,7 +3194,15 @@
         "Steam screenshot 3, row 1, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 57.0,
+        "extra": 84.0,
+        "complete": 118.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/113583",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Like a Dragon: Infinite Wealth"
     },
     {
       "id": "library-lords-of-the-fallen-2023",
@@ -2656,7 +3256,15 @@
         "Steam screenshot 3, row 1, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.6,
+        "extra": 13.2,
+        "complete": 24.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/78135",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mafia: Definitive Edition"
     },
     {
       "id": "library-mafia-ii-definitive-edition",
@@ -2684,7 +3292,15 @@
         "Steam screenshot 3, row 2, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.3,
+        "extra": 15.6,
+        "complete": 36.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/78142",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mafia II: Definitive Edition"
     },
     {
       "id": "library-mafia-iii-definitive-edition",
@@ -2740,7 +3356,15 @@
         "Steam screenshot 3, row 2, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 12.2,
+        "extra": 14.8,
+        "complete": 24.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/155658",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mafia: The Old Country"
     },
     {
       "id": "library-magical-girl-witch-trials",
@@ -2767,7 +3391,15 @@
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
       "playthroughs": [],
-      "appid": 3101040
+      "appid": 3101040,
+      "hltb": {
+        "main": 27.6,
+        "extra": 32.6,
+        "complete": 42.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/172053",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mahou Shoujo no Majo Saiban"
     },
     {
       "id": "library-mandate-of-heaven",
@@ -2793,7 +3425,15 @@
         "Steam screenshot 3, row 2, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": 9.2,
+        "complete": 16.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/177506",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mandate of Heaven"
     },
     {
       "id": "library-manor-lords",
@@ -2819,7 +3459,15 @@
         "Steam screenshot 3, row 2, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.7,
+        "extra": 18.8,
+        "complete": 30.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/100045",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Manor Lords"
     },
     {
       "id": "library-mass-effect-legendary-edition",
@@ -2845,7 +3493,15 @@
         "Steam screenshot 3, row 2, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 61.4,
+        "extra": 101.8,
+        "complete": 138.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/84851",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mass Effect Legendary Edition"
     },
     {
       "id": "library-master-detective-archives-rain-code-plus",
@@ -2915,7 +3571,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 65.5,
+        "extra": 88.4,
+        "complete": 109.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/129956",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Metaphor: ReFantazio"
     },
     {
       "id": "library-metro-2033-redux",
@@ -2943,7 +3607,15 @@
         "Steam screenshot 3, row 2, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 9.1,
+        "extra": 11.6,
+        "complete": 23.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/20737",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Metro 2033 Redux"
     },
     {
       "id": "library-metro-last-light-redux",
@@ -3027,7 +3699,15 @@
         "Steam screenshot 3, row 2, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 21.1,
+        "extra": 36.5,
+        "complete": 57.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/44022",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Middle-Earth: Shadow of War"
     },
     {
       "id": "library-missed-messages",
@@ -3053,7 +3733,15 @@
         "Steam screenshot 3, row 3, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/68297",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "missed messages."
     },
     {
       "id": "library-monster-hunter-world",
@@ -3087,7 +3775,15 @@
       "metacritic": 88,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/monster-hunter-world?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 46.6,
+        "extra": 115.7,
+        "complete": 432.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/52493",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Monster Hunter: World"
     },
     {
       "id": "library-mortal-kombat-1",
@@ -3113,7 +3809,15 @@
         "Steam screenshot 3, row 3, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 7.1,
+        "extra": 15.3,
+        "complete": 60.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/128891",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mortal Kombat 1"
     },
     {
       "id": "library-mount-blade-ii-bannerlord",
@@ -3139,7 +3843,15 @@
         "Steam screenshot 3, row 3, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 58.3,
+        "extra": 93.3,
+        "complete": 189.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/32401",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Mount & Blade II: Bannerlord"
     },
     {
       "id": "library-murders-on-the-yangtze-river",
@@ -3165,7 +3877,15 @@
         "Steam screenshot 3, row 3, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 14.5,
+        "extra": 17.6,
+        "complete": 18.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/144932",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Murders on the Yangtze River"
     },
     {
       "id": "library-naruto-shippuden-ultimate-ninja-storm-3-full-burst",
@@ -3221,7 +3941,15 @@
         "Steam screenshot 3, row 3, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 9.0,
+        "extra": 20.0,
+        "complete": 39.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/34139",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Naruto Shippuden: Ultimate Ninja Storm 4"
     },
     {
       "id": "library-the-necromancer-s-tale",
@@ -3247,7 +3975,15 @@
         "Steam screenshot 3, row 3, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 29.9,
+        "extra": 30.0,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/143645",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Necromancer's Tale"
     },
     {
       "id": "library-nier-automata-game-of-the-yorha-edition",
@@ -3299,7 +4035,15 @@
         "Steam screenshot 3, row 3, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.5,
+        "extra": 76.7,
+        "complete": 155.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/20074",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "No Man's Sky"
     },
     {
       "id": "library-no-rest-for-the-wicked",
@@ -3325,7 +4069,15 @@
         "Steam screenshot 3, row 3, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/141835",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "No Rest for the Wicked"
     },
     {
       "id": "library-nobunaga-s-ambition-sphere-of-influence",
@@ -3351,7 +4103,15 @@
         "Steam screenshot 3, row 3, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown. Edition subtitle is too small to confirm; Sphere of Influence is tentative.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 33.8,
+        "extra": 72.1,
+        "complete": 1647.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/29866",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Nobunaga's Ambition: Sphere of Influence"
     },
     {
       "id": "library-outer-wilds",
@@ -3377,7 +4137,15 @@
         "Steam screenshot 3, row 3, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 17.1,
+        "extra": 22.8,
+        "complete": 29.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57527",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Outer Wilds"
     },
     {
       "id": "library-pacific-drive",
@@ -3412,7 +4180,15 @@
         "PlayStation screenshot 2, row 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 21.5,
+        "extra": 31.8,
+        "complete": 48.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/113597",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Pacific Drive"
     },
     {
       "id": "library-palworld",
@@ -3438,7 +4214,15 @@
         "Steam screenshot 4, row 1, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 66.0,
+        "extra": 106.1,
+        "complete": 129.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/102201",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Palworld"
     },
     {
       "id": "library-path-of-exile",
@@ -3464,7 +4248,15 @@
         "Steam screenshot 4, row 1, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown. Cover carries a seasonal subtitle; Path of Exile versus Path of Exile 2 requires confirmation.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 29.9,
+        "extra": 109.3,
+        "complete": 809.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/6938",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Path of Exile"
     },
     {
       "id": "library-pathfinder-wrath-of-the-righteous",
@@ -3534,7 +4326,15 @@
         "Steam screenshot 4, row 1, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 14.8,
+        "extra": 19.2,
+        "complete": 24.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/109237",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Pentiment"
     },
     {
       "id": "library-persona-3-reload",
@@ -3565,7 +4365,15 @@
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 65.5,
+        "extra": 86.0,
+        "complete": 100.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/129805",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 3 Reload"
     },
     {
       "id": "library-persona-4-golden",
@@ -3593,7 +4401,15 @@
         "Steam screenshot 4, row 1, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 66.9,
+        "extra": 84.3,
+        "complete": 132.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/6974",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 4 Golden"
     },
     {
       "id": "library-persona-5-strikers",
@@ -3621,7 +4437,15 @@
         "Steam screenshot 4, row 1, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 35.2,
+        "extra": 45.9,
+        "complete": 70.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/72069",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 5 Strikers"
     },
     {
       "id": "library-persona-5-tactica",
@@ -3649,7 +4473,15 @@
         "Steam screenshot 4, row 1, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 24.1,
+        "extra": 30.5,
+        "complete": 39.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/129806",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 5 Tactica"
     },
     {
       "id": "library-persona-5-the-phantom-x",
@@ -3677,7 +4509,15 @@
         "Steam screenshot 4, row 1, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 50.9,
+        "extra": 143.7,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/130122",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 5: The Phantom X"
     },
     {
       "id": "library-phantom-blade-zero",
@@ -3703,7 +4543,15 @@
         "Steam screenshot 4, row 1, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 31.6,
+        "extra": 43.2,
+        "complete": 47.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/129235",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Phantom Blade Zero"
     },
     {
       "id": "library-pillars-of-eternity",
@@ -3731,7 +4579,15 @@
         "Steam screenshot 4, row 1, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 36.3,
+        "extra": 64.4,
+        "complete": 111.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/13434",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Pillars of Eternity"
     },
     {
       "id": "library-pillars-of-eternity-ii-deadfire",
@@ -3759,7 +4615,15 @@
         "Steam screenshot 4, row 1, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 41.7,
+        "extra": 65.9,
+        "complete": 98.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/44045",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Pillars of Eternity II: Deadfire"
     },
     {
       "id": "library-pragmata",
@@ -3811,7 +4675,15 @@
         "Steam screenshot 4, row 2, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.1,
+        "extra": 30.2,
+        "complete": 59.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/85975",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Ready or Not"
     },
     {
       "id": "library-remnant-ii",
@@ -3837,7 +4709,15 @@
         "Steam screenshot 4, row 2, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 18.3,
+        "extra": 29.3,
+        "complete": 81.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/118248",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Remnant II"
     },
     {
       "id": "library-resident-evil-2-2019",
@@ -4031,7 +4911,15 @@
         "Steam screenshot 4, row 2, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 9.9,
+        "extra": 13.0,
+        "complete": 38.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/80038",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Resident Evil Village"
     },
     {
       "id": "library-re-zero-starting-life-in-another-world-the-prophecy-of-the-throne",
@@ -4057,7 +4945,15 @@
         "Steam screenshot 4, row 2, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.5,
+        "extra": 21.1,
+        "complete": 24.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/79530",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Re:ZERO - Starting Life in Another World: The Prophecy of the Throne"
     },
     {
       "id": "library-risk-of-rain-2",
@@ -4083,7 +4979,15 @@
         "Steam screenshot 4, row 2, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.0,
+        "extra": 44.4,
+        "complete": 149.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65967",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Risk of Rain 2"
     },
     {
       "id": "library-satisfactory",
@@ -4109,7 +5013,15 @@
         "Steam screenshot 4, row 2, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 111.3,
+        "extra": 147.9,
+        "complete": 219.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65835",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Satisfactory"
     },
     {
       "id": "library-sea-of-thieves",
@@ -4167,7 +5079,15 @@
       "metacritic": 88,
       "metacriticPlatform": "PC (Steam source)",
       "metacriticUrl": "https://www.metacritic.com/game/pc/sekiro-shadows-die-twice?ftag=MCD-06-10aaa1f",
-      "metadataChecked": "2026-11-27"
+      "metadataChecked": "2026-11-27",
+      "hltb": {
+        "main": 30.2,
+        "extra": 43.0,
+        "complete": 69.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57415",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Sekiro: Shadows Die Twice"
     },
     {
       "id": "library-shadow-tactics-blades-of-the-shogun",
@@ -4193,7 +5113,15 @@
         "Steam screenshot 4, row 3, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 24.9,
+        "extra": 30.5,
+        "complete": 56.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/38300",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Shadow Tactics: Blades of the Shogun"
     },
     {
       "id": "library-shadowrun-dragonfall-director-s-cut",
@@ -4221,7 +5149,15 @@
         "Steam screenshot 4, row 3, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 20.6,
+        "extra": 29.5,
+        "complete": 41.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/21118",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Shadowrun: Dragonfall - Director's Cut"
     },
     {
       "id": "library-shadowrun-hong-kong-extended-edition",
@@ -4277,7 +5213,15 @@
         "Steam screenshot 4, row 3, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.6,
+        "extra": 14.4,
+        "complete": 17.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/8367",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Shadowrun Returns"
     },
     {
       "id": "library-the-shell-part-i-inferno",
@@ -4305,7 +5249,15 @@
         "Steam screenshot 4, row 3, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 17.4,
+        "extra": 25.0,
+        "complete": 31.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/132320",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Shell Part I: Inferno"
     },
     {
       "id": "library-the-shell-part-ii-purgatorio",
@@ -4333,7 +5285,15 @@
         "Steam screenshot 4, row 3, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 30.3,
+        "extra": 43.5,
+        "complete": 48.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/149000",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Shell Part II: Purgatorio"
     },
     {
       "id": "library-the-shell-part-iii-paradiso",
@@ -4362,7 +5322,15 @@
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
       "playthroughs": [],
-      "appid": 3296790
+      "appid": 3296790,
+      "hltb": {
+        "main": 16.5,
+        "extra": 33.1,
+        "complete": 34.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/90548",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Shell Part III: Paradiso"
     },
     {
       "id": "library-sid-meier-s-civilization-vii",
@@ -4388,7 +5356,15 @@
         "Steam screenshot 4, row 3, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 19.2,
+        "extra": 31.2,
+        "complete": 103.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/151866",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Sid Meier's Civilization VII"
     },
     {
       "id": "library-silent-hill-2-2024",
@@ -4444,7 +5420,15 @@
         "Steam screenshot 4, row 3, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.8,
+        "extra": 16.5,
+        "complete": 34.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/114901",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Silent Hill f"
     },
     {
       "id": "library-slay-the-spire-2",
@@ -4470,7 +5454,15 @@
         "Steam screenshot 4, row 3, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 12.4,
+        "extra": 51.7,
+        "complete": 126.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/148484",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Slay the Spire II"
     },
     {
       "id": "library-solasta-crown-of-the-magister",
@@ -4498,7 +5490,15 @@
         "Steam screenshot 4, row 3, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 39.3,
+        "extra": 47.9,
+        "complete": 68.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/72265",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Solasta: Crown of the Magister"
     },
     {
       "id": "library-solasta-ii",
@@ -4552,7 +5552,15 @@
         "Steam screenshot 5, row 1, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 24.1,
+        "extra": 75.0,
+        "complete": 149.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57445",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Starfield"
     },
     {
       "id": "library-subnautica",
@@ -4578,7 +5586,15 @@
         "Steam screenshot 5, row 1, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 29.6,
+        "extra": 42.3,
+        "complete": 51.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/23740",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Subnautica"
     },
     {
       "id": "library-tainted-grail-the-fall-of-avalon",
@@ -4604,7 +5620,15 @@
         "Steam screenshot 5, row 1, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 27.4,
+        "extra": 55.8,
+        "complete": 70.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/93631",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Tainted Grail: The Fall of Avalon"
     },
     {
       "id": "library-the-thaumaturge",
@@ -4639,7 +5663,15 @@
         "PlayStation screenshot 4, row 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.\nPS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 16.7,
+        "extra": 25.8,
+        "complete": 38.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/124745",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Thaumaturge"
     },
     {
       "id": "library-total-war-shogun-2",
@@ -4667,7 +5699,15 @@
         "Steam screenshot 5, row 1, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 27.7,
+        "extra": 71.8,
+        "complete": 216.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/10548",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Total War: Shogun 2"
     },
     {
       "id": "library-total-war-three-kingdoms",
@@ -4695,7 +5735,15 @@
         "Steam screenshot 5, row 1, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 45.1,
+        "extra": 70.1,
+        "complete": 673.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/53677",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Total War: Three Kingdoms"
     },
     {
       "id": "library-total-war-warhammer",
@@ -4723,7 +5771,15 @@
         "Steam screenshot 5, row 1, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 33.8,
+        "extra": 71.0,
+        "complete": 185.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/34457",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Total War: Warhammer"
     },
     {
       "id": "library-total-war-warhammer-ii",
@@ -4751,7 +5807,15 @@
         "Steam screenshot 5, row 1, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 40.2,
+        "extra": 166.9,
+        "complete": 801.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/47252",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Total War: Warhammer II"
     },
     {
       "id": "library-trails-in-the-sky-2nd-chapter",
@@ -4779,7 +5843,15 @@
         "Steam screenshot 5, row 1, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 47.5,
+        "extra": 77.6,
+        "complete": 88.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/179203",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Trails in the Sky 2nd Chapter"
     },
     {
       "id": "library-troubleshooter-abandoned-children",
@@ -4805,7 +5877,15 @@
         "Steam screenshot 5, row 1, column 10 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 84.5,
+        "extra": 111.0,
+        "complete": 163.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/59875",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Troubleshooter: Abandoned Children"
     },
     {
       "id": "library-two-point-museum",
@@ -4831,7 +5911,15 @@
         "Steam screenshot 5, row 1, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 44.9,
+        "extra": 62.8,
+        "complete": 95.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/155380",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Two Point Museum"
     },
     {
       "id": "library-tyranny",
@@ -4857,7 +5945,15 @@
         "Steam screenshot 5, row 1, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 20.5,
+        "extra": 35.1,
+        "complete": 56.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/36184",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Tyranny"
     },
     {
       "id": "library-undertale",
@@ -4883,7 +5979,15 @@
         "Steam screenshot 5, row 1, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 7.0,
+        "extra": 11.3,
+        "complete": 20.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/30385",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Undertale"
     },
     {
       "id": "library-v-rising",
@@ -4909,7 +6013,15 @@
         "Steam screenshot 5, row 2, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 50.6,
+        "extra": 67.7,
+        "complete": 84.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/100069",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "V Rising"
     },
     {
       "id": "library-valheim",
@@ -4935,7 +6047,15 @@
         "Steam screenshot 5, row 2, column 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 110.8,
+        "extra": 162.2,
+        "complete": 260.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/87873",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Valheim"
     },
     {
       "id": "library-victoria-3",
@@ -4961,7 +6081,15 @@
         "Steam screenshot 5, row 2, column 3 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 70.7,
+        "extra": 195.7,
+        "complete": 655.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/92518",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Victoria 3"
     },
     {
       "id": "library-warhammer-40-000-rogue-trader",
@@ -4989,7 +6117,15 @@
         "Steam screenshot 5, row 2, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 73.7,
+        "extra": 104.7,
+        "complete": 157.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/108941",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Warhammer 40,000: Rogue Trader"
     },
     {
       "id": "library-warhammer-end-times-vermintide",
@@ -5017,7 +6153,15 @@
         "Steam screenshot 5, row 2, column 5 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 8.4,
+        "extra": 28.2,
+        "complete": 146.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/30662",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Warhammer: End Times - Vermintide"
     },
     {
       "id": "library-warhammer-vermintide-2",
@@ -5045,7 +6189,15 @@
         "Steam screenshot 5, row 2, column 6 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.8,
+        "extra": 28.5,
+        "complete": 124.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/51768",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Warhammer: Vermintide 2"
     },
     {
       "id": "library-wasteland-3",
@@ -5071,7 +6223,15 @@
         "Steam screenshot 5, row 2, column 7 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 36.2,
+        "extra": 49.5,
+        "complete": 75.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/42532",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Wasteland 3"
     },
     {
       "id": "library-watch-dogs-2",
@@ -5097,7 +6257,15 @@
         "Steam screenshot 5, row 2, column 8 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 19.5,
+        "extra": 31.8,
+        "complete": 46.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/37861",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Watch Dogs 2"
     },
     {
       "id": "library-where-winds-meet",
@@ -5123,7 +6291,15 @@
         "Steam screenshot 5, row 2, column 9 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 36.2,
+        "extra": 100.9,
+        "complete": 144.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/112678",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Where Winds Meet"
     },
     {
       "id": "library-windrose",
@@ -5175,7 +6351,15 @@
         "Steam screenshot 5, row 2, column 11 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 23.6,
+        "extra": 27.1,
+        "complete": 34.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65500",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Witch on the Holy Night"
     },
     {
       "id": "library-wuchang-fallen-feathers",
@@ -5201,7 +6385,15 @@
         "Steam screenshot 5, row 2, column 12 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 30.2,
+        "extra": 39.0,
+        "complete": 48.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/152015",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Wuchang: Fallen Feathers"
     },
     {
       "id": "library-xcom-2",
@@ -5227,7 +6419,15 @@
         "Steam screenshot 5, row 2, column 13 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 33.3,
+        "extra": 48.2,
+        "complete": 89.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/28279",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "XCOM 2"
     },
     {
       "id": "library-yakuza-0-director-s-cut",
@@ -5255,7 +6455,15 @@
         "Steam screenshot 5, row 3, column 1 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 30.9,
+        "extra": 55.2,
+        "complete": 121.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/174903",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Yakuza 0 Director's Cut"
     },
     {
       "id": "library-yakuza-kiwami",
@@ -5339,7 +6547,15 @@
         "Steam screenshot 5, row 3, column 4 (2026-11-26)"
       ],
       "importNotes": "Visible in the Steam library screenshot. Purchase versus shared-library access is not distinguishable; completion and playtime are unknown.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 46.1,
+        "extra": 68.0,
+        "complete": 103.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/71931",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Yakuza: Like a Dragon"
     },
     {
       "id": "library-zero-paradox-director-s-cut",
@@ -5427,7 +6643,15 @@
         "Cover artwork: exact Steam store title match ONE PIECE ODYSSEY at https://store.steampowered.com/app/814000/ (artwork only; no ownership inference)"
       ],
       "importNotes": "Visible in the PlayStation library without a PS Plus badge. Purchase versus another entitlement is not independently verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 34.0,
+        "extra": 46.3,
+        "complete": 59.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/106222",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "One Piece Odyssey"
     },
     {
       "id": "library-red-dead-redemption-2",
@@ -5458,7 +6682,15 @@
       "playthroughs": [],
       "kind": "Game",
       "parent": "",
-      "appid": 1174180
+      "appid": 1174180,
+      "hltb": {
+        "main": 50.7,
+        "extra": 84.6,
+        "complete": 196.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/27100",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Red Dead Redemption 2"
     },
     {
       "id": "library-the-witcher-3-wild-hunt",
@@ -5531,7 +6763,15 @@
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 101.3,
+        "extra": 122.6,
+        "complete": 140.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/66630",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Persona 5 Royal"
     },
     {
       "id": "library-monster-hunter-stories-2-wings-of-ruin",
@@ -5560,7 +6800,15 @@
         "Cover artwork: exact Steam store title match Monster Hunter Stories 2: Wings of Ruin at https://store.steampowered.com/app/1277400/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 41.4,
+        "extra": 60.1,
+        "complete": 140.7
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/83164",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Monster Hunter Stories 2: Wings of Ruin"
     },
     {
       "id": "library-melty-blood-type-lumina",
@@ -5589,7 +6837,15 @@
         "Cover artwork: exact Steam store title match MELTY BLOOD: TYPE LUMINA at https://store.steampowered.com/app/1372280/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 4.2,
+        "extra": 11.8,
+        "complete": 20.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/98230",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Melty Blood: Type Lumina"
     },
     {
       "id": "library-marvel-s-spider-man-remastered",
@@ -5616,7 +6872,15 @@
         "Cover artwork: exact Steam store title match Marvel’s Spider-Man Remastered at https://store.steampowered.com/app/1817070/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 17.9,
+        "extra": 28.9,
+        "complete": 44.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/70093",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Marvel's Spider-Man Remastered"
     },
     {
       "id": "library-indika",
@@ -5643,7 +6907,15 @@
         "Cover artwork: exact Steam store title match INDIKA at https://store.steampowered.com/app/1373960/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 4.1,
+        "extra": 4.5,
+        "complete": 5.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/139446",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Indika"
     },
     {
       "id": "library-heavy-rain",
@@ -5670,7 +6942,15 @@
         "Cover artwork: exact Steam store title match Heavy Rain at https://store.steampowered.com/app/960910/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.0,
+        "extra": 12.1,
+        "complete": 22.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/4377",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Heavy Rain"
     },
     {
       "id": "library-granblue-fantasy-relink",
@@ -5706,7 +6986,15 @@
         "Cover artwork: exact Steam store title match Granblue Fantasy: Relink at https://store.steampowered.com/app/881020/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 15.6,
+        "extra": 32.0,
+        "complete": 132.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/66500",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Granblue Fantasy: Relink"
     },
     {
       "id": "library-fate-samurai-remnant",
@@ -5744,7 +7032,15 @@
         "Cover artwork: exact Steam store title match Fate/Samurai Remnant at https://store.steampowered.com/app/1902690/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 31.4,
+        "extra": 40.5,
+        "complete": 63.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/120441",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Fate/Samurai Remnant"
     },
     {
       "id": "library-detroit-become-human",
@@ -5771,7 +7067,15 @@
         "Cover artwork: exact Steam store title match Detroit: Become Human at https://store.steampowered.com/app/1222140/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 12.1,
+        "extra": 15.8,
+        "complete": 32.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/31388",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Detroit: Become Human"
     },
     {
       "id": "library-demon-s-souls-2020",
@@ -5826,7 +7130,15 @@
         "Cover artwork: exact Steam store title match DEATH STRANDING DIRECTOR'S CUT at https://store.steampowered.com/app/1850570/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 38.1,
+        "extra": 59.8,
+        "complete": 111.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/93457",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Death Stranding: Director's Cut"
     },
     {
       "id": "library-darkest-dungeon-ii",
@@ -5862,7 +7174,15 @@
         "Cover artwork: exact Steam store title match Darkest Dungeon® II at https://store.steampowered.com/app/1940340/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 33.2,
+        "extra": 70.1,
+        "complete": 99.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/85972",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Darkest Dungeon II"
     },
     {
       "id": "library-crime-boss-rockay-city",
@@ -5889,7 +7209,15 @@
         "Cover artwork: exact Steam store title match Crime Boss: Rockay City at https://store.steampowered.com/app/2933080/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 11.7,
+        "extra": 18.1,
+        "complete": 46.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/118228",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Crime Boss: Rockay City"
     },
     {
       "id": "library-coral-island",
@@ -5916,7 +7244,15 @@
         "Cover artwork: exact Steam store title match Coral Island at https://store.steampowered.com/app/1158160/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 56.6,
+        "extra": 120.5,
+        "complete": 183.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/92087",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Coral Island"
     },
     {
       "id": "library-call-of-cthulhu",
@@ -5943,7 +7279,15 @@
         "Cover artwork: exact Steam store title match Call of Cthulhu® at https://store.steampowered.com/app/399810/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 8.2,
+        "extra": 9.8,
+        "complete": 13.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/62073",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Call of Cthulhu"
     },
     {
       "id": "library-blue-prince",
@@ -5970,7 +7314,15 @@
         "Cover artwork: exact Steam store title match Blue Prince at https://store.steampowered.com/app/1569580/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 18.4,
+        "extra": 36.6,
+        "complete": 104.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/136426",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Blue Prince"
     },
     {
       "id": "library-bloodborne",
@@ -6023,7 +7375,15 @@
         "Cover artwork: exact Steam store title match A Space for the Unbound at https://store.steampowered.com/app/1201270/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.0,
+        "extra": 10.9,
+        "complete": 12.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/78881",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "A Space For The Unbound"
     },
     {
       "id": "library-until-dawn-2024",
@@ -6076,7 +7436,15 @@
         "Cover artwork: exact Steam store title match STORY OF SEASONS: A Wonderful Life at https://store.steampowered.com/app/2111170/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.0,
+        "extra": 73.9,
+        "complete": 108.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/113545",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Story of Seasons: A Wonderful Life"
     },
     {
       "id": "library-still-wakes-the-deep",
@@ -6103,7 +7471,15 @@
         "Cover artwork: exact Steam store title match Still Wakes the Deep at https://store.steampowered.com/app/1622910/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 4.6,
+        "extra": 5.6,
+        "complete": 8.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/129960",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Still Wakes The Deep"
     },
     {
       "id": "library-marathon",
@@ -6159,7 +7535,15 @@
         "PlayStation screenshot 5, row 2 (2026-11-26)"
       ],
       "importNotes": "Visible in the PlayStation library without a PS Plus badge. Purchase versus another entitlement is not independently verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 22.7,
+        "extra": 37.4,
+        "complete": 57.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/97758",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Stellar Blade"
     },
     {
       "id": "library-baldur-s-gate-3",
@@ -6189,7 +7573,15 @@
       "importNotes": "Visible in the PlayStation library without a PS Plus badge. Purchase versus another entitlement is not independently verified.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 73.2,
+        "extra": 117.4,
+        "complete": 181.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/68033",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Baldur's Gate 3"
     },
     {
       "id": "library-mindseye",
@@ -6216,7 +7608,15 @@
         "Cover artwork: exact Steam store title match MindsEye at https://store.steampowered.com/app/3265250/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.3,
+        "extra": 11.9,
+        "complete": 12.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/158232",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "MindsEye"
     },
     {
       "id": "library-ai-the-somnium-files-nirvana-initiative",
@@ -6242,7 +7642,15 @@
         "PlayStation screenshot 5, row 5 (2026-11-26)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 26.4,
+        "extra": 31.3,
+        "complete": 36.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/94740",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "AI: The Somnium Files - nirvanA Initiative"
     },
     {
       "id": "library-mlb-the-show-26",
@@ -6294,7 +7702,15 @@
         "PlayStation screenshot 5, row 8 (2026-11-26)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 17.4,
+        "extra": 26.0,
+        "complete": 33.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/65968",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Vampire: The Masquerade - Bloodlines 2"
     },
     {
       "id": "library-cyberpunk-2077",
@@ -6334,7 +7750,15 @@
       "playthroughs": [],
       "kind": "Game",
       "parent": "",
-      "appid": 1091500
+      "appid": 1091500,
+      "hltb": {
+        "main": 26.2,
+        "extra": 63.3,
+        "complete": 109.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/2127",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Cyberpunk 2077"
     },
     {
       "id": "library-the-crew-motorfest",
@@ -6370,7 +7794,15 @@
         "Cover artwork: exact Steam store title match The Crew Motorfest at https://store.steampowered.com/app/2698940/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 21.7,
+        "extra": 36.9,
+        "complete": 43.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/130044",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Crew Motorfest"
     },
     {
       "id": "library-grand-theft-auto-v",
@@ -6400,7 +7832,15 @@
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 32.1,
+        "extra": 51.1,
+        "complete": 89.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/4064",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Grand Theft Auto V"
     },
     {
       "id": "library-warhammer-40-000-darktide",
@@ -6466,7 +7906,15 @@
         "Cover artwork: exact Steam store title match Nickelodeon All-Star Brawl 2 at https://store.steampowered.com/app/2017080/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 4.4,
+        "extra": 7.7,
+        "complete": 22.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/132131",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Nickelodeon All-Star Brawl 2"
     },
     {
       "id": "library-ea-sports-fc-26",
@@ -6493,7 +7941,15 @@
         "PlayStation screenshot 6, row 6 (2026-11-26)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified. Two identical PS5 rows in screenshot 6 were consolidated.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 30.0,
+        "extra": 74.4,
+        "complete": 156.8
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/171044",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "EA Sports FC 26"
     },
     {
       "id": "library-grounded",
@@ -6529,7 +7985,15 @@
         "Cover artwork: exact Steam store title match Grounded at https://store.steampowered.com/app/962130/ (artwork only; no ownership inference)"
       ],
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 33.8,
+        "extra": 70.8,
+        "complete": 108.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/77857",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Grounded"
     },
     {
       "id": "library-clair-obscur-expedition-33",
@@ -6559,7 +8023,15 @@
       "importNotes": "PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 29.3,
+        "extra": 46.3,
+        "complete": 68.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/152016",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Clair Obscur: Expedition 33"
     },
     {
       "id": "library-tsukihime-a-piece-of-blue-glass-moon",
@@ -6782,7 +8254,15 @@
         "User physical-game list (2026-11-27)"
       ],
       "importNotes": "Screenshot shows base artwork; native edition is not legible. Kept separately from user-reported Switch 2 physical entitlement.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 61.8,
+        "extra": 104.9,
+        "complete": 254.9
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/42835",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Xenoblade Chronicles 2"
     },
     {
       "id": "library-xenoblade-chronicles-3",
@@ -6838,7 +8318,15 @@
         "Nintendo screenshot, tile 9 (2026-11-26)"
       ],
       "importNotes": "Switch versus Switch 2 edition is not legible in the screenshot.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 37.7,
+        "extra": 46.0,
+        "complete": 62.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/169173",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy Tactics: The Ivalice Chronicles"
     },
     {
       "id": "library-fire-emblem-three-houses",
@@ -6924,7 +8412,15 @@
         "Cover artwork from https://store.steampowered.com/app/936790/ (artwork only; does not imply Steam ownership)"
       ],
       "importNotes": "",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 10.2,
+        "extra": 12.1,
+        "complete": 13.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/89877",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Life Is Strange: True Colors"
     },
     {
       "id": "library-dragon-quest-iii-hd-2d-remake",
@@ -6953,7 +8449,15 @@
         "Cover artwork from https://store.steampowered.com/app/2701660/ (artwork only; does not imply Steam ownership)"
       ],
       "importNotes": "",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.7,
+        "extra": 43.9,
+        "complete": 66.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/92790",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dragon Quest III HD-2D Remake"
     },
     {
       "id": "library-dragon-quest-i-ii-hd-2d-remake",
@@ -6982,7 +8486,15 @@
         "Cover artwork from https://store.steampowered.com/app/2893570/ (artwork only; does not imply Steam ownership)"
       ],
       "importNotes": "",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 32.7,
+        "extra": 43.9,
+        "complete": 66.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/92790",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Dragon Quest III HD-2D Remake"
     },
     {
       "id": "library-steins-gate-re-boot",
@@ -7011,7 +8523,15 @@
         "Artwork from Steam store search for app 4012810 (artwork only; does not imply Steam ownership)"
       ],
       "importNotes": "User-reported Switch 2 physical copy; exact package edition not independently checked.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 25.0,
+        "extra": null,
+        "complete": 34.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/177552",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Steins;Gate RE:BOOT"
     },
     {
       "id": "library-final-fantasy-i-pixel-remaster",
@@ -7220,7 +8740,15 @@
         "Cover artwork from https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
       ],
       "importNotes": "",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 20.0,
+        "extra": 24.4,
+        "complete": 28.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/187305",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Zelda: Ocarina of Time"
     },
     {
       "id": "library-the-legend-of-zelda-breath-of-the-wild",
@@ -7249,7 +8777,15 @@
         "Cover artwork from https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-switch-2/"
       ],
       "importNotes": "Reported as a Switch 2 physical game; confirm whether this is the Switch 2 Edition or a backward-compatible Switch cartridge.",
-      "playthroughs": []
+      "playthroughs": [],
+      "hltb": {
+        "main": 50.3,
+        "extra": 98.4,
+        "complete": 193.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/38019",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Legend of Zelda: Breath of the Wild"
     },
     {
       "id": "library-the-legend-of-zelda-tears-of-the-kingdom",
@@ -7365,7 +8901,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 16.0,
+        "extra": 21.4,
+        "complete": 28.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/144799",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Until Then"
     },
     {
       "id": "library-onimusha-way-of-the-sword",
@@ -7542,7 +9086,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 38.3,
+        "extra": 59.5,
+        "complete": 82.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/83152",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Final Fantasy XVI"
     },
     {
       "id": "library-forza-horizon-6",
@@ -7599,7 +9151,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 16.4,
+        "extra": 30.6,
+        "complete": 58.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/102750",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Vampire Survivors"
     },
     {
       "id": "library-sid-meier-s-civilization-vi",
@@ -7628,7 +9188,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 23.3,
+        "extra": 101.4,
+        "complete": 399.6
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/37867",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Sid Meier's Civilization VI"
     },
     {
       "id": "library-nier-replicant-ver-1-22474487139",
@@ -7656,7 +9224,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 20.1,
+        "extra": 40.7,
+        "complete": 70.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/76406",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "NieR Replicant ver.1.22474487139..."
     },
     {
       "id": "library-melatonin",
@@ -7685,7 +9261,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 2.1,
+        "extra": 3.3,
+        "complete": 9.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/109178",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Melatonin"
     },
     {
       "id": "library-marvel-rivals",
@@ -7743,7 +9327,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 10.6,
+        "extra": 25.2,
+        "complete": 56.1
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/41585",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Frostpunk"
     },
     {
       "id": "library-danganronpa-trigger-happy-havoc",
@@ -7774,7 +9366,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": null,
+        "extra": null,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/44293",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Danganronpa Trigger Happy Havoc"
     },
     {
       "id": "library-arc-raiders",
@@ -7891,7 +9491,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 13.5,
+        "extra": 35.8,
+        "complete": 83.0
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/86515",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Outlast Trials"
     },
     {
       "id": "library-firewatch",
@@ -7920,7 +9528,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 4.1,
+        "extra": 4.7,
+        "complete": 5.2
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/26806",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Firewatch"
     },
     {
       "id": "library-dispatch",
@@ -8038,7 +9654,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 21.3,
+        "extra": 46.8,
+        "complete": 143.4
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/93948",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Forza Horizon 5"
     },
     {
       "id": "library-disco-elysium-the-final-cut",
@@ -8066,7 +9690,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 23.7,
+        "extra": 33.3,
+        "complete": 48.5
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/57335",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Disco Elysium"
     },
     {
       "id": "library-cyberpunk-2077-phantom-liberty",
@@ -8122,7 +9754,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Played. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 21.8,
+        "extra": 46.2,
+        "complete": 79.3
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/46427",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "The Crew 2"
     },
     {
       "id": "library-grand-theft-auto-vi",
@@ -8150,7 +9790,15 @@
       "importNotes": "Historical play is recorded; platform and current ownership are not shown in this screenshot.\nBackloggd screenshot status: Playing. Ratings and completion dates are not visible; no score or finish date inferred.",
       "playthroughs": [],
       "kind": "Game",
-      "parent": ""
+      "parent": "",
+      "hltb": {
+        "main": 48.3,
+        "extra": 71.1,
+        "complete": null
+      },
+      "hltbUrl": "https://howlongtobeat.com/game/104609",
+      "hltbChecked": "2026-11-27",
+      "hltbSourceTitle": "Grand Theft Auto VI"
     }
   ]
 }

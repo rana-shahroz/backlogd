@@ -118,6 +118,12 @@ if critic_file.exists():
    if g['id']==key:
     g.update({k:v for k,v in metadata.items() if k!='source'});g['sources'].append('PC critic score reported by Steam: '+metadata['source'])
 
+hltb_file=ROOT/'imports/hltb-metadata.json'
+if hltb_file.exists():
+ metadata=json.loads(hltb_file.read_text())
+ for g in games.values():
+  if g['id'] in metadata:g.update(metadata[g['id']])
+
 result={'version':1,'datasetRevision':'library-import-2026-11-27-v1','games':list(games.values())}
 (ROOT/'seed.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'imports/library-import.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
