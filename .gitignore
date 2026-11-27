@@ -4,3 +4,9 @@ node_modules/
 !.env.example
 *.local.json
 playwright-results/
+steam-ss/
+psn-ss/
+sw2-ss/
+imports/raw/
+
+Screenshot*.png

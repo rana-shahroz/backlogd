@@ -1,6 +1,6 @@
-export const STATUSES=['Unsorted','Backlog','Up next','Playing','Paused','Finished','Completed 100%','Dropped','Wishlist'];
-export const PLATFORMS=['Steam','PS5','Switch 2','Switch','Other'];
-export const OWNERSHIP=['Digital','Physical','PS Plus catalog','PS Plus claimed','Borrowed','Not owned'];
+export const STATUSES=['Unsorted','Played','Backlog','Up next','Playing','Paused','Finished','Completed 100%','Dropped','Wishlist'];
+export const PLATFORMS=['Steam','PS5','PS4','Switch 2','Switch','Unspecified','Other'];
+export const OWNERSHIP=['Digital','Physical','PS Plus catalog','PS Plus claimed','PS Plus (unverified)','Library access','Bundle code','Bundle code (unredeemed)','Free trial','Unknown','Borrowed','Not owned'];
 export function uid(){return globalThis.crypto?.randomUUID?.() ?? `g-${Date.now()}-${Math.random().toString(36).slice(2)}`;}
 export function escape(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 export function safeUrl(s){if(!s)return '';try{const u=new URL(s,'https://backlogd.invalid/');return ['https:','http:'].includes(u.protocol)?s:'';}catch{return '';}}
@@ -13,13 +13,13 @@ export function normalizeGame(raw){
  const copies=Array.isArray(raw.copies)&&raw.copies.length?raw.copies:[{platform:raw.platform||'Steam',ownership:OWNERSHIP.includes(raw.ownership)?raw.ownership:raw.status==='Wishlist'?'Not owned':'Digital'}];
  return {id:text(raw.id||uid(),100),title:text(raw.title||raw.name,200).trim(),appid:Number.isSafeInteger(appid)&&appid>0?appid:null,
   cover:safeUrl(text(raw.cover,1500)),status:STATUSES.includes(raw.status)?raw.status:'Unsorted',
-  copies:copies.slice(0,20).map(c=>({platform:PLATFORMS.includes(c.platform)?c.platform:'Other',ownership:OWNERSHIP.includes(c.ownership)?c.ownership:'Digital'})),
+  copies:copies.slice(0,20).map(c=>({platform:PLATFORMS.includes(c.platform)?c.platform:'Other',ownership:OWNERSHIP.includes(c.ownership)?c.ownership:'Digital',edition:text(c.edition,200),bundle:text(c.bundle,200),source:text(c.source,500),accessChecked:date(c.accessChecked)})),
   playingOn:PLATFORMS.includes(raw.playingOn??raw.playingon)?(raw.playingOn??raw.playingon):copies[0].platform,
   collections:(Array.isArray(raw.collections)?raw.collections:String(raw.collections||'').split(';')).map(x=>text(x,100).trim()).filter(Boolean).slice(0,30),
-  series:text(raw.series,100),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
+  series:text(raw.series,100),kind:raw.kind==='Expansion'?'Expansion':'Game',parent:text(raw.parent,200),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
   hltb:{main:num(raw.hltb?.main),extra:num(raw.hltb?.extra),complete:num(raw.hltb?.complete)},hltbUrl:safeUrl(text(raw.hltbUrl,1000)),metadataChecked:date(raw.metadataChecked),
   steamMinutes:num(raw.steamMinutes??raw.playtime_forever),purchaseYear:num(raw.purchaseYear??raw.purchaseyear,2100),exclusive:text(raw.exclusive,100),notes:text(raw.notes,20000),
-  sample:raw.sample===true,addedAt:text(raw.addedAt||new Date().toISOString(),40),
+  sources:(Array.isArray(raw.sources)?raw.sources:[]).map(x=>text(x,1000)).slice(0,100),importNotes:text(raw.importNotes,12000),sample:raw.sample===true,addedAt:text(raw.addedAt||new Date().toISOString(),40),
   playthroughs:(Array.isArray(raw.playthroughs)?raw.playthroughs:[]).slice(0,1000).map(p=>({id:text(p.id||uid(),100),platform:PLATFORMS.includes(p.platform)?p.platform:'Steam',start:date(p.start),end:date(p.end),hours:num(p.hours),rating:num(p.rating,10),notes:text(p.notes,20000)}))};
 }
 export function normalizeLibrary(raw){
@@ -28,8 +28,8 @@ export function normalizeLibrary(raw){
  const games=raw.games.map(normalizeGame);if(new Set(games.map(g=>g.id)).size!==games.length)throw Error('Duplicate game IDs in backup.');
  return {version:1,games};
 }
-export function filterGames(games,{q='',platform='',status='',view='library',collection='',sort='title'}={}){
- const query=q.toLowerCase().trim();let out=games.filter(g=>(!query||[g.title,g.series,...g.collections].join(' ').toLowerCase().includes(query))&&(!platform||g.copies.some(c=>c.platform===platform))&&(!status||g.status===status)&&(!collection||g.collections.includes(collection)||g.series===collection)&&(view!=='up-next'||g.status==='Up next')&&(view!=='wishlist'||g.status==='Wishlist'));
+export function filterGames(games,{q='',platform='',access='',status='',view='library',collection='',sort='title'}={}){
+ const query=q.toLowerCase().trim();let out=games.filter(g=>(!query||[g.title,g.series,...g.collections].join(' ').toLowerCase().includes(query))&&(!platform||g.copies.some(c=>c.platform===platform))&&(!access||g.copies.some(c=>access==='physical'?c.ownership==='Physical':access==='plus'?c.ownership.startsWith('PS Plus'):access==='review'?['Library access','Bundle code','Bundle code (unredeemed)','PS Plus (unverified)','Unknown'].includes(c.ownership):true))&&(!status||g.status===status)&&(!collection||g.collections.includes(collection)||g.series===collection)&&(view!=='up-next'||g.status==='Up next')&&(view!=='wishlist'||g.status==='Wishlist'));
  return out.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1)||a.title.localeCompare(b.title):sort==='length'?(a.hltb.main??Infinity)-(b.hltb.main??Infinity)||a.title.localeCompare(b.title):sort==='recent'?b.addedAt.localeCompare(a.addedAt):a.title.localeCompare(b.title));
 }
 export function parseCSV(s){
@@ -50,4 +50,24 @@ export function mergeGames(existing,incoming,removeSamples=false){
  if(match){for(const c of game.copies)if(!match.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership))match.copies.push(c);if(game.steamMinutes!=null)match.steamMinutes=game.steamMinutes;skipped++;}
  else{out.push(structuredClone(game));added++;}}
  return {games:out,added,skipped};
+}
+
+// Explicit reviewed-library upgrade: preserve personal work, discard only untouched demo entries.
+export function mergeCurated(existing, incoming){
+ const titleKey=s=>s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');
+ const personal=g=>g.status!=='Unsorted'||g.rating!=null||g.notes||g.playthroughs.length||g.collections.length||g.purchaseYear!=null;
+ const result=incoming.map(g=>structuredClone(g));
+ for(const old of existing){
+  const found=result.find(g=>g.id===old.id||(g.appid&&g.appid===old.appid)||titleKey(g.title)===titleKey(old.title));
+  if(!found){if(!old.sample||personal(old))result.push(structuredClone(old));continue;}
+  if(!old.sample){for(const c of old.copies)if(!found.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership&&x.edition===c.edition&&x.bundle===c.bundle))found.copies.push(structuredClone(c));}
+  if(!old.sample||personal(old)){
+   for(const key of ['status','rating','notes','playthroughs','playingOn','purchaseYear'])found[key]=structuredClone(old[key]);
+   found.collections=[...new Set([...found.collections,...old.collections])];
+   if(old.steamMinutes!=null)found.steamMinutes=old.steamMinutes;
+   if(old.metacritic!=null)for(const key of ['metacritic','metacriticPlatform','metacriticUrl'])found[key]=old[key];
+   if(Object.values(old.hltb).some(v=>v!=null)){found.hltb=old.hltb;found.hltbUrl=old.hltbUrl;}
+  }
+ }
+ return result;
 }

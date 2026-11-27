@@ -14,3 +14,8 @@ test('Invalid ratings/hours normalize to unknown',()=>{const g=game({rating:11,h
 test('CSV purchase year survives case-insensitive headers',()=>{const {games}=parseImport('title,platform,status,purchaseYear\nNext adventure,PS5,Wishlist,2027\n','wishlist.csv');assert.equal(games[0].purchaseYear,2027);assert.equal(games[0].copies[0].ownership,'Not owned');});
 
 test('CSV retains physical and subscription ownership and playing platform',()=>{const {games}=parseImport('title,platform,ownership,playingOn\nPhysical game,Switch 2,Physical,Switch 2\nClaimed game,PS5,PS Plus claimed,PS5\n','library.csv');assert.equal(games[0].copies[0].ownership,'Physical');assert.equal(games[0].playingOn,'Switch 2');assert.equal(games[1].copies[0].ownership,'PS Plus claimed');});
+
+test('Import provenance, native PS4 version, unredeemed code and expansion identity survive round trip',()=>{
+ const g=game({copies:[{platform:'PS4',ownership:'Bundle code (unredeemed)',bundle:'Life is Strange Collection',source:'User',edition:'Code',accessChecked:'2026-11-26'}],kind:'Expansion',parent:'Base game',sources:['Screenshot 1'],importNotes:'Not redeemed',status:'Played'});
+ assert.equal(g.copies[0].platform,'PS4');assert.equal(g.copies[0].ownership,'Bundle code (unredeemed)');assert.equal(g.kind,'Expansion');assert.deepEqual(normalizeLibrary({version:1,games:[g]}).games[0],g);
+});

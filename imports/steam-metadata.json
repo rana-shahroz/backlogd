@@ -1,0 +1,58 @@
+{
+  "library-dark-souls-iii": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dark-souls-iii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=374320&l=english&cc=us"
+  },
+  "library-elden-ring": {
+    "metacritic": 94,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/elden-ring?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1245620&l=english&cc=us"
+  },
+  "library-god-of-war": {
+    "metacritic": 93,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/god-of-war?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1593500&l=english&cc=us"
+  },
+  "library-hades": {
+    "metacritic": 93,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hades?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1145360&l=english&cc=us"
+  },
+  "library-hogwarts-legacy": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hogwarts-legacy?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=990080&l=english&cc=us"
+  },
+  "library-hollow-knight": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hollow-knight?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=367520&l=english&cc=us"
+  },
+  "library-monster-hunter-world": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/monster-hunter-world?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=582010&l=english&cc=us"
+  },
+  "library-sekiro-shadows-die-twice": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/sekiro-shadows-die-twice?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=814380&l=english&cc=us"
+  }
+}

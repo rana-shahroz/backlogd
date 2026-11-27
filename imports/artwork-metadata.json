@@ -1,0 +1,287 @@
+{
+  "life-is-strange-true-colors": {
+    "cover": "./assets/library/official-life-is-strange-true-colors.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/936790/ (artwork only; does not imply Steam ownership)"
+  },
+  "dragon-quest-iii-hd-2d-remake": {
+    "cover": "./assets/library/official-dragon-quest-iii-hd-2d-remake.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/2701660/ (artwork only; does not imply Steam ownership)"
+  },
+  "dragon-quest-i-ii-hd-2d-remake": {
+    "cover": "./assets/library/official-dragon-quest-i-ii-hd-2d-remake.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/2893570/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-i-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-i-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173770/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-ii-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-ii-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173780/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-iii-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-iii-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173790/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-iv-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-iv-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173800/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-v-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-v-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173810/ (artwork only; does not imply Steam ownership)"
+  },
+  "final-fantasy-vi-pixel-remaster": {
+    "cover": "./assets/library/official-final-fantasy-vi-pixel-remaster.jpg",
+    "source": "Cover artwork from https://store.steampowered.com/app/1173820/ (artwork only; does not imply Steam ownership)"
+  },
+  "the-legend-of-zelda-ocarina-of-time-2026": {
+    "cover": "./assets/library/official-the-legend-of-zelda-ocarina-of-time-2026.jpg",
+    "source": "Cover artwork from https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
+  },
+  "the-legend-of-zelda-breath-of-the-wild": {
+    "cover": "./assets/library/official-the-legend-of-zelda-breath-of-the-wild.jpg",
+    "source": "Cover artwork from https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition-switch-2/"
+  },
+  "the-legend-of-zelda-tears-of-the-kingdom": {
+    "cover": "./assets/library/official-the-legend-of-zelda-tears-of-the-kingdom.jpg",
+    "source": "Cover artwork from https://www.nintendo.com/us/store/products/the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition-switch-2/"
+  },
+  "xenoblade-chronicles-x-definitive-edition": {
+    "cover": "./assets/library/official-xenoblade-chronicles-x-definitive-edition.jpg",
+    "source": "Cover artwork from https://www.nintendo.com/us/store/products/xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition-switch-2/"
+  },
+  "xenoblade-chronicles-definitive-edition": {
+    "cover": "./assets/library/official-xenoblade-chronicles-definitive-edition.jpg",
+    "source": "Cover artwork from https://www.nintendo.com/us/store/products/xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition-125670/"
+  },
+  "steins-gate-re-boot": {
+    "cover": "./assets/library/official-steins-gate-re-boot.jpg",
+    "source": "Artwork from Steam store search for app 4012810 (artwork only; does not imply Steam ownership)"
+  },
+  "one-piece-odyssey": {
+    "cover": "./assets/library/hd-one-piece-odyssey.jpg",
+    "source": "Cover artwork: exact Steam store title match ONE PIECE ODYSSEY at https://store.steampowered.com/app/814000/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "red-dead-redemption-2": {
+    "cover": "./assets/library/hd-red-dead-redemption-2.jpg",
+    "source": "Cover artwork: exact Steam store title match Red Dead Redemption 2 at https://store.steampowered.com/app/1174180/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "persona-5-royal": {
+    "cover": "./assets/library/hd-persona-5-royal.jpg",
+    "source": "Cover artwork: exact Steam store title match Persona 5 Royal at https://store.steampowered.com/app/1687950/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "monster-hunter-stories-2-wings-of-ruin": {
+    "cover": "./assets/library/hd-monster-hunter-stories-2-wings-of-ruin.jpg",
+    "source": "Cover artwork: exact Steam store title match Monster Hunter Stories 2: Wings of Ruin at https://store.steampowered.com/app/1277400/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "melty-blood-type-lumina": {
+    "cover": "./assets/library/hd-melty-blood-type-lumina.jpg",
+    "source": "Cover artwork: exact Steam store title match MELTY BLOOD: TYPE LUMINA at https://store.steampowered.com/app/1372280/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "marvel-s-spider-man-remastered": {
+    "cover": "./assets/library/hd-marvel-s-spider-man-remastered.jpg",
+    "source": "Cover artwork: exact Steam store title match Marvel’s Spider-Man Remastered at https://store.steampowered.com/app/1817070/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "indika": {
+    "cover": "./assets/library/hd-indika.jpg",
+    "source": "Cover artwork: exact Steam store title match INDIKA at https://store.steampowered.com/app/1373960/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "heavy-rain": {
+    "cover": "./assets/library/hd-heavy-rain.jpg",
+    "source": "Cover artwork: exact Steam store title match Heavy Rain at https://store.steampowered.com/app/960910/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "granblue-fantasy-relink": {
+    "cover": "./assets/library/hd-granblue-fantasy-relink.jpg",
+    "source": "Cover artwork: exact Steam store title match Granblue Fantasy: Relink at https://store.steampowered.com/app/881020/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "fate-samurai-remnant": {
+    "cover": "./assets/library/hd-fate-samurai-remnant.jpg",
+    "source": "Cover artwork: exact Steam store title match Fate/Samurai Remnant at https://store.steampowered.com/app/1902690/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "detroit-become-human": {
+    "cover": "./assets/library/hd-detroit-become-human.jpg",
+    "source": "Cover artwork: exact Steam store title match Detroit: Become Human at https://store.steampowered.com/app/1222140/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "death-stranding-director-s-cut": {
+    "cover": "./assets/library/hd-death-stranding-director-s-cut.jpg",
+    "source": "Cover artwork: exact Steam store title match DEATH STRANDING DIRECTOR'S CUT at https://store.steampowered.com/app/1850570/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "darkest-dungeon-ii": {
+    "cover": "./assets/library/hd-darkest-dungeon-ii.jpg",
+    "source": "Cover artwork: exact Steam store title match Darkest Dungeon® II at https://store.steampowered.com/app/1940340/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "crime-boss-rockay-city": {
+    "cover": "./assets/library/hd-crime-boss-rockay-city.jpg",
+    "source": "Cover artwork: exact Steam store title match Crime Boss: Rockay City at https://store.steampowered.com/app/2933080/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "coral-island": {
+    "cover": "./assets/library/hd-coral-island.jpg",
+    "source": "Cover artwork: exact Steam store title match Coral Island at https://store.steampowered.com/app/1158160/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "call-of-cthulhu": {
+    "cover": "./assets/library/hd-call-of-cthulhu.jpg",
+    "source": "Cover artwork: exact Steam store title match Call of Cthulhu® at https://store.steampowered.com/app/399810/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "blue-prince": {
+    "cover": "./assets/library/hd-blue-prince.jpg",
+    "source": "Cover artwork: exact Steam store title match Blue Prince at https://store.steampowered.com/app/1569580/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "a-space-for-the-unbound": {
+    "cover": "./assets/library/hd-a-space-for-the-unbound.jpg",
+    "source": "Cover artwork: exact Steam store title match A Space for the Unbound at https://store.steampowered.com/app/1201270/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "story-of-seasons-a-wonderful-life": {
+    "cover": "./assets/library/hd-story-of-seasons-a-wonderful-life.jpg",
+    "source": "Cover artwork: exact Steam store title match STORY OF SEASONS: A Wonderful Life at https://store.steampowered.com/app/2111170/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "still-wakes-the-deep": {
+    "cover": "./assets/library/hd-still-wakes-the-deep.jpg",
+    "source": "Cover artwork: exact Steam store title match Still Wakes the Deep at https://store.steampowered.com/app/1622910/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "marathon": {
+    "cover": "./assets/library/hd-marathon.jpg",
+    "source": "Cover artwork: exact Steam store title match Marathon at https://store.steampowered.com/app/3065800/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "baldur-s-gate-3": {
+    "cover": "./assets/library/hd-baldur-s-gate-3.jpg",
+    "source": "Cover artwork: exact Steam store title match Baldur's Gate 3 at https://store.steampowered.com/app/1086940/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "mindseye": {
+    "cover": "./assets/library/hd-mindseye.jpg",
+    "source": "Cover artwork: exact Steam store title match MindsEye at https://store.steampowered.com/app/3265250/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "cyberpunk-2077": {
+    "cover": "./assets/library/hd-cyberpunk-2077.jpg",
+    "source": "Cover artwork: exact Steam store title match Cyberpunk 2077 at https://store.steampowered.com/app/1091500/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "the-crew-motorfest": {
+    "cover": "./assets/library/hd-the-crew-motorfest.jpg",
+    "source": "Cover artwork: exact Steam store title match The Crew Motorfest at https://store.steampowered.com/app/2698940/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "warhammer-40-000-darktide": {
+    "cover": "./assets/library/hd-warhammer-40-000-darktide.jpg",
+    "source": "Cover artwork: exact Steam store title match Warhammer 40,000: Darktide at https://store.steampowered.com/app/1361210/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "nickelodeon-all-star-brawl-2": {
+    "cover": "./assets/library/hd-nickelodeon-all-star-brawl-2.jpg",
+    "source": "Cover artwork: exact Steam store title match Nickelodeon All-Star Brawl 2 at https://store.steampowered.com/app/2017080/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "grounded": {
+    "cover": "./assets/library/hd-grounded.jpg",
+    "source": "Cover artwork: exact Steam store title match Grounded at https://store.steampowered.com/app/962130/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "clair-obscur-expedition-33": {
+    "cover": "./assets/library/hd-clair-obscur-expedition-33.jpg",
+    "source": "Cover artwork: exact Steam store title match Clair Obscur: Expedition 33 at https://store.steampowered.com/app/1903340/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "until-then": {
+    "cover": "./assets/library/hd-until-then.jpg",
+    "source": "Cover artwork: exact Steam store title match Until Then at https://store.steampowered.com/app/1574820/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "onimusha-way-of-the-sword": {
+    "cover": "./assets/library/hd-onimusha-way-of-the-sword.jpg",
+    "source": "Cover artwork: exact Steam store title match Onimusha: Way of the Sword at https://store.steampowered.com/app/2638890/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "the-finals": {
+    "cover": "./assets/library/hd-the-finals.jpg",
+    "source": "Cover artwork: exact Steam store title match THE FINALS at https://store.steampowered.com/app/2073850/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "final-fantasy-xvi": {
+    "cover": "./assets/library/hd-final-fantasy-xvi.jpg",
+    "source": "Cover artwork: exact Steam store title match FINAL FANTASY XVI at https://store.steampowered.com/app/2515020/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "vampire-survivors": {
+    "cover": "./assets/library/hd-vampire-survivors.jpg",
+    "source": "Cover artwork: exact Steam store title match Vampire Survivors at https://store.steampowered.com/app/1794680/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "sid-meier-s-civilization-vi": {
+    "cover": "./assets/library/hd-sid-meier-s-civilization-vi.jpg",
+    "source": "Cover artwork: exact Steam store title match Sid Meier’s Civilization® VI at https://store.steampowered.com/app/289070/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "melatonin": {
+    "cover": "./assets/library/hd-melatonin.jpg",
+    "source": "Cover artwork: exact Steam store title match Melatonin at https://store.steampowered.com/app/1585220/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "marvel-rivals": {
+    "cover": "./assets/library/hd-marvel-rivals.jpg",
+    "source": "Cover artwork: exact Steam store title match Marvel Rivals at https://store.steampowered.com/app/2767030/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "frostpunk": {
+    "cover": "./assets/library/hd-frostpunk.jpg",
+    "source": "Cover artwork: exact Steam store title match Frostpunk at https://store.steampowered.com/app/323190/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "danganronpa-trigger-happy-havoc": {
+    "cover": "./assets/library/hd-danganronpa-trigger-happy-havoc.jpg",
+    "source": "Cover artwork: exact Steam store title match Danganronpa: Trigger Happy Havoc at https://store.steampowered.com/app/413410/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "arc-raiders": {
+    "cover": "./assets/library/hd-arc-raiders.jpg",
+    "source": "Cover artwork: exact Steam store title match ARC Raiders at https://store.steampowered.com/app/1808500/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "dota-2": {
+    "cover": "./assets/library/hd-dota-2.jpg",
+    "source": "Cover artwork: exact Steam store title match Dota 2 at https://store.steampowered.com/app/570/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "the-outlast-trials": {
+    "cover": "./assets/library/hd-the-outlast-trials.jpg",
+    "source": "Cover artwork: exact Steam store title match The Outlast Trials at https://store.steampowered.com/app/1304930/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "firewatch": {
+    "cover": "./assets/library/hd-firewatch.jpg",
+    "source": "Cover artwork: exact Steam store title match Firewatch at https://store.steampowered.com/app/383870/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "dispatch": {
+    "cover": "./assets/library/hd-dispatch.jpg",
+    "source": "Cover artwork: exact Steam store title match Dispatch at https://store.steampowered.com/app/2592160/ (artwork only; no ownership inference)",
+    "replace": true
+  },
+  "forza-horizon-5": {
+    "cover": "./assets/library/hd-forza-horizon-5.jpg",
+    "source": "Cover artwork: exact Steam store title match Forza Horizon 5 at https://store.steampowered.com/app/1551360/ (artwork only; no ownership inference)",
+    "replace": true
+  }
+}

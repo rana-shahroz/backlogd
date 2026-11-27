@@ -1,0 +1,27 @@
+{
+  "games": 281,
+  "copies": 320,
+  "observations": 323,
+  "steam_tiles": 187,
+  "excluded_demos": [
+    {
+      "title": "FINAL FANTASY XVI DEMO",
+      "reason": "Explicit demo; not full-game ownership.",
+      "source": "PlayStation screenshot 6, row 10 (2026-11-26)"
+    }
+  ],
+  "platform_games": {
+    "Steam": 187,
+    "PS4": 26,
+    "PS5": 52,
+    "Switch": 14,
+    "Switch 2": 10
+  },
+  "physical_copies": 23,
+  "metacritic_pc_scores": 8,
+  "completed_imported": 0,
+  "played_imported": 37,
+  "playing_imported": 1,
+  "ratings_imported": 0,
+  "backloggd_status": "Screenshots imported: 37 Played and one Playing. No ratings visible. Web profile remains blocked by bot challenge."
+}

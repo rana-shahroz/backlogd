@@ -2,6 +2,9 @@
 import os, json
 from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
+seed=json.loads((Path(__file__).resolve().parents[1]/'seed.json').read_text())
+initial_count=len(seed['games'])
+hollow=next(g['id'] for g in seed['games'] if g['title']=='Hollow Knight')
 URL=os.environ.get('BACKLOGD_URL','http://127.0.0.1:44871')
 with sync_playwright() as p:
  browser=p.chromium.launch(headless=True)
@@ -9,12 +12,12 @@ with sync_playwright() as p:
  errors=[]
  page.on('pageerror',lambda err:errors.append(str(err)))
  page.goto(URL,wait_until='networkidle')
- expect(page.locator('.game-card')).to_have_count(20)
+ expect(page.locator('.game-card')).to_have_count(initial_count)
  page.locator('.game-card img').evaluate_all('(imgs)=>imgs.forEach(i=>i.loading="eager")')
  page.wait_for_function('Array.from(document.querySelectorAll(".game-card img")).every(i=>i.complete&&i.naturalWidth>0)')
- page.locator('#search').fill('hollow');expect(page.locator('.game-card')).to_have_count(1)
- page.locator('.card-status').select_option('Playing');page.reload(wait_until='networkidle')
- expect(page.locator('[data-status-game="demo-367520"]')).to_have_value('Playing')
+ page.locator('#search').fill('hollow');expect(page.locator('.game-card')).to_have_count(2)
+ page.locator(f'[data-status-game="{hollow}"]').select_option('Playing');page.reload(wait_until='networkidle')
+ expect(page.locator(f'[data-status-game="{hollow}"]')).to_have_value('Playing')
  page.locator('#add-button').click()
  page.locator('[name="title"]').fill('QA adventure <script>')
  page.locator('[name="series"]').fill('QA series')
@@ -44,14 +47,14 @@ with sync_playwright() as p:
  with page.expect_download() as download:
   page.locator('#export-button').click()
  exported=json.loads(Path(download.value.path()).read_text())
- assert len(exported['games'])==21
+ assert len(exported['games'])==initial_count+1
  assert next(g for g in exported['games'] if g['title'].startswith('QA adventure'))['playthroughs'][0]['hours']==13
  page.locator('#file-input').set_input_files({'name':'games.csv','mimeType':'text/csv','buffer':b'title,platform,status\nNew real game,Switch 2,Backlog\n'})
  expect(page.locator('#import-dialog')).to_be_visible()
  page.locator('#confirm-import').click()
- expect(page.locator('.game-card')).to_have_count(2)
+ expect(page.locator('.game-card')).to_have_count(initial_count+2)
  expect(page.locator('#sample-notice')).not_to_be_visible()
- page.reload(wait_until='networkidle');expect(page.locator('.game-card')).to_have_count(2)
+ page.reload(wait_until='networkidle');expect(page.locator('.game-card')).to_have_count(initial_count+2)
  page.locator('#settings-button').click()
  expect(page.locator('#cloud-push')).to_be_disabled()
  page.get_by_role('button',name='Close settings',exact=True).click()

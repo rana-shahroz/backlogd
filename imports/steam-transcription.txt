@@ -1,0 +1,193 @@
+# Each block is one screenshot; row-major, 13 columns. These are visible library entries, not inferred completion.
+# Screenshot 1
+Ace Attorney Investigations Collection
+Alan Wake
+The Alters
+Assassin's Creed III Remastered
+Assassin's Creed Odyssey
+Assassin's Creed Valhalla
+Atomic Heart
+Balatro
+Black Desert
+Black Myth: Wukong
+Cities: Skylines II
+Citizen Sleeper
+Citizen Sleeper 2: Starward Vector
+Control Ultimate Edition
+Danganronpa Another Episode: Ultra Despair Girls
+Danganronpa S: Ultimate Summer Camp
+Danganronpa V3: Killing Harmony
+DARK SOULS III
+DAVE THE DIVER
+Days Gone
+DEATH STRANDING
+Deus Ex: Mankind Divided
+Devil May Cry 5
+Diablo IV
+Divinity: Original Sin - Enhanced Edition
+Divinity: Original Sin 2 - Definitive Edition
+Dragon Age II
+Dragon Age: Inquisition - Game of the Year Edition
+Dragon Age: Origins - Ultimate Edition
+Dragon Age: The Veilguard
+DRAGON QUEST VII Reimagined
+DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition
+Dragon's Dogma 2
+DREDGE
+Dying Light
+Dying Light 2 Stay Human
+ELDEN RING
+ELDEN RING NIGHTREIGN
+The Elder Scrolls IV: Oblivion Remastered
+# Screenshot 2
+The Elder Scrolls Online
+The Elder Scrolls V: Skyrim Special Edition
+Enshrouded
+Esoteric Ebb
+Fallout 4
+Fallout 76
+Fate/stay night REMASTERED
+FINAL FANTASY VII REBIRTH
+FINAL FANTASY VII REMAKE INTERGRADE
+FINAL FANTASY XIV Online Free Trial
+FINAL FANTASY XV WINDOWS EDITION
+FINAL FANTASY X/X-2 HD Remaster
+The First Berserker: Khazan
+Frostpunk 2
+Ghost of Tsushima DIRECTOR'S CUT
+God of War
+God of War Ragnarök
+Grim Dawn
+Hades
+Hades II
+Hi-Fi RUSH
+Higurashi When They Cry Hou - Ch.1 Onikakushi
+Hogwarts Legacy
+Hollow Knight
+Hollow Knight: Silksong
+Horizon Zero Dawn Complete Edition
+The Hundred Line -Last Defense Academy-
+I Walk Among Zombies (volume unconfirmed)
+Indiana Jones and the Great Circle
+Katawa Shoujo
+KILL THE SHADOW
+Kingdom Come: Deliverance II
+KONOSUBA - God's Blessing on this Wonderful World! Love For These Clothes Of Desire!
+The Legend of Heroes: Trails beyond the Horizon
+The Legend of Heroes: Trails from Zero
+Trails in the Sky 1st Chapter
+The Legend of Heroes: Trails into Reverie
+The Legend of Heroes: Trails of Cold Steel
+The Legend of Heroes: Trails of Cold Steel II
+# Screenshot 3
+The Legend of Heroes: Trails of Cold Steel III
+The Legend of Heroes: Trails of Cold Steel IV
+The Legend of Heroes: Trails through Daybreak
+The Legend of Heroes: Trails through Daybreak II
+The Legend of Heroes: Trails to Azure
+Lies of P
+Life is Strange 2
+Life is Strange: Before the Storm Remastered
+Life is Strange: Double Exposure
+Life is Strange Remastered
+Like a Dragon: Infinite Wealth
+Lords of the Fallen (2023)
+Mafia: Definitive Edition
+Mafia II: Definitive Edition
+Mafia III: Definitive Edition
+Mafia: The Old Country
+Magical Girl Witch Trials
+Mandate of Heaven
+Manor Lords
+Mass Effect Legendary Edition
+Master Detective Archives: RAIN CODE Plus
+Metaphor: ReFantazio
+Metro 2033 Redux
+Metro: Last Light Redux
+Middle-earth: Shadow of Mordor
+Middle-earth: Shadow of War
+missed messages.
+Monster Hunter: World
+Mortal Kombat 1
+Mount & Blade II: Bannerlord
+Murders on the Yangtze River
+NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst
+NARUTO SHIPPUDEN: Ultimate Ninja STORM 4
+The Necromancer's Tale
+NieR:Automata - Game of the YoRHa Edition
+No Man's Sky
+No Rest for the Wicked
+NOBUNAGA'S AMBITION: Sphere of Influence
+Outer Wilds
+# Screenshot 4
+Pacific Drive
+Palworld
+Path of Exile
+Pathfinder: Wrath of the Righteous
+Pentiment
+Persona 3 Reload
+Persona 4 Golden
+Persona 5 Strikers
+Persona 5 Tactica
+Persona 5: The Phantom X
+Phantom Blade Zero
+Pillars of Eternity
+Pillars of Eternity II: Deadfire
+PRAGMATA
+Ready or Not
+Remnant II
+Resident Evil 2 (2019)
+Resident Evil 3 (2020)
+Resident Evil 4 (2023)
+Resident Evil Resistance
+Resident Evil Village
+Re:ZERO -Starting Life in Another World- The Prophecy of the Throne
+Risk of Rain 2
+Satisfactory
+Sea of Thieves
+Sekiro: Shadows Die Twice
+Shadow Tactics: Blades of the Shogun
+Shadowrun: Dragonfall - Director's Cut
+Shadowrun: Hong Kong - Extended Edition
+Shadowrun Returns
+The Shell Part I: Inferno
+The Shell Part II: Purgatorio
+The Shell Part III: Paradiso
+Sid Meier's Civilization VII
+SILENT HILL 2 (2024)
+SILENT HILL f
+Slay the Spire 2
+Solasta: Crown of the Magister
+Solasta II
+# Screenshot 5
+Starfield
+Subnautica
+Tainted Grail: The Fall of Avalon
+The Thaumaturge
+Total War: SHOGUN 2
+Total War: THREE KINGDOMS
+Total War: WARHAMMER
+Total War: WARHAMMER II
+Trails in the Sky 2nd Chapter
+TROUBLESHOOTER: Abandoned Children
+Two Point Museum
+Tyranny
+Undertale
+V Rising
+Valheim
+Victoria 3
+Warhammer 40,000: Rogue Trader
+Warhammer: End Times - Vermintide
+Warhammer: Vermintide 2
+Wasteland 3
+Watch Dogs 2
+Where Winds Meet
+Windrose
+Witch on the Holy Night
+WUCHANG: Fallen Feathers
+XCOM 2
+Yakuza 0 Director's Cut
+Yakuza Kiwami
+Yakuza Kiwami 2
+Yakuza: Like a Dragon
+ZERO PARADOX: Director's Cut

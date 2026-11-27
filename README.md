@@ -4,16 +4,29 @@ A free, static personal games library, designed for GitHub Pages. Dark cover-art
 
 ## Current status
 
-- Working: responsive library, title/series/collection search, status and platform filtering, sorting, add/edit/remove, multiple platform copies, collections/series, wishlist/purchase-year fields, manual metadata fields, playthrough create/edit/delete, journal, browser saving, JSON backup/restore and CSV/Steam-JSON import review.
+- Working: responsive library, title/series/collection search, status and platform filtering, sorting, add/edit/remove, multiple platform copies, collections/series, wishlist/purchase-year fields, metadata fields and reviewed PC critic scores, playthrough create/edit/delete, journal, browser saving, JSON backup/restore and CSV/Steam-JSON import review.
 - Optional cloud client and SQL are included. **No Supabase project is provisioned or connected.** Live authentication/database behavior must be verified once configured. Sync is manual, not automatic background sync.
-- US PlayStation Plus Premium is recorded as the user's subscription. The live catalog is **not imported or verified**.
-- Steam collections, PSN/Nintendo imports, automatic Metacritic/HLTB enrichment, automatic exclusivity checking and per-session timers are not implemented.
+- US PlayStation Plus Premium is recorded as the user's subscription. Screenshot PS Plus entries are imported; the complete live catalog is **not imported or verified**.
+- Exact Steam collection export, ongoing PSN/Nintendo account sync, automatic HLTB enrichment, automatic exclusivity checking and per-session timers are not implemented.
 
-## Preview data provenance
+## Current personal-library import
 
-The user supplied https://steamcommunity.com/id/blankis1/ and requested 20 games from that library. On 2026-11-27, the public profile and XML profile were readable, but `/games/?tab=all` and `/games?tab=all&xml=1` redirected to Steam login in this environment. Therefore **the 20 seed games are generic preview titles, not a verified ownership import**. Every card is marked SAMPLE and the library has a visible preview notice. Personal completion, ratings, playtime and journal entries are not invented. Progress starts Unsorted.
+The default library now contains 281 deduplicated game/expansion entries from 14 user-supplied screenshots and the physical-game list. This is a partial library import, not a claim to cover the user's entire 600+ collection.
 
-Artwork was retrieved from Steam's public app artwork CDN on 2026-11-27; app IDs are in `seed.json`. Artwork remains the property of its respective rights holders. Do not imply Steam affiliation. Scores and HLTB timings remain unknown until supplied or verified. Series labels are preview organization and editable.
+- 187 Steam entries, including the explicitly requested FINAL FANTASY XIV free trial.
+- PS4 and PS5 entitlements retain their native platform labels; screenshot PS Plus badges are recorded as PS Plus (unverified), not paid purchases or guaranteed current access.
+- Switch titles and Switch 2 editions are distinguished where visible or user-reported; uncertain editions are noted.
+- 37 Backloggd entries retain the screenshot's Played status, and GTA VI retains Playing. Played is not silently converted to Finished. **The supplied screenshots contain no visible ratings or dates**, so none are invented.
+- Life is Strange Collection is expanded into its five games. Three code-delivered games are owned but unredeemed, per user confirmation. The other two are on disc.
+- FINAL FANTASY I–VI Collection is expanded into six game entries; those six physical entitlements are not six cartridge purchases. Other compilations are retained as collections when individual contents have not been mapped.
+- Eight Metacritic scores are supplied by Steam's public metadata and labelled PC (Steam source). Console scores and HLTB times remain unknown.
+- Historical entries without ownership evidence have platform Unspecified and ownership Unknown. No platform is inferred from a game's availability.
+
+Every imported entry has source references and import notes accessible in its detail view. `imports/` contains reviewed transcriptions, a JSON backup, a CSV, a summary, and the remaining review points. Raw screenshots and fetched raw HTML/API responses are ignored and are not deployed. Extracted/official artwork remains the property of its rights holders.
+
+Existing browsers can click **Add imported library**. This saves a recovery snapshot under `backlogd-library-v1-before-curated-import`, replaces untouched demo data, merges confirmed platform copies, and preserves personal ratings, progress, notes and playthroughs. Export JSON first for an independent backup. New browser profiles load the reviewed library by default. This is a website-content update, not cloud synchronization.
+
+Rebuild the reviewed import locally with `python scripts/compile-library.py` (requires Pillow and the locally supplied screenshots). Do not re-run metadata network fetches just to build the static site. `npm run build` uses committed reviewed data and artwork.
 
 ## Local development
 
@@ -39,7 +52,7 @@ Accepted formats:
 2. Steam Web API GetOwnedGames JSON (`{"response":{"games":[...]}}`). Name/app ID/playtime are imported. Collections are not available in this payload. No API keys belong in the file.
 3. CSV with `title` (or `name`) and optional `platform`, `ownership`, `playingOn`, `status`, `collections`, `series`, `rating`, `purchaseYear`, `cover` columns. Collections use semicolons within the cell. See `examples/import-template.csv`.
 
-Supported platforms: Steam, PS5, Switch 2, Switch, Other. Unsupported values become Other. Status: Unsorted, Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Unsorted. Use the optional ownership column: Digital, Physical, PS Plus catalog, PS Plus claimed, Borrowed, or Not owned. The default is Digital (Not owned for Wishlist). playingOn optionally records the intended play platform.
+Supported platforms: Steam, PS5, PS4, Switch 2, Switch, Unspecified, Other. Unsupported values become Other. Status: Unsorted, Played, Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Unsorted. Use the optional ownership column: Digital, Physical, PS Plus catalog, PS Plus claimed, PS Plus (unverified), Library access, Bundle code, Bundle code (unredeemed), Free trial, Unknown, Borrowed, or Not owned. The default is Digital (Not owned for Wishlist). playingOn optionally records the intended play platform.
 
 Screenshots, saved HTML and physical-case photos need conversion before app import; send them to the project assistant rather than uploading them to the app. Do not send Steam/PSN/Nintendo cookies or passwords. A public Steam profile does not guarantee anonymous game-library access.
 
