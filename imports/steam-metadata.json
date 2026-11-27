@@ -54,5 +54,817 @@
     "metacriticUrl": "https://www.metacritic.com/game/pc/sekiro-shadows-die-twice?ftag=MCD-06-10aaa1f",
     "metadataChecked": "2026-11-27",
     "source": "https://store.steampowered.com/api/appdetails?appids=814380&l=english&cc=us"
+  },
+  "library-ace-attorney-investigations-collection": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/ace-attorney-investigations-collection?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2401970&l=english&cc=us"
+  },
+  "library-alan-wake": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/alan-wake?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=108710&l=english&cc=us"
+  },
+  "library-the-alters": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-alters?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1601570&l=english&cc=us"
+  },
+  "library-atomic-heart": {
+    "metacritic": 76,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/atomic-heart?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=668580&l=english&cc=us"
+  },
+  "library-balatro": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/balatro?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2379780&l=english&cc=us"
+  },
+  "library-black-desert": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/black-desert-online-land-of-the-morning-light-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=582660&l=english&cc=us"
+  },
+  "library-citizen-sleeper": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/citizen-sleeper?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1578650&l=english&cc=us"
+  },
+  "library-citizen-sleeper-2-starward-vector": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/citizen-sleeper-2-starward-vector?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2442460&l=english&cc=us"
+  },
+  "library-control-ultimate-edition": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/control?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=870780&l=english&cc=us"
+  },
+  "library-danganronpa-v3-killing-harmony": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/danganronpa-v3-killing-harmony?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=567640&l=english&cc=us"
+  },
+  "library-dave-the-diver": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dave-the-diver?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1868140&l=english&cc=us"
+  },
+  "library-death-stranding": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/death-stranding?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1190460&l=english&cc=us"
+  },
+  "library-deus-ex-mankind-divided": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/deus-ex-mankind-divided?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=337000&l=english&cc=us"
+  },
+  "library-devil-may-cry-5": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/devil-may-cry-5?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=601150&l=english&cc=us"
+  },
+  "library-divinity-original-sin-enhanced-edition": {
+    "metacritic": 94,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/divinity-original-sin-enhanced-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=373420&l=english&cc=us"
+  },
+  "library-divinity-original-sin-2-definitive-edition": {
+    "metacritic": 93,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/divinity-original-sin-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=435150&l=english&cc=us"
+  },
+  "library-dragon-age-ii": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dragon-age-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1238040&l=english&cc=us"
+  },
+  "library-dragon-age-inquisition-game-of-the-year-edition": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dragon-age-inquisition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1222690&l=english&cc=us"
+  },
+  "library-dragon-age-origins-ultimate-edition": {
+    "metacritic": 91,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dragon-age-origins?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=47810&l=english&cc=us"
+  },
+  "library-dragon-s-dogma-2": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dragons-dogma-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2054970&l=english&cc=us"
+  },
+  "library-dying-light": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dying-light-the-following---enhanced-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=239140&l=english&cc=us"
+  },
+  "library-the-elder-scrolls-online": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-elder-scrolls-online-tamriel-unlimited?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=306130&l=english&cc=us"
+  },
+  "library-the-elder-scrolls-v-skyrim-special-edition": {
+    "metacritic": 74,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-elder-scrolls-v-skyrim-special-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=489830&l=english&cc=us"
+  },
+  "library-fallout-4": {
+    "metacritic": 84,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/fallout-4?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=377160&l=english&cc=us"
+  },
+  "library-fate-stay-night-remastered": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/fatestay-night-remastered?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2396980&l=english&cc=us"
+  },
+  "library-final-fantasy-xiv-online-free-trial": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/final-fantasy-xiv-online-a-realm-reborn?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=39210&l=english&cc=us"
+  },
+  "library-frostpunk-2": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/frostpunk-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1601580&l=english&cc=us"
+  },
+  "library-god-of-war-ragnarok": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/god-of-war-ragnarok?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2322010&l=english&cc=us"
+  },
+  "library-grim-dawn": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/grim-dawn?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=219990&l=english&cc=us"
+  },
+  "library-hades-ii": {
+    "metacritic": 94,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hades-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1145350&l=english&cc=us"
+  },
+  "library-hi-fi-rush": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hi-fi-rush?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1817230&l=english&cc=us"
+  },
+  "library-hollow-knight-silksong": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/hollow-knight-silksong?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1030300&l=english&cc=us"
+  },
+  "library-the-hundred-line-last-defense-academy": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-hundred-line-last-defense-academy?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=3014080&l=english&cc=us"
+  },
+  "library-indiana-jones-and-the-great-circle": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/indiana-jones-and-the-great-circle?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2677660&l=english&cc=us"
+  },
+  "library-kingdom-come-deliverance-ii": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/kingdom-come-deliverance-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1771300&l=english&cc=us"
+  },
+  "library-trails-in-the-sky-1st-chapter": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/trails-in-the-sky-1st-chapter?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=3375780&l=english&cc=us"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-legend-of-heroes-trails-of-cold-steel?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=538680&l=english&cc=us"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-ii": {
+    "metacritic": 81,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-legend-of-heroes-trails-of-cold-steel-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=748490&l=english&cc=us"
+  },
+  "library-like-a-dragon-infinite-wealth": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/like-a-dragon-infinite-wealth?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2072450&l=english&cc=us"
+  },
+  "library-lords-of-the-fallen-2023": {
+    "metacritic": 75,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/lords-of-the-fallen?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1501750&l=english&cc=us"
+  },
+  "library-mafia-definitive-edition": {
+    "metacritic": 78,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/mafia-definitive-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1030840&l=english&cc=us"
+  },
+  "library-mass-effect-legendary-edition": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/mass-effect-legendary-edition?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1328670&l=english&cc=us"
+  },
+  "library-metaphor-refantazio": {
+    "metacritic": 92,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/metaphor-refantazio?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2679460&l=english&cc=us"
+  },
+  "library-metro-last-light-redux": {
+    "metacritic": 76,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/metro-last-light-redux?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=287390&l=english&cc=us"
+  },
+  "library-middle-earth-shadow-of-mordor": {
+    "metacritic": 84,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/middle-earth-shadow-of-mordor?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=241930&l=english&cc=us"
+  },
+  "library-mortal-kombat-1": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/mortal-kombat-1?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1971870&l=english&cc=us"
+  },
+  "library-mount-blade-ii-bannerlord": {
+    "metacritic": 77,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/mount-blade-ii-bannerlord?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=261550&l=english&cc=us"
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-3-full-burst": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/naruto-shippuden-ultimate-ninja-storm-3-full-burst?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=234670&l=english&cc=us"
+  },
+  "library-nier-automata-game-of-the-yorha-edition": {
+    "metacritic": 84,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/nier-automata?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=524220&l=english&cc=us"
+  },
+  "library-no-man-s-sky": {
+    "metacritic": 61,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/no-mans-sky?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=275850&l=english&cc=us"
+  },
+  "library-nobunaga-s-ambition-sphere-of-influence": {
+    "metacritic": 70,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/nobunagas-ambition-sphere-of-influence?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=392470&l=english&cc=us"
+  },
+  "library-outer-wilds": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/outer-wilds?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=753640&l=english&cc=us"
+  },
+  "library-path-of-exile": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/path-of-exile?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=238960&l=english&cc=us"
+  },
+  "library-pathfinder-wrath-of-the-righteous": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/pathfinder-wrath-of-the-righteous?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1184370&l=english&cc=us"
+  },
+  "library-pentiment": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/pentiment?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1205520&l=english&cc=us"
+  },
+  "library-persona-3-reload": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/persona-3-reload?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2161700&l=english&cc=us"
+  },
+  "library-persona-4-golden": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/persona-4-golden?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1113000&l=english&cc=us"
+  },
+  "library-persona-5-strikers": {
+    "metacritic": 76,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/persona-5-strikers?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1382330&l=english&cc=us"
+  },
+  "library-phantom-blade-zero": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/phantom-blade-zero?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=4115450&l=english&cc=us"
+  },
+  "library-pillars-of-eternity": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/pillars-of-eternity?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=291650&l=english&cc=us"
+  },
+  "library-pillars-of-eternity-ii-deadfire": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/pillars-of-eternity-ii-deadfire?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=560130&l=english&cc=us"
+  },
+  "library-resident-evil-2-2019": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/resident-evil-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=883710&l=english&cc=us"
+  },
+  "library-resident-evil-3-2020": {
+    "metacritic": 77,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/resident-evil-3?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=952060&l=english&cc=us"
+  },
+  "library-resident-evil-4-2023": {
+    "metacritic": 91,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/resident-evil-4?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2050650&l=english&cc=us"
+  },
+  "library-resident-evil-village": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/resident-evil-village?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1196590&l=english&cc=us"
+  },
+  "library-risk-of-rain-2": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/risk-of-rain-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=632360&l=english&cc=us"
+  },
+  "library-satisfactory": {
+    "metacritic": 91,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/satisfactory?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=526870&l=english&cc=us"
+  },
+  "library-shadow-tactics-blades-of-the-shogun": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/shadow-tactics-blades-of-the-shogun?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=418240&l=english&cc=us"
+  },
+  "library-shadowrun-dragonfall-director-s-cut": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/shadowrun-dragonfall---directors-cut?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=300550&l=english&cc=us"
+  },
+  "library-shadowrun-hong-kong-extended-edition": {
+    "metacritic": 81,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/shadowrun-hong-kong?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=346940&l=english&cc=us"
+  },
+  "library-shadowrun-returns": {
+    "metacritic": 76,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/shadowrun-returns?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=234650&l=english&cc=us"
+  },
+  "library-sid-meier-s-civilization-vii": {
+    "metacritic": 79,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/sid-meiers-civilization-vii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1295660&l=english&cc=us"
+  },
+  "library-subnautica": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/subnautica?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=264710&l=english&cc=us"
+  },
+  "library-tainted-grail-the-fall-of-avalon": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/tainted-grail-the-fall-of-avalon?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1466060&l=english&cc=us"
+  },
+  "library-total-war-shogun-2": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/total-war-shogun-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=201270&l=english&cc=us"
+  },
+  "library-total-war-three-kingdoms": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/total-war-three-kingdoms?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=779340&l=english&cc=us"
+  },
+  "library-total-war-warhammer": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/total-war-warhammer?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=364360&l=english&cc=us"
+  },
+  "library-total-war-warhammer-ii": {
+    "metacritic": 87,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/total-war-warhammer-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=594570&l=english&cc=us"
+  },
+  "library-two-point-museum": {
+    "metacritic": 84,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/two-point-museum?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2185060&l=english&cc=us"
+  },
+  "library-tyranny": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/tyranny?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=362960&l=english&cc=us"
+  },
+  "library-undertale": {
+    "metacritic": 92,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/undertale?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=391540&l=english&cc=us"
+  },
+  "library-valheim": {
+    "metacritic": 89,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/valheim?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=892970&l=english&cc=us"
+  },
+  "library-warhammer-end-times-vermintide": {
+    "metacritic": 79,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/warhammer-end-times---vermintide?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=235540&l=english&cc=us"
+  },
+  "library-warhammer-vermintide-2": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/warhammer-vermintide-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=552500&l=english&cc=us"
+  },
+  "library-wasteland-3": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/wasteland-3?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=719040&l=english&cc=us"
+  },
+  "library-wuchang-fallen-feathers": {
+    "metacritic": 77,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/wuchang-fallen-feathers?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2277560&l=english&cc=us"
+  },
+  "library-xcom-2": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/xcom-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=268500&l=english&cc=us"
+  },
+  "library-yakuza-like-a-dragon": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/yakuza-like-a-dragon?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1235140&l=english&cc=us"
+  },
+  "library-one-piece-odyssey": {
+    "metacritic": 77,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/one-piece-odyssey?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=814000&l=english&cc=us"
+  },
+  "library-red-dead-redemption-2": {
+    "metacritic": 93,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/red-dead-redemption-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1174180&l=english&cc=us"
+  },
+  "library-the-witcher-3-wild-hunt": {
+    "metacritic": 93,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/the-witcher-3-wild-hunt?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=292030&l=english&cc=us"
+  },
+  "library-persona-5-royal": {
+    "metacritic": 95,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/persona-5-royal?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1687950&l=english&cc=us"
+  },
+  "library-monster-hunter-stories-2-wings-of-ruin": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/monster-hunter-stories-2-wings-of-ruin?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1277400&l=english&cc=us"
+  },
+  "library-indika": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/indika?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1373960&l=english&cc=us"
+  },
+  "library-heavy-rain": {
+    "metacritic": 75,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/heavy-rain?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=960910&l=english&cc=us"
+  },
+  "library-granblue-fantasy-relink": {
+    "metacritic": 82,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/granblue-fantasy-relink---endless-ragnarok?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=881020&l=english&cc=us"
+  },
+  "library-fate-samurai-remnant": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/fatesamurai-remnant?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1902690&l=english&cc=us"
+  },
+  "library-detroit-become-human": {
+    "metacritic": 80,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/detroit-become-human?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1222140&l=english&cc=us"
+  },
+  "library-death-stranding-director-s-cut": {
+    "metacritic": 85,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/death-stranding-directors-cut?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1850570&l=english&cc=us"
+  },
+  "library-darkest-dungeon-ii": {
+    "metacritic": 81,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/darkest-dungeon-ii?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1940340&l=english&cc=us"
+  },
+  "library-blue-prince": {
+    "metacritic": 92,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/blue-prince?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1569580&l=english&cc=us"
+  },
+  "library-still-wakes-the-deep": {
+    "metacritic": 77,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/still-wakes-the-deep?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1622910&l=english&cc=us"
+  },
+  "library-baldur-s-gate-3": {
+    "metacritic": 96,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/baldurs-gate-3?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1086940&l=english&cc=us"
+  },
+  "library-cyberpunk-2077": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/cyberpunk-2077?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1091500&l=english&cc=us"
+  },
+  "library-grand-theft-auto-v": {
+    "metacritic": 96,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/grand-theft-auto-v?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=271590&l=english&cc=us"
+  },
+  "library-nickelodeon-all-star-brawl-2": {
+    "metacritic": 73,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/nickelodeon-all-star-brawl-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2017080&l=english&cc=us"
+  },
+  "library-grounded": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/grounded?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=962130&l=english&cc=us"
+  },
+  "library-clair-obscur-expedition-33": {
+    "metacritic": 91,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/clair-obscur-expedition-33?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1903340&l=english&cc=us"
+  },
+  "library-onimusha-way-of-the-sword": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/onimusha-way-of-the-sword?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=2638890&l=english&cc=us"
+  },
+  "library-apex-legends": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/apex-legends?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1172470&l=english&cc=us"
+  },
+  "library-vampire-survivors": {
+    "metacritic": 86,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/vampire-survivors?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1794680&l=english&cc=us"
+  },
+  "library-sid-meier-s-civilization-vi": {
+    "metacritic": 88,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/sid-meiers-civilization-vi?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=289070&l=english&cc=us"
+  },
+  "library-frostpunk": {
+    "metacritic": 84,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/frostpunk?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=323190&l=english&cc=us"
+  },
+  "library-dota-2": {
+    "metacritic": 90,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/dota-2?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=570&l=english&cc=us"
+  },
+  "library-disco-elysium-the-final-cut": {
+    "metacritic": 97,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/disco-elysium-the-final-cut?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=632470&l=english&cc=us"
+  },
+  "library-pathfinder-wrath-of-the-righteous-enhanced-edition": {
+    "metacritic": 83,
+    "metacriticPlatform": "PC (Steam source)",
+    "metacriticUrl": "https://www.metacritic.com/game/pc/pathfinder-wrath-of-the-righteous?ftag=MCD-06-10aaa1f",
+    "metadataChecked": "2026-11-27",
+    "source": "https://store.steampowered.com/api/appdetails?appids=1184370&l=english&cc=us"
   }
 }

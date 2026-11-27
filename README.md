@@ -11,15 +11,15 @@ A free, static personal games library, designed for GitHub Pages. Dark cover-art
 
 ## Current personal-library import
 
-The default library now contains 281 deduplicated game/expansion entries from 14 user-supplied screenshots and the physical-game list. This is a partial library import, not a claim to cover the user's entire 600+ collection.
+The library contains 841 game/expansion records: the reviewed personal library plus 619 PS Plus catalog titles (overlaps merged). Sony’s US Game Catalog, Classics Catalog and Ubisoft+ Classics feeds were checked on 27 November 2026. Availability is a dated snapshot, not a live entitlement check; PS3-only cloud titles absent from those feeds and previously unclaimed monthly games are not inferred.
 
 - 187 Steam entries, including the explicitly requested FINAL FANTASY XIV free trial.
 - PS4 and PS5 entitlements retain their native platform labels; screenshot PS Plus badges are recorded as PS Plus (unverified), not paid purchases or guaranteed current access.
 - Switch titles and Switch 2 editions are distinguished where visible or user-reported; uncertain editions are noted.
-- 37 Backloggd entries retain the screenshot's Played status, and GTA VI retains Playing. Played is not silently converted to Finished. **The supplied screenshots contain no visible ratings or dates**, so none are invented.
+- 37 Backloggd entries are Finished per the user’s confirmation; all other imported games are Backlog. A one-time migration preserves 100% completion, notes, ratings and journals. **The supplied screenshots contain no visible ratings or dates**, so none are invented.
 - Life is Strange Collection is expanded into its five games. Three code-delivered games are owned but unredeemed, per user confirmation. The other two are on disc.
 - FINAL FANTASY I–VI Collection is expanded into six game entries; those six physical entitlements are not six cartridge purchases. Other compilations are retained as collections when individual contents have not been mapped.
-- Eight Metacritic scores are supplied by Steam's public metadata and labelled PC (Steam source). Console scores remain unknown. HLTB estimates are populated for 200 entries (199 main story, 199 main + extras, 197 completionist).
+- 124 Metacritic scores are supplied by Steam’s public metadata and labelled PC (Steam source), including on cards. Console scores remain unknown. HLTB estimates are populated for 508 entries. Original publisher artwork replaces screenshot crops; 45 illustrated collection cards use representative series artwork. I Walk Among Zombies uses representative Vol. 1 artwork while its owned volume remains unconfirmed.
 - Historical entries without ownership evidence have platform Unspecified and ownership Unknown. No platform is inferred from a game's availability.
 
 Every imported entry has source references and import notes accessible in its detail view. `imports/` contains reviewed transcriptions, a JSON backup, a CSV, a summary, and the remaining review points. Raw screenshots and fetched raw HTML/API responses are ignored and are not deployed. Extracted/official artwork remains the property of its rights holders.
@@ -52,7 +52,7 @@ Accepted formats:
 2. Steam Web API GetOwnedGames JSON (`{"response":{"games":[...]}}`). Name/app ID/playtime are imported. Collections are not available in this payload. No API keys belong in the file.
 3. CSV with `title` (or `name`) and optional `platform`, `ownership`, `playingOn`, `status`, `collections`, `series`, `rating`, `purchaseYear`, `cover` columns. Collections use semicolons within the cell. See `examples/import-template.csv`.
 
-Supported platforms: Steam, PS5, PS4, Switch 2, Switch, Unspecified, Other. Unsupported values become Other. Status: Unsorted, Played, Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Unsorted. Use the optional ownership column: Digital, Physical, PS Plus catalog, PS Plus claimed, PS Plus (unverified), Library access, Bundle code, Bundle code (unredeemed), Free trial, Unknown, Borrowed, or Not owned. The default is Digital (Not owned for Wishlist). playingOn optionally records the intended play platform.
+Supported platforms: Steam, PS5, PS4, Switch 2, Switch, Unspecified, Other. Unsupported values become Other. Status: Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Backlog; legacy Played imports become Finished. Use the optional ownership column: Digital, Physical, PS Plus catalog, PS Plus claimed, PS Plus (unverified), Library access, Bundle code, Bundle code (unredeemed), Free trial, Unknown, Borrowed, or Not owned. The default is Digital (Not owned for Wishlist). playingOn optionally records the intended play platform.
 
 Screenshots, saved HTML and physical-case photos need conversion before app import; send them to the project assistant rather than uploading them to the app. Do not send Steam/PSN/Nintendo cookies or passwords. A public Steam profile does not guarantee anonymous game-library access.
 
@@ -121,3 +121,9 @@ Your exact game title,12.5,20,35,https://howlongtobeat.com/game/123,2026-11-27
 These numbers are illustrative. Metadata-only rows without platform/app ID update matching games only and never add a fictional Steam copy. Leave unknown hours empty. Existing manually entered estimates are preserved; use Edit details to change them.
 
 Deployment runs tests and builds static files, then updates only the `gh-pages` branch of this repository and requests a Pages build. Pages is configured to publish that branch. This avoids the failed Actions artifact lookup; it does not touch the professional website repository.
+
+## Platform combinations and release dates
+
+The platform picker supports any combination (PS4 + Switch means either platform). Platform selection combines with search, access, status and collection filters. Clear filters restores all platforms. Release-year sorting works oldest/newest first, with unknown years last. 811 entries have a primary-store release year; these are the listed edition’s release dates, not necessarily the original title’s debut. Years can be edited manually or imported using releaseYear.
+
+Catalog refresh tools: `scripts/import-psplus.py`, `scripts/enrich-release-years.py`, and `scripts/compile-library.py`. Keep source transcripts and raw responses local. Steam enrichment stops on rate limiting or access restrictions. The build publishes only referenced covers and collection artwork, plus the static icon and hero; screenshot inputs and unused crops are excluded.

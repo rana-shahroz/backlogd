@@ -15,7 +15,7 @@ with sync_playwright() as p:
  expect(page.locator('.game-card')).to_have_count(initial_count)
  page.locator('.game-card img').evaluate_all('(imgs)=>imgs.forEach(i=>i.loading="eager")')
  page.wait_for_function('Array.from(document.querySelectorAll(".game-card img")).every(i=>i.complete&&i.naturalWidth>0)')
- page.locator('#search').fill('hollow');expect(page.locator('.game-card')).to_have_count(2)
+ page.locator('#search').fill('hollow');expect(page.locator('.game-card')).to_have_count(sum('hollow' in ' '.join([g['title'],g.get('series',''),*g.get('collections',[])]).lower() for g in seed['games']))
  page.locator(f'[data-status-game="{hollow}"]').select_option('Playing');page.reload(wait_until='networkidle')
  expect(page.locator(f'[data-status-game="{hollow}"]')).to_have_value('Playing')
  page.locator('#add-button').click()
@@ -65,8 +65,8 @@ with sync_playwright() as p:
  assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth'), 'Mobile overflow'
  mobile.locator('.mobile-settings').click();expect(mobile.locator('#settings-dialog')).to_be_visible()
  mobile.get_by_role('button',name='Close settings',exact=True).click()
- mobile.screenshot(path='/tmp/backlogd-mobile.png',full_page=True)
- page.screenshot(path='/tmp/backlogd-tested.png',full_page=True)
+ mobile.screenshot(path='/tmp/backlogd-mobile.png',full_page=False)
+ page.screenshot(path='/tmp/backlogd-tested.png',full_page=False)
  assert not errors,errors
  print('PASS: covers, search, status persistence, add/edit, safe text, playthrough create/edit, journal, collections, backup export, CSV import, demo removal, reload, mobile layout, settings access.')
  browser.close()

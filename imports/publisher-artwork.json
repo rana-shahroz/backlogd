@@ -1,0 +1,98 @@
+{
+  "tsukihime-a-piece-of-blue-glass-moon": {
+    "cover": "./assets/covers/tsukihime-a-piece-of-blue-glass-moon-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/tsukihime-a-piece-of-blue-glass-moon-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000069353/e0ca5d2621fe16a2535b8b5e337673a1c3d91000680e8af940596a36ec50e3e9",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "kingdom-hearts-melody-of-memory": {
+    "cover": "./assets/covers/kingdom-hearts-melody-of-memory-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/kingdom-hearts-melody-of-memory-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000030586/0e5b67229e94d1258b2dd907045cffa244f39e604bfeaf59b79e721e4ea99998",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "fire-emblem-fortune-s-weave": {
+    "cover": "./assets/covers/fire-emblem-fortune-s-weave-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000126929/1fb53e61dee987ed817afb1ba5380f730dc1eae2f194d7cba8ada00b530d1db6",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "pokemon-legends-z-a": {
+    "cover": "./assets/covers/pokemon-legends-z-a-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/pokemon-legends-z-a-nintendo-switch-2-edition-switch-2/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000099365/80e1e26cdb1dd973909009e8c5bd457b01c9a57236ba6161d5e158f1357526f9",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "xenoblade-chronicles-2": {
+    "cover": "./assets/covers/xenoblade-chronicles-2-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/xenoblade-chronicles-2-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000000707/4cd12c9f2233dc671d0ac2bc208f8551d1d0b62c956d6d477585bb42c1ef09ea",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "xenoblade-chronicles-3": {
+    "cover": "./assets/covers/xenoblade-chronicles-3-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/xenoblade-chronicles-3-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000053336/e933b48650b33b355e9cf2583da5c94b77180e40fb02d050041083dd62f4df39",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "fire-emblem-three-houses": {
+    "cover": "./assets/covers/fire-emblem-three-houses-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/fire-emblem-three-houses-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000007606/c499fdc86779ca95e61daed1f94288a245d196360d278138e56d44097d1a3878",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "fire-emblem-engage": {
+    "cover": "./assets/covers/fire-emblem-engage-publisher.webp",
+    "source": "Official publisher artwork: https://www.nintendo.com/us/store/products/fire-emblem-engage-switch/",
+    "imageUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch/70010000058802/88b8db494399e659522af36331b7f588439bc4312af5c0ee57035c063651ab4a",
+    "replace": true,
+    "width": 2400,
+    "height": 1350
+  },
+  "sakura-wars": {
+    "cover": "./assets/covers/sakura-wars-publisher.webp",
+    "source": "https://store.playstation.com/en-us/product/UP0177-CUSA16404_00-SAKURAWARS000000/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/0204/b4AaOEp1swZGx25i0riWlNlF.png",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "grand-theft-auto-vi": {
+    "cover": "./assets/covers/grand-theft-auto-vi-publisher.webp",
+    "source": "Official publisher artwork: https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png",
+    "replace": true,
+    "width": 1024,
+    "height": 1024
+  },
+  "mlb-the-show-26": {
+    "cover": "./assets/covers/mlb-the-show-26-publisher.webp",
+    "source": "Official PlayStation store artwork: https://store.playstation.com/en-us/concept/10015430",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202607/0816/fad9745a2bf4a41089b90514eb9ea126c4099bf281f96d0b.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "i-walk-among-zombies-volume-unconfirmed": {
+    "cover": "./assets/covers/i-walk-among-zombies-volume-unconfirmed-publisher.webp",
+    "source": "Representative Vol. 1 series artwork; owned volume remains unconfirmed. https://store.steampowered.com/app/5062720/",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5062720/8d8c8bb3f7997f57947e083a958acfe551f94450/library_capsule_2x.jpg?t=1794600964",
+    "width": 600,
+    "height": 900,
+    "replace": true
+  }
+}

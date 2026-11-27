@@ -1,7 +1,7 @@
 {
-  "games": 281,
-  "copies": 320,
-  "observations": 323,
+  "games": 841,
+  "copies": 1210,
+  "observations": 1213,
   "steam_tiles": 187,
   "excluded_demos": [
     {
@@ -12,16 +12,18 @@
   ],
   "platform_games": {
     "Steam": 187,
-    "PS4": 26,
-    "PS5": 52,
+    "PS4": 546,
+    "PS5": 387,
     "Switch": 14,
     "Switch 2": 10
   },
   "physical_copies": 23,
-  "metacritic_pc_scores": 8,
-  "completed_imported": 0,
-  "played_imported": 37,
-  "playing_imported": 1,
+  "metacritic_pc_scores": 124,
+  "completed_imported": 37,
+  "played_imported": 0,
+  "playing_imported": 0,
+  "backlog_imported": 804,
+  "psplus_catalog_games": 619,
   "ratings_imported": 0,
-  "backloggd_status": "Screenshots imported: 37 Played and one Playing. No ratings visible. Web profile remains blocked by bot challenge."
+  "backloggd_status": "User-confirmed 37 Finished; remaining entries in Backlog. No ratings visible. Web profile remains blocked by bot challenge."
 }

@@ -1,0 +1,222 @@
+{
+  "Assassin's Creed": {
+    "cover": "./assets/collections/assassin-s-creed.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/library_hero.jpg?t=1793886405",
+    "representativeGame": "Assassin's Creed Odyssey"
+  },
+  "PS Plus": {
+    "cover": "./assets/collections/ps-plus.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/library_hero.jpg?t=1793886405",
+    "representativeGame": "Assassin's Creed Odyssey"
+  },
+  "Citizen Sleeper": {
+    "cover": "./assets/collections/citizen-sleeper.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1578650/library_hero.jpg?t=1789539823",
+    "representativeGame": "Citizen Sleeper"
+  },
+  "Danganronpa": {
+    "cover": "./assets/collections/danganronpa.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/555950/library_hero.jpg?t=1715701294",
+    "representativeGame": "Danganronpa Another Episode: Ultra Despair Girls"
+  },
+  "Dark Souls": {
+    "cover": "./assets/collections/dark-souls.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/library_hero.jpg?t=1748630784",
+    "representativeGame": "DARK SOULS III"
+  },
+  "Death Stranding": {
+    "cover": "./assets/collections/death-stranding.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1190460/library_hero.jpg?t=1766014863",
+    "representativeGame": "DEATH STRANDING"
+  },
+  "Divinity": {
+    "cover": "./assets/collections/divinity.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/373420/library_hero.jpg?t=1765505119",
+    "representativeGame": "Divinity: Original Sin - Enhanced Edition"
+  },
+  "Dragon Age": {
+    "cover": "./assets/collections/dragon-age.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1238040/library_hero_2x.jpg?t=1777396277",
+    "representativeGame": "Dragon Age II"
+  },
+  "Dragon Quest": {
+    "cover": "./assets/collections/dragon-quest.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2499860/5658ce56c1a433759676c5b2fc5a7dc1964976a8/library_hero_2x.jpg?t=1785474787",
+    "representativeGame": "DRAGON QUEST VII Reimagined"
+  },
+  "Dying Light": {
+    "cover": "./assets/collections/dying-light.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/09cf812a6d655629e3a3b019abc30792a2d70769/library_hero_2x.jpg?t=1793627304",
+    "representativeGame": "Dying Light"
+  },
+  "Elden Ring": {
+    "cover": "./assets/collections/elden-ring.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero_2x.jpg?t=1790290043",
+    "representativeGame": "ELDEN RING"
+  },
+  "The Elder Scrolls": {
+    "cover": "./assets/collections/the-elder-scrolls.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2623190/86e12b26cd1eeadc774886061a67ca8c7db836e4/library_hero_2x.jpg?t=1786648304",
+    "representativeGame": "The Elder Scrolls IV: Oblivion Remastered"
+  },
+  "Fallout": {
+    "cover": "./assets/collections/fallout.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/library_hero.jpg?t=1786648137",
+    "representativeGame": "Fallout 4"
+  },
+  "Fate": {
+    "cover": "./assets/collections/fate.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2396980/library_hero_2x.jpg?t=1726036301",
+    "representativeGame": "Fate/stay night REMASTERED"
+  },
+  "Final Fantasy": {
+    "cover": "./assets/collections/final-fantasy.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/38c7084026055fdf0e23c789645a70855da77d58/library_hero_2x.jpg?t=1793774936",
+    "representativeGame": "FINAL FANTASY VII REBIRTH"
+  },
+  "God of War": {
+    "cover": "./assets/collections/god-of-war.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1593500/library_hero_2x.jpg?t=1763059412",
+    "representativeGame": "God of War"
+  },
+  "Hades": {
+    "cover": "./assets/collections/hades.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_hero_2x.jpg?t=1758127023",
+    "representativeGame": "Hades"
+  },
+  "Hollow Knight": {
+    "cover": "./assets/collections/hollow-knight.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/0daf3933d392d7bb7c5a890917e20c917fcc458e/library_hero_2x.jpg?t=1776125684",
+    "representativeGame": "Hollow Knight"
+  },
+  "The Legend of Heroes": {
+    "cover": "./assets/collections/the-legend-of-heroes.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3316940/6b2da2ea65997f7e0e62c36e0ed7b52c7aaaf476/library_hero_2x.jpg?t=1793654761",
+    "representativeGame": "The Legend of Heroes: Trails beyond the Horizon"
+  },
+  "Life is Strange": {
+    "cover": "./assets/collections/life-is-strange.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/library_hero_2x.jpg?t=1771868183",
+    "representativeGame": "Life is Strange 2"
+  },
+  "Life is Strange Collection": {
+    "cover": "./assets/collections/life-is-strange-collection.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/532210/library_hero_2x.jpg?t=1771868183",
+    "representativeGame": "Life is Strange 2"
+  },
+  "Yakuza / Like a Dragon": {
+    "cover": "./assets/collections/yakuza-like-a-dragon.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2072450/library_hero_2x.jpg?t=1781262996",
+    "representativeGame": "Like a Dragon: Infinite Wealth"
+  },
+  "Mafia": {
+    "cover": "./assets/collections/mafia.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1030840/library_hero.jpg?t=1786727529",
+    "representativeGame": "Mafia: Definitive Edition"
+  },
+  "Metro": {
+    "cover": "./assets/collections/metro.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/e1fdbbacc034fbdb0405ab473dd79eb78e6ab3ff/library_hero_2x.jpg?t=1792681167",
+    "representativeGame": "Metro 2033 Redux"
+  },
+  "Middle-earth": {
+    "cover": "./assets/collections/middle-earth.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/241930/library_hero.jpg?t=1794606033",
+    "representativeGame": "Middle-earth: Shadow of Mordor"
+  },
+  "Monster Hunter": {
+    "cover": "./assets/collections/monster-hunter.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/library_hero_2x.jpg?t=1791439347",
+    "representativeGame": "Monster Hunter: World"
+  },
+  "NARUTO": {
+    "cover": "./assets/collections/naruto.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/349040/library_hero.jpg?t=1703080866",
+    "representativeGame": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4"
+  },
+  "Persona": {
+    "cover": "./assets/collections/persona.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2161700/library_hero_2x.jpg?t=1764776430",
+    "representativeGame": "Persona 3 Reload"
+  },
+  "Pillars of Eternity": {
+    "cover": "./assets/collections/pillars-of-eternity.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/291650/library_hero_2x.jpg?t=1783357801",
+    "representativeGame": "Pillars of Eternity"
+  },
+  "Resident Evil": {
+    "cover": "./assets/collections/resident-evil.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/library_hero.jpg?t=1779433152",
+    "representativeGame": "Resident Evil 2 (2019)"
+  },
+  "Shadowrun": {
+    "cover": "./assets/collections/shadowrun.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/300550/library_hero_2x.jpg?t=1709819435",
+    "representativeGame": "Shadowrun: Dragonfall - Director's Cut"
+  },
+  "The Shell": {
+    "cover": "./assets/collections/the-shell.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2258770/library_hero.jpg?t=1782442529",
+    "representativeGame": "The Shell Part I: Inferno"
+  },
+  "Silent Hill": {
+    "cover": "./assets/collections/silent-hill.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/library_hero_2x.jpg?t=1744248682",
+    "representativeGame": "SILENT HILL 2 (2024)"
+  },
+  "Solasta": {
+    "cover": "./assets/collections/solasta.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1096530/68b8a75a889a4a16503f7d8adc631add9f8009c6/library_hero_2x.jpg?t=1772029038",
+    "representativeGame": "Solasta: Crown of the Magister"
+  },
+  "Total War": {
+    "cover": "./assets/collections/total-war.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/34330/library_hero_2x.jpg?t=1792079287",
+    "representativeGame": "Total War: SHOGUN 2"
+  },
+  "Warhammer": {
+    "cover": "./assets/collections/warhammer.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/library_hero_2x.jpg?t=1790775933",
+    "representativeGame": "Warhammer 40,000: Rogue Trader"
+  },
+  "The Witcher": {
+    "cover": "./assets/collections/the-witcher.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/2dbca4868f3a9912aad6966bb0b6ab2d270f6da6/library_hero_2x.jpg?t=1793900434",
+    "representativeGame": "The Witcher 3: Wild Hunt"
+  },
+  "Kingdom Hearts": {
+    "cover": "./assets/collections/kingdom-hearts.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552450/library_hero_2x.jpg?t=1791479434",
+    "representativeGame": "KINGDOM HEARTS III + Re Mind (Cloud Version)"
+  },
+  "STEINS;GATE": {
+    "cover": "./assets/collections/steins-gate.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4012810/860f7c192a7eff45ff5084ac2b2a4c49a409eeed/library_hero_2x.jpg?t=1793263257",
+    "representativeGame": "STEINS;GATE RE:BOOT"
+  },
+  "FINAL FANTASY I\u2013VI Collection": {
+    "cover": "./assets/collections/final-fantasy-i-vi-collection.webp",
+    "source": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1173770/library_hero_2x.jpg?t=1773222642",
+    "representativeGame": "FINAL FANTASY I (Pixel Remaster)"
+  },
+  "Tsukihime": {
+    "cover": "./assets/covers/tsukihime-a-piece-of-blue-glass-moon-publisher.webp",
+    "representativeGame": "TSUKIHIME -A piece of blue glass moon-"
+  },
+  "Fire Emblem": {
+    "cover": "./assets/covers/fire-emblem-fortune-s-weave-publisher.webp",
+    "representativeGame": "Fire Emblem: Fortune's Weave"
+  },
+  "Pok\u00e9mon": {
+    "cover": "./assets/covers/pokemon-legends-z-a-publisher.webp",
+    "representativeGame": "Pok\u00e9mon Legends: Z-A"
+  },
+  "Xenoblade Chronicles": {
+    "cover": "./assets/covers/xenoblade-chronicles-2-publisher.webp",
+    "representativeGame": "Xenoblade Chronicles 2"
+  },
+  "The Legend of Zelda": {
+    "cover": "./assets/library/official-the-legend-of-zelda-ocarina-of-time-2026.jpg",
+    "representativeGame": "The Legend of Zelda: Ocarina of Time (2026)"
+  }
+}

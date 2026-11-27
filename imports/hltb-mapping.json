@@ -1318,5 +1318,1665 @@
     "discoveredVia": "https://howlongtobeat.com/",
     "acceptedTitle": "The Legend of Zelda: Ocarina of Time",
     "releaseYear": "2026"
+  },
+  "library-a-hat-in-time": {
+    "title": "A Hat in Time",
+    "url": "https://howlongtobeat.com/game/130",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-a-little-to-the-left": {
+    "title": "A Little to the Left",
+    "url": "https://howlongtobeat.com/game/93920",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-a-quiet-place-the-road-ahead": {
+    "title": "A Quiet Place: The Road Ahead",
+    "url": "https://howlongtobeat.com/game/152334",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-abiotic-factor": {
+    "title": "Abiotic Factor",
+    "url": "https://howlongtobeat.com/game/149774",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-adventure-time-pirates-of-the-enchiridion": {
+    "title": "Adventure Time Pirates of the Enchiridion",
+    "url": "https://howlongtobeat.com/game/58827",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-age-of-wonders-planetfall": {
+    "title": "Age of Wonders: Planetfall",
+    "url": "https://howlongtobeat.com/game/59880",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-anno-1800": {
+    "title": "Anno 1800",
+    "url": "https://howlongtobeat.com/game/61650",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-anodyne": {
+    "title": "Anodyne",
+    "url": "https://howlongtobeat.com/game/492",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-another-crabs-treasure": {
+    "title": "Another Crab\u2019s Treasure",
+    "url": "https://howlongtobeat.com/game/107701",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ao-tennis-2": {
+    "title": "AO Tennis 2",
+    "url": "https://howlongtobeat.com/game/78347",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-aragami": {
+    "title": "Aragami",
+    "url": "https://howlongtobeat.com/game/40342",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-arcade-paradise": {
+    "title": "Arcade Paradise",
+    "url": "https://howlongtobeat.com/game/112251",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-art-of-rally": {
+    "title": "art of rally",
+    "url": "https://howlongtobeat.com/game/83381",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-as-dusk-falls": {
+    "title": "As Dusk Falls",
+    "url": "https://howlongtobeat.com/game/81122",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-chronicles-india": {
+    "title": "Assassin's Creed Chronicles: India",
+    "url": "https://howlongtobeat.com/game/33522",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-chronicles-russia": {
+    "title": "Assassin's Creed Chronicles: Russia",
+    "url": "https://howlongtobeat.com/game/33659",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-origins": {
+    "title": "Assassin's Creed Origins",
+    "url": "https://howlongtobeat.com/game/46402",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-syndicate": {
+    "title": "Assassin's Creed Syndicate",
+    "url": "https://howlongtobeat.com/game/26706",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-unity": {
+    "title": "Assassin's Creed Unity",
+    "url": "https://howlongtobeat.com/game/21269",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-freedom-cry": {
+    "title": "Assassin's Creed Freedom Cry",
+    "url": "https://howlongtobeat.com/game/15441",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassin-s-creed-mirage": {
+    "title": "Assassin's Creed Mirage",
+    "url": "https://howlongtobeat.com/game/112983",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassins-creed-chronicles-china": {
+    "title": "Assassin\u2019s Creed Chronicles: China",
+    "url": "https://howlongtobeat.com/game/25195",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assassins-creed-iv-black-flag": {
+    "title": "Assassin\u2019s Creed IV Black Flag",
+    "url": "https://howlongtobeat.com/game/12707",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-assetto-corsa-competizione": {
+    "title": "Assetto Corsa Competizione",
+    "url": "https://howlongtobeat.com/game/61942",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-astroneer": {
+    "title": "ASTRONEER",
+    "url": "https://howlongtobeat.com/game/42182",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-atlas-fallen-reign-of-sand": {
+    "title": "Atlas Fallen: Reign of Sand",
+    "url": "https://howlongtobeat.com/game/112665",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-atomfall": {
+    "title": "Atomfall",
+    "url": "https://howlongtobeat.com/game/152018",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-avatar-frontiers-of-pandora": {
+    "title": "Avatar: Frontiers of Pandora",
+    "url": "https://howlongtobeat.com/game/93907",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-bang-on-balls-chronicles": {
+    "title": "Bang-On Balls: Chronicles",
+    "url": "https://howlongtobeat.com/game/94794",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-banishers-ghosts-of-new-eden": {
+    "title": "Banishers: Ghosts of New Eden",
+    "url": "https://howlongtobeat.com/game/118229",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-battle-chasers-nightwar": {
+    "title": "Battle Chasers: Nightwar",
+    "url": "https://howlongtobeat.com/game/30017",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-bee-simulator": {
+    "title": "Bee Simulator",
+    "url": "https://howlongtobeat.com/game/68268",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ben-10": {
+    "title": "Ben 10",
+    "url": "https://howlongtobeat.com/game/51068",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ben-10-power-trip": {
+    "title": "Ben 10: Power Trip",
+    "url": "https://howlongtobeat.com/game/83992",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-biped": {
+    "title": "Biped",
+    "url": "https://howlongtobeat.com/game/76246",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-blades-of-fire": {
+    "title": "Blades of Fire",
+    "url": "https://howlongtobeat.com/game/164588",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-blasphemous-2": {
+    "title": "Blasphemous 2",
+    "url": "https://howlongtobeat.com/game/118447",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-bluey-the-videogame": {
+    "title": "Bluey: The Videogame",
+    "url": "https://howlongtobeat.com/game/138018",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-bramble-the-mountain-king": {
+    "title": "Bramble: The Mountain King",
+    "url": "https://howlongtobeat.com/game/93683",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-brawlout": {
+    "title": "Brawlout",
+    "url": "https://howlongtobeat.com/game/44847",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-broken-sword-shadow-of-the-templars-reforged": {
+    "title": "Broken Sword - Shadow of the Templars: Reforged",
+    "url": "https://howlongtobeat.com/game/1338",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-bus-simulator-21-next-stop": {
+    "title": "Bus Simulator 21 Next Stop",
+    "url": "https://howlongtobeat.com/game/97879",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-call-of-the-sea": {
+    "title": "Call of The Sea",
+    "url": "https://howlongtobeat.com/game/77918",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-captain-tsubasa-rise-of-new-champions": {
+    "title": "Captain Tsubasa: Rise of New Champions",
+    "url": "https://howlongtobeat.com/game/78271",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-cat-quest": {
+    "title": "Cat Quest",
+    "url": "https://howlongtobeat.com/game/48142",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-cat-quest-ii": {
+    "title": "Cat Quest II",
+    "url": "https://howlongtobeat.com/game/70915",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-cat-quest-iii": {
+    "title": "Cat Quest III",
+    "url": "https://howlongtobeat.com/game/129264",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-celeste": {
+    "title": "Celeste",
+    "url": "https://howlongtobeat.com/game/42818",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-chernobylite-complete-edition": {
+    "title": "Chernobylite Complete Edition",
+    "url": "https://howlongtobeat.com/game/66581",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-chess-ultra": {
+    "title": "Chess Ultra",
+    "url": "https://howlongtobeat.com/game/50294",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-child-of-light": {
+    "title": "Child of Light",
+    "url": "https://howlongtobeat.com/game/17012",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-children-of-morta": {
+    "title": "Children of Morta",
+    "url": "https://howlongtobeat.com/game/22534",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-chivalry-2": {
+    "title": "Chivalry 2",
+    "url": "https://howlongtobeat.com/game/69351",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-coffee-talk": {
+    "title": "Coffee Talk",
+    "url": "https://howlongtobeat.com/game/73219",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-coffee-talk-episode-2-hibiscus-butterfly": {
+    "title": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+    "url": "https://howlongtobeat.com/game/106984",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-construction-simulator": {
+    "title": "Construction Simulator",
+    "url": "https://howlongtobeat.com/game/114615",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-contra-rogue-corps": {
+    "title": "CONTRA: ROGUE CORPS",
+    "url": "https://howlongtobeat.com/game/68277",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-crow-country": {
+    "title": "Crow Country",
+    "url": "https://howlongtobeat.com/game/139549",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-crusader-kings-iii": {
+    "title": "Crusader Kings III",
+    "url": "https://howlongtobeat.com/game/71763",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dark-rose-valkyrie": {
+    "title": "Dark Rose Valkyrie",
+    "url": "https://howlongtobeat.com/game/46372",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-date-everything": {
+    "title": "Date Everything!",
+    "url": "https://howlongtobeat.com/game/154409",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dead-by-daylight": {
+    "title": "Dead by Daylight",
+    "url": "https://howlongtobeat.com/game/37986",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dead-cells": {
+    "title": "Dead Cells",
+    "url": "https://howlongtobeat.com/game/45727",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-deadcraft": {
+    "title": "DEADCRAFT",
+    "url": "https://howlongtobeat.com/game/108254",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-death-end-request": {
+    "title": "Death end reQuest",
+    "url": "https://howlongtobeat.com/game/52840",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-deliver-us-the-moon": {
+    "title": "Deliver Us The Moon",
+    "url": "https://howlongtobeat.com/game/71372",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-desperados-iii": {
+    "title": "Desperados III",
+    "url": "https://howlongtobeat.com/game/60291",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dishonored-2": {
+    "title": "Dishonored 2",
+    "url": "https://howlongtobeat.com/game/26731",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dishonored-death-of-the-outsider": {
+    "title": "Dishonored: Death of the Outsider",
+    "url": "https://howlongtobeat.com/game/46419",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-doom": {
+    "title": "DOOM",
+    "url": "https://howlongtobeat.com/game/2708",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dragon-star-varnir": {
+    "title": "Dragon Star Varnir",
+    "url": "https://howlongtobeat.com/game/68348",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dreams": {
+    "title": "Dreams",
+    "url": "https://howlongtobeat.com/game/66595",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dungeons-of-hinterberg": {
+    "title": "Dungeons of Hinterberg",
+    "url": "https://howlongtobeat.com/game/129961",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dynasty-warriors-8-empires": {
+    "title": "DYNASTY WARRIORS 8 Empires",
+    "url": "https://howlongtobeat.com/game/28385",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dynasty-warriors-9": {
+    "title": "DYNASTY WARRIORS 9",
+    "url": "https://howlongtobeat.com/game/52792",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-eagle-flight": {
+    "title": "Eagle Flight",
+    "url": "https://howlongtobeat.com/game/39407",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-earth-defense-force-5": {
+    "title": "EARTH DEFENSE FORCE 5",
+    "url": "https://howlongtobeat.com/game/63244",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-earth-defense-force-iron-rain": {
+    "title": "EARTH DEFENSE FORCE:IRON RAIN",
+    "url": "https://howlongtobeat.com/game/61321",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-earth-defense-force-world-brothers": {
+    "title": "EARTH DEFENSE FORCE:WORLD BROTHERS",
+    "url": "https://howlongtobeat.com/game/90547",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-echoes-of-the-end-enhanced-edition": {
+    "title": "Echoes of the End: Enhanced Edition",
+    "url": "https://howlongtobeat.com/game/111173",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-eiyuden-chronicle-hundred-heroes": {
+    "title": "Eiyuden Chronicle: Hundred Heroes",
+    "url": "https://howlongtobeat.com/game/82916",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-eldest-souls": {
+    "title": "Eldest Souls",
+    "url": "https://howlongtobeat.com/game/83988",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-elite-dangerous": {
+    "title": "Elite Dangerous",
+    "url": "https://howlongtobeat.com/game/3088",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-embr": {
+    "title": "Embr",
+    "url": "https://howlongtobeat.com/game/74006",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-empire-of-sin": {
+    "title": "Empire of Sin",
+    "url": "https://howlongtobeat.com/game/68365",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-endless-dungeon-definitive-edition": {
+    "title": "ENDLESS Dungeon - Definitive Edition",
+    "url": "https://howlongtobeat.com/game/94132",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-erica": {
+    "title": "Erica",
+    "url": "https://howlongtobeat.com/game/65577",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-expeditions-a-mudrunner-game": {
+    "title": "Expeditions: A MudRunner Game",
+    "url": "https://howlongtobeat.com/game/134564",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-fade-to-silence": {
+    "title": "Fade to Silence",
+    "url": "https://howlongtobeat.com/game/53219",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-far-cry-5": {
+    "title": "Far Cry 5",
+    "url": "https://howlongtobeat.com/game/46093",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-far-cry-new-dawn": {
+    "title": "Far Cry New Dawn",
+    "url": "https://howlongtobeat.com/game/64996",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-far-cry-4": {
+    "title": "Far Cry 4",
+    "url": "https://howlongtobeat.com/game/19310",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-far-cry-primal": {
+    "title": "Far Cry Primal",
+    "url": "https://howlongtobeat.com/game/31054",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-far-changing-tides": {
+    "title": "FAR: Changing Tides",
+    "url": "https://howlongtobeat.com/game/94066",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-farcry-6": {
+    "title": "FARCRY 6",
+    "url": "https://howlongtobeat.com/game/80870",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-farming-simulator-25": {
+    "title": "Farming Simulator 25",
+    "url": "https://howlongtobeat.com/game/152766",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-fbc-firebreak": {
+    "title": "FBC: Firebreak",
+    "url": "https://howlongtobeat.com/game/158252",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-fia-european-truck-racing-championship": {
+    "title": "FIA European Truck Racing Championship",
+    "url": "https://howlongtobeat.com/game/77990",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-firefighting-simulator-ignite": {
+    "title": "Firefighting Simulator: Ignite",
+    "url": "https://howlongtobeat.com/game/175679",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-five-nights-at-freddy-s-help-wanted": {
+    "title": "Five Nights at Freddy's: Help Wanted",
+    "url": "https://howlongtobeat.com/game/67410",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-five-nights-at-freddy-s-help-wanted-2": {
+    "title": "Five Nights at Freddy's: Help Wanted 2",
+    "url": "https://howlongtobeat.com/game/129268",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-flintlock-the-siege-of-dawn": {
+    "title": "Flintlock: The Siege of Dawn",
+    "url": "https://howlongtobeat.com/game/105586",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-for-honor": {
+    "title": "FOR HONOR",
+    "url": "https://howlongtobeat.com/game/36385",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-for-the-king": {
+    "title": "For The King",
+    "url": "https://howlongtobeat.com/game/45024",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-fury-unleashed": {
+    "title": "Fury Unleashed",
+    "url": "https://howlongtobeat.com/game/46993",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-gigantosaurus-the-game": {
+    "title": "Gigantosaurus The Game",
+    "url": "https://howlongtobeat.com/game/90289",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-golf-with-your-friends": {
+    "title": "Golf With Your Friends",
+    "url": "https://howlongtobeat.com/game/34956",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-grand-ages-medieval": {
+    "title": "Grand Ages: Medieval",
+    "url": "https://howlongtobeat.com/game/30526",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-green-hell": {
+    "title": "Green Hell",
+    "url": "https://howlongtobeat.com/game/60384",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-gris": {
+    "title": "GRIS",
+    "url": "https://howlongtobeat.com/game/62257",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hell-is-us": {
+    "title": "Hell is Us",
+    "url": "https://howlongtobeat.com/game/106639",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hell-let-loose": {
+    "title": "Hell Let Loose",
+    "url": "https://howlongtobeat.com/game/64501",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-helldivers-2": {
+    "title": "HELLDIVERS 2",
+    "url": "https://howlongtobeat.com/game/129232",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hello-neighbor": {
+    "title": "Hello Neighbor",
+    "url": "https://howlongtobeat.com/game/63537",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hotel-transylvania-scary-tale-adventures": {
+    "title": "Hotel Transylvania: Scary-Tale Adventures",
+    "url": "https://howlongtobeat.com/game/107044",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hotline-miami": {
+    "title": "Hotline Miami",
+    "url": "https://howlongtobeat.com/game/4530",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-hotline-miami-2-wrong-number": {
+    "title": "Hotline Miami 2: Wrong Number",
+    "url": "https://howlongtobeat.com/game/4531",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-human-fall-flat": {
+    "title": "Human: Fall Flat",
+    "url": "https://howlongtobeat.com/game/38887",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-humanity": {
+    "title": "HUMANITY",
+    "url": "https://howlongtobeat.com/game/78314",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-humankind": {
+    "title": "HUMANKIND",
+    "url": "https://howlongtobeat.com/game/70018",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-i-am-bread": {
+    "title": "I am Bread",
+    "url": "https://howlongtobeat.com/game/23899",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ice-age-scrat-s-nutty-adventure": {
+    "title": "Ice Age: Scrat's Nutty Adventure",
+    "url": "https://howlongtobeat.com/game/70032",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-immortals-fenyx-rising": {
+    "title": "Immortals Fenyx Rising",
+    "url": "https://howlongtobeat.com/game/68236",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-jumanji-the-video-game": {
+    "title": "JUMANJI: The Video Game",
+    "url": "https://howlongtobeat.com/game/68386",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-killer-frequency": {
+    "title": "Killer Frequency",
+    "url": "https://howlongtobeat.com/game/88778",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-killing-floor-2": {
+    "title": "Killing Floor 2",
+    "url": "https://howlongtobeat.com/game/25991",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-kingdom-come-deliverance": {
+    "title": "Kingdom Come: Deliverance",
+    "url": "https://howlongtobeat.com/game/21697",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-kingdom-new-lands": {
+    "title": "Kingdom: New Lands",
+    "url": "https://howlongtobeat.com/game/39080",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-batman-3-beyond-gotham": {
+    "title": "LEGO Batman 3: Beyond Gotham",
+    "url": "https://howlongtobeat.com/game/21254",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-city-undercover": {
+    "title": "LEGO CITY Undercover",
+    "url": "https://howlongtobeat.com/game/5248",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-dc-super-villains": {
+    "title": "LEGO DC Super-Villains",
+    "url": "https://howlongtobeat.com/game/61868",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-horizon-adventures": {
+    "title": "LEGO Horizon Adventures",
+    "url": "https://howlongtobeat.com/game/151821",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-jurassic-world": {
+    "title": "LEGO Jurassic World",
+    "url": "https://howlongtobeat.com/game/24013",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-marvel-s-avengers": {
+    "title": "LEGO Marvel's Avengers",
+    "url": "https://howlongtobeat.com/game/33860",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-the-hobbit": {
+    "title": "LEGO The Hobbit",
+    "url": "https://howlongtobeat.com/game/16635",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lego-worlds": {
+    "title": "LEGO Worlds",
+    "url": "https://howlongtobeat.com/game/26570",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-like-a-dragon-pirate-yakuza-in-hawaii": {
+    "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+    "url": "https://howlongtobeat.com/game/157123",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-little-big-workshop": {
+    "title": "Little Big Workshop",
+    "url": "https://howlongtobeat.com/game/71462",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lonely-mountains-downhill": {
+    "title": "Lonely Mountains: Downhill",
+    "url": "https://howlongtobeat.com/game/71406",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-magicka-2": {
+    "title": "Magicka 2",
+    "url": "https://howlongtobeat.com/game/25222",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mahjong": {
+    "title": "Mahjong",
+    "url": "https://howlongtobeat.com/game/43836",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-maneater": {
+    "title": "Maneater",
+    "url": "https://howlongtobeat.com/game/68266",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-marvel-s-guardians-of-the-galaxy": {
+    "title": "Marvel's Guardians of the Galaxy",
+    "url": "https://howlongtobeat.com/game/72584",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-marvel-s-spider-man-miles-morales": {
+    "title": "Marvel's Spider-Man: Miles Morales",
+    "url": "https://howlongtobeat.com/game/79859",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-marvels-spider-man-2": {
+    "title": "Marvel\u2019s Spider-Man 2",
+    "url": "https://howlongtobeat.com/game/79769",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-megadimension-neptunia-vii": {
+    "title": "Megadimension Neptunia VII",
+    "url": "https://howlongtobeat.com/game/33799",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-metal-eden": {
+    "title": "Metal Eden",
+    "url": "https://howlongtobeat.com/game/163835",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-metro-exodus": {
+    "title": "Metro Exodus",
+    "url": "https://howlongtobeat.com/game/46401",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mighty-morphin-power-rangers-rita-s-rewind": {
+    "title": "Mighty Morphin Power Rangers: Rita's Rewind",
+    "url": "https://howlongtobeat.com/game/151867",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monopoly-madness": {
+    "title": "MONOPOLY Madness",
+    "url": "https://howlongtobeat.com/game/101422",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monster-energy-supercross-25-the-official-video-game": {
+    "title": "Monster Energy Supercross 25 - The Official Video Game",
+    "url": "https://howlongtobeat.com/game/177236",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monster-hunter-stories": {
+    "title": "Monster Hunter Stories",
+    "url": "https://howlongtobeat.com/game/41916",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monster-jam-showdown": {
+    "title": "Monster Jam Showdown",
+    "url": "https://howlongtobeat.com/game/146738",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monster-train": {
+    "title": "Monster Train",
+    "url": "https://howlongtobeat.com/game/78633",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-monster-truck-championship": {
+    "title": "Monster Truck Championship",
+    "url": "https://howlongtobeat.com/game/86446",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-moonlighter": {
+    "title": "Moonlighter",
+    "url": "https://howlongtobeat.com/game/56787",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mordhau": {
+    "title": "MORDHAU",
+    "url": "https://howlongtobeat.com/game/66786",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-my-friend-peppa-pig": {
+    "title": "My Friend Peppa Pig",
+    "url": "https://howlongtobeat.com/game/100633",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mycopunk": {
+    "title": "Mycopunk",
+    "url": "https://howlongtobeat.com/game/167555",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mystic-pillars-x-kantara": {
+    "title": "Mystic Pillars X Kantara",
+    "url": "https://howlongtobeat.com/game/85735",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-neva": {
+    "title": "Neva",
+    "url": "https://howlongtobeat.com/game/129246",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-new-monopoly": {
+    "title": "NEW MONOPOLY",
+    "url": "https://howlongtobeat.com/game/152108",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ninja-gaiden-ragebound": {
+    "title": "NINJA GAIDEN: Ragebound",
+    "url": "https://howlongtobeat.com/game/160587",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-no-more-heroes-3": {
+    "title": "No More Heroes 3",
+    "url": "https://howlongtobeat.com/game/68278",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-nobunaga-s-ambition-taishi": {
+    "title": "NOBUNAGA'S AMBITION: Taishi",
+    "url": "https://howlongtobeat.com/game/61807",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-observer-system-redux": {
+    "title": "Observer: System Redux",
+    "url": "https://howlongtobeat.com/game/82626",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-oddballers": {
+    "title": "ODDBALLERS",
+    "url": "https://howlongtobeat.com/game/113838",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-oddworld-new-n-tasty": {
+    "title": "Oddworld: New 'n' Tasty",
+    "url": "https://howlongtobeat.com/game/20113",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-oddworld-soulstorm-enhanced-edition": {
+    "title": "Oddworld: Soulstorm Enhanced Edition",
+    "url": "https://howlongtobeat.com/game/72620",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-omega-quintet": {
+    "title": "Omega Quintet",
+    "url": "https://howlongtobeat.com/game/25689",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-orcs-must-die-3": {
+    "title": "Orcs Must Die! 3",
+    "url": "https://howlongtobeat.com/game/80923",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-outlast-2": {
+    "title": "Outlast 2",
+    "url": "https://howlongtobeat.com/game/32537",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-overcooked-all-you-can-eat": {
+    "title": "Overcooked! All You Can Eat",
+    "url": "https://howlongtobeat.com/game/89610",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-overpass-2": {
+    "title": "Overpass 2",
+    "url": "https://howlongtobeat.com/game/128829",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-pathfinder-wrath-of-the-righteous-enhanced-edition": {
+    "title": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+    "url": "https://howlongtobeat.com/game/83856",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-paw-patrol-mighty-pups-save-adventure-bay": {
+    "title": "PAW Patrol Mighty Pups Save Adventure Bay",
+    "url": "https://howlongtobeat.com/game/86938",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-paw-patrol-the-movie-adventure-city-calls": {
+    "title": "PAW Patrol The Movie: Adventure City Calls",
+    "url": "https://howlongtobeat.com/game/97111",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-paw-patrol-world": {
+    "title": "PAW Patrol World",
+    "url": "https://howlongtobeat.com/game/139230",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-paw-patrol-grand-prix": {
+    "title": "PAW Patrol: Grand Prix",
+    "url": "https://howlongtobeat.com/game/110746",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-paw-patrol-on-a-roll": {
+    "title": "Paw Patrol: On a Roll!",
+    "url": "https://howlongtobeat.com/game/61980",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-phogs": {
+    "title": "PHOGS!",
+    "url": "https://howlongtobeat.com/game/85738",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-pile-up-box-by-box": {
+    "title": "Pile Up! Box by Box",
+    "url": "https://howlongtobeat.com/game/90731",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-pj-masks-heroes-of-the-night": {
+    "title": "PJ Masks: Heroes of the Night",
+    "url": "https://howlongtobeat.com/game/105873",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-planet-coaster-2": {
+    "title": "Planet Coaster 2",
+    "url": "https://howlongtobeat.com/game/153454",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-planet-zoo": {
+    "title": "Planet Zoo",
+    "url": "https://howlongtobeat.com/game/68032",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-plateup": {
+    "title": "PlateUp!",
+    "url": "https://howlongtobeat.com/game/112599",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-poker-club": {
+    "title": "Poker Club",
+    "url": "https://howlongtobeat.com/game/117167",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-police-simulator-patrol-officers": {
+    "title": "Police Simulator: Patrol Officers",
+    "url": "https://howlongtobeat.com/game/96090",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-power-rangers-battle-for-the-grid": {
+    "title": "Power Rangers: Battle For The Grid",
+    "url": "https://howlongtobeat.com/game/65929",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-prey": {
+    "title": "Prey",
+    "url": "https://howlongtobeat.com/game/44590",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-prince-of-persia-the-lost-crown": {
+    "title": "Prince of Persia The Lost Crown",
+    "url": "https://howlongtobeat.com/game/129785",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-pure-pool": {
+    "title": "Pure Pool",
+    "url": "https://howlongtobeat.com/game/21518",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rage-2": {
+    "title": "RAGE 2",
+    "url": "https://howlongtobeat.com/game/58031",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rain-world": {
+    "title": "Rain World",
+    "url": "https://howlongtobeat.com/game/32976",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-raji-an-ancient-epic": {
+    "title": "Raji: An Ancient Epic",
+    "url": "https://howlongtobeat.com/game/69306",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ratchet-clank-rift-apart": {
+    "title": "Ratchet & Clank: Rift Apart",
+    "url": "https://howlongtobeat.com/game/79776",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rayman-legends": {
+    "title": "Rayman Legends",
+    "url": "https://howlongtobeat.com/game/12655",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rebel-galaxy": {
+    "title": "Rebel Galaxy",
+    "url": "https://howlongtobeat.com/game/30944",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-return-to-monkey-island": {
+    "title": "Return to Monkey Island",
+    "url": "https://howlongtobeat.com/game/109863",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-returnal": {
+    "title": "Returnal",
+    "url": "https://howlongtobeat.com/game/80102",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-riders-republic": {
+    "title": "Riders Republic",
+    "url": "https://howlongtobeat.com/game/87196",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rise-of-the-ronin": {
+    "title": "Rise of the Ronin",
+    "url": "https://howlongtobeat.com/game/113548",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rise-of-the-tomb-raider-20-year-celebration": {
+    "title": "Rise of the Tomb Raider: 20 Year Celebration",
+    "url": "https://howlongtobeat.com/game/59820",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-roguebook": {
+    "title": "Roguebook",
+    "url": "https://howlongtobeat.com/game/92088",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rugby-25": {
+    "title": "Rugby 25",
+    "url": "https://howlongtobeat.com/game/184859",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rune-factory-4-special": {
+    "title": "Rune Factory 4 Special",
+    "url": "https://howlongtobeat.com/game/66125",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-runescape-dragonwilds": {
+    "title": "RuneScape: Dragonwilds",
+    "url": "https://howlongtobeat.com/game/166197",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-s-t-a-l-k-e-r-legends-of-the-zone-trilogy": {
+    "title": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy",
+    "url": "https://howlongtobeat.com/game/146737",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sackboy-a-big-adventure": {
+    "title": "Sackboy: A Big Adventure",
+    "url": "https://howlongtobeat.com/game/80125",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sakuna-of-rice-and-ruin": {
+    "title": "Sakuna: Of Rice and Ruin",
+    "url": "https://howlongtobeat.com/game/68363",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-salt-and-sacrifice": {
+    "title": "Salt and Sacrifice",
+    "url": "https://howlongtobeat.com/game/93904",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-samurai-warriors-5": {
+    "title": "SAMURAI WARRIORS 5",
+    "url": "https://howlongtobeat.com/game/94703",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-season-a-letter-to-the-future": {
+    "title": "SEASON: A letter to the future",
+    "url": "https://howlongtobeat.com/game/85998",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-session-skate-sim": {
+    "title": "Session: Skate Sim",
+    "url": "https://howlongtobeat.com/game/70726",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-shadow-warrior-2": {
+    "title": "Shadow Warrior 2",
+    "url": "https://howlongtobeat.com/game/39740",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-skate-story": {
+    "title": "Skate Story",
+    "url": "https://howlongtobeat.com/game/109111",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-skull-and-bones": {
+    "title": "Skull and Bones",
+    "url": "https://howlongtobeat.com/game/57531",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-slitterhead": {
+    "title": "Slitterhead",
+    "url": "https://howlongtobeat.com/game/101287",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sniper-elite-4": {
+    "title": "Sniper Elite 4",
+    "url": "https://howlongtobeat.com/game/40715",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sniper-elite-5": {
+    "title": "Sniper Elite 5",
+    "url": "https://howlongtobeat.com/game/101756",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sniper-elite-resistance": {
+    "title": "Sniper Elite: Resistance",
+    "url": "https://howlongtobeat.com/game/155646",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-snow-bros-wonderland": {
+    "title": "Snow Bros. Wonderland",
+    "url": "https://howlongtobeat.com/game/137751",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-somerville": {
+    "title": "Somerville",
+    "url": "https://howlongtobeat.com/game/27394",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sonic-x-shadow-generations": {
+    "title": "SONIC X SHADOW GENERATIONS",
+    "url": "https://howlongtobeat.com/game/145004",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-south-park-the-fractured-but-whole": {
+    "title": "South Park: The Fractured but Whole",
+    "url": "https://howlongtobeat.com/game/26801",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-south-park-the-stick-of-truth": {
+    "title": "South Park: The Stick of Truth",
+    "url": "https://howlongtobeat.com/game/8833",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-space-engineers": {
+    "title": "Space Engineers",
+    "url": "https://howlongtobeat.com/game/16007",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-space-hulk-deathwing-enhanced-edition": {
+    "title": "Space Hulk: Deathwing - Enhanced Edition",
+    "url": "https://howlongtobeat.com/game/56967",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-star-wars-outlaws": {
+    "title": "Star Wars Outlaws",
+    "url": "https://howlongtobeat.com/game/129948",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-steep": {
+    "title": "STEEP",
+    "url": "https://howlongtobeat.com/game/38010",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-stick-fight-the-game": {
+    "title": "Stick Fight: The Game",
+    "url": "https://howlongtobeat.com/game/50171",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-story-of-seasons-friends-of-mineral-town": {
+    "title": "STORY OF SEASONS: Friends of Mineral Town",
+    "url": "https://howlongtobeat.com/game/71741",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-story-of-seasons-pioneers-of-olive-town": {
+    "title": "STORY OF SEASONS: Pioneers of Olive Town",
+    "url": "https://howlongtobeat.com/game/85417",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-stranded-deep": {
+    "title": "Stranded Deep",
+    "url": "https://howlongtobeat.com/game/24309",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-surviving-the-aftermath": {
+    "title": "Surviving the Aftermath",
+    "url": "https://howlongtobeat.com/game/71494",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-sword-of-the-sea": {
+    "title": "Sword of the Sea",
+    "url": "https://howlongtobeat.com/game/129238",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-syberia-the-world-before": {
+    "title": "Syberia - The World Before",
+    "url": "https://howlongtobeat.com/game/83890",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tails-noir": {
+    "title": "Tails Noir",
+    "url": "https://howlongtobeat.com/game/62990",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-test-drive-unlimited-solar-crown": {
+    "title": "Test Drive Unlimited Solar Crown",
+    "url": "https://howlongtobeat.com/game/82087",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tetris-effect-connected": {
+    "title": "Tetris Effect: Connected",
+    "url": "https://howlongtobeat.com/game/84923",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-casting-of-frank-stone": {
+    "title": "The Casting of Frank Stone",
+    "url": "https://howlongtobeat.com/game/141838",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-evil-within-2": {
+    "title": "The Evil Within 2",
+    "url": "https://howlongtobeat.com/game/46568",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-exit-8": {
+    "title": "The Exit 8",
+    "url": "https://howlongtobeat.com/game/141499",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-forgotten-city": {
+    "title": "The Forgotten City",
+    "url": "https://howlongtobeat.com/game/52194",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-gardens-between": {
+    "title": "The Gardens Between",
+    "url": "https://howlongtobeat.com/game/56088",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-invincible": {
+    "title": "The Invincible",
+    "url": "https://howlongtobeat.com/game/83135",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-last-of-us-part-i": {
+    "title": "The Last of Us Part I",
+    "url": "https://howlongtobeat.com/game/109104",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-lego-movie-videogame": {
+    "title": "The LEGO Movie Videogame",
+    "url": "https://howlongtobeat.com/game/16585",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-long-dark": {
+    "title": "The Long Dark",
+    "url": "https://howlongtobeat.com/game/21471",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-lord-of-the-rings-return-to-moria": {
+    "title": "The Lord of the Rings: Return to Moria",
+    "url": "https://howlongtobeat.com/game/109177",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-midnight-walk": {
+    "title": "The Midnight Walk",
+    "url": "https://howlongtobeat.com/game/157305",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-pedestrian": {
+    "title": "The Pedestrian",
+    "url": "https://howlongtobeat.com/game/74727",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-rogue-prince-of-persia": {
+    "title": "The Rogue Prince of Persia",
+    "url": "https://howlongtobeat.com/game/148485",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-settlers-new-allies": {
+    "title": "The Settlers: New Allies",
+    "url": "https://howlongtobeat.com/game/102978",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-surge": {
+    "title": "The Surge",
+    "url": "https://howlongtobeat.com/game/44914",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-surge-2": {
+    "title": "The Surge 2",
+    "url": "https://howlongtobeat.com/game/67880",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-technomancer": {
+    "title": "The Technomancer",
+    "url": "https://howlongtobeat.com/game/38277",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-thehunter-call-of-the-wild": {
+    "title": "theHunter: Call of the Wild",
+    "url": "https://howlongtobeat.com/game/43633",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-thief": {
+    "title": "Thief",
+    "url": "https://howlongtobeat.com/game/16232",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-thymesia": {
+    "title": "Thymesia",
+    "url": "https://howlongtobeat.com/game/90117",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tin-hearts": {
+    "title": "Tin Hearts",
+    "url": "https://howlongtobeat.com/game/73035",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tom-clancy-s-ghost-recon-wildlands": {
+    "title": "Tom Clancy's Ghost Recon Wildlands",
+    "url": "https://howlongtobeat.com/game/43499",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tom-clancy-s-ghost-recon-breakpoint": {
+    "title": "Tom Clancy's Ghost Recon Breakpoint",
+    "url": "https://howlongtobeat.com/game/67987",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tom-clancys-rainbow-six-extraction": {
+    "title": "Tom Clancy\u2019s Rainbow Six Extraction",
+    "url": "https://howlongtobeat.com/game/68213",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tom-clancys-the-division-2": {
+    "title": "Tom Clancy\u2019s The Division 2",
+    "url": "https://howlongtobeat.com/game/57480",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tom-clancys-the-division": {
+    "title": "Tom Clancy\u2019s The Division",
+    "url": "https://howlongtobeat.com/game/20073",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-totally-reliable-delivery-service": {
+    "title": "Totally Reliable Delivery Service",
+    "url": "https://howlongtobeat.com/game/69333",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-townsmen-a-kingdom-rebuilt": {
+    "title": "Townsmen - A Kingdom Rebuilt",
+    "url": "https://howlongtobeat.com/game/65529",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trackmania-turbo": {
+    "title": "Trackmania Turbo",
+    "url": "https://howlongtobeat.com/game/35764",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-transference": {
+    "title": "Transference",
+    "url": "https://howlongtobeat.com/game/57677",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trepang2": {
+    "title": "Trepang2",
+    "url": "https://howlongtobeat.com/game/75163",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trials-fusion": {
+    "title": "Trials Fusion",
+    "url": "https://howlongtobeat.com/game/27985",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trials-of-the-blood-dragon": {
+    "title": "Trials of The Blood Dragon",
+    "url": "https://howlongtobeat.com/game/37972",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trials-rising": {
+    "title": "Trials Rising",
+    "url": "https://howlongtobeat.com/game/65078",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tricky-towers": {
+    "title": "Tricky Towers",
+    "url": "https://howlongtobeat.com/game/38919",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-trine-4-the-nightmare-prince": {
+    "title": "Trine 4: The Nightmare Prince",
+    "url": "https://howlongtobeat.com/game/62027",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tron-run-r": {
+    "title": "TRON RUN/r",
+    "url": "https://howlongtobeat.com/game/34661",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tropico-5": {
+    "title": "Tropico 5",
+    "url": "https://howlongtobeat.com/game/18854",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-two-point-campus": {
+    "title": "Two Point Campus",
+    "url": "https://howlongtobeat.com/game/94194",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-umamusume-pretty-derby-party-dash": {
+    "title": "Umamusume: Pretty Derby \u2013 Party Dash",
+    "url": "https://howlongtobeat.com/game/130447",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-under-the-waves": {
+    "title": "Under The Waves",
+    "url": "https://howlongtobeat.com/game/112643",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-uno": {
+    "title": "UNO",
+    "url": "https://howlongtobeat.com/game/70239",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-until-dawn": {
+    "title": "Until Dawn",
+    "url": "https://howlongtobeat.com/game/21924",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-untitled-goose-game": {
+    "title": "Untitled Goose Game",
+    "url": "https://howlongtobeat.com/game/66086",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-vampyr": {
+    "title": "Vampyr",
+    "url": "https://howlongtobeat.com/game/35857",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-venba": {
+    "title": "Venba",
+    "url": "https://howlongtobeat.com/game/112959",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-vikings-wolves-of-midgard": {
+    "title": "Vikings - Wolves of Midgard",
+    "url": "https://howlongtobeat.com/game/40164",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-warhammer-40-000-space-marine-2": {
+    "title": "Warhammer 40,000: Space Marine 2",
+    "url": "https://howlongtobeat.com/game/101254",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-warhammer-chaosbane": {
+    "title": "Warhammer: Chaosbane",
+    "url": "https://howlongtobeat.com/game/65421",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-warriors-abyss": {
+    "title": "WARRIORS: Abyss",
+    "url": "https://howlongtobeat.com/game/163821",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-watch-dogs-legion": {
+    "title": "Watch Dogs: Legion",
+    "url": "https://howlongtobeat.com/game/68237",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-watch-dogs": {
+    "title": "Watch Dogs",
+    "url": "https://howlongtobeat.com/game/11101",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-werewolf-the-apocalypse-earthblood": {
+    "title": "Werewolf: The Apocalypse \u2013 Earthblood",
+    "url": "https://howlongtobeat.com/game/68267",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-werewolves-within": {
+    "title": "Werewolves Within",
+    "url": "https://howlongtobeat.com/game/42224",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-west-of-dead": {
+    "title": "West of Dead",
+    "url": "https://howlongtobeat.com/game/77696",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wizard-with-a-gun": {
+    "title": "Wizard with a Gun",
+    "url": "https://howlongtobeat.com/game/94912",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wo-long-fallen-dynasty": {
+    "title": "Wo Long: Fallen Dynasty",
+    "url": "https://howlongtobeat.com/game/109264",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wolfenstein-the-new-order": {
+    "title": "Wolfenstein: The New Order",
+    "url": "https://howlongtobeat.com/game/16886",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wolfenstein-the-old-blood": {
+    "title": "Wolfenstein: The Old Blood",
+    "url": "https://howlongtobeat.com/game/24484",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wolfenstein-youngblood": {
+    "title": "Wolfenstein: Youngblood",
+    "url": "https://howlongtobeat.com/game/57504",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wolfenstein-ii-the-new-colossus": {
+    "title": "Wolfenstein II: The New Colossus",
+    "url": "https://howlongtobeat.com/game/46420",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-world-war-z": {
+    "title": "World War Z",
+    "url": "https://howlongtobeat.com/game/98252",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-worms-w-m-d": {
+    "title": "Worms W.M.D",
+    "url": "https://howlongtobeat.com/game/39481",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-wrc-generations-the-fia-wrc-official-game": {
+    "title": "WRC Generations \u2013 The FIA WRC Official Game",
+    "url": "https://howlongtobeat.com/game/107930",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ys-ix-monstrum-nox": {
+    "title": "Ys IX: Monstrum Nox",
+    "url": "https://howlongtobeat.com/game/70939",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ys-viii-lacrimosa-of-dana": {
+    "title": "Ys VIII: Lacrimosa of DANA",
+    "url": "https://howlongtobeat.com/game/39002",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-zombi": {
+    "title": "ZOMBI",
+    "url": "https://howlongtobeat.com/game/11583",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-zombie-army-4-dead-war": {
+    "title": "Zombie Army 4: Dead War",
+    "url": "https://howlongtobeat.com/game/74558",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-battle-engine-aquila": {
+    "title": "Battle Engine Aquila",
+    "url": "https://howlongtobeat.com/game/910",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-beyond-two-souls": {
+    "title": "BEYOND: Two Souls",
+    "url": "https://howlongtobeat.com/game/1023",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-blood-omen-2-legacy-of-kain": {
+    "title": "Blood Omen 2: Legacy of Kain",
+    "url": "https://howlongtobeat.com/game/1183",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-crysis-remastered": {
+    "title": "Crysis Remastered",
+    "url": "https://howlongtobeat.com/game/2068",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dino-crisis": {
+    "title": "Dino Crisis",
+    "url": "https://howlongtobeat.com/game/2561",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-dino-crisis-2": {
+    "title": "DINO CRISIS 2",
+    "url": "https://howlongtobeat.com/game/2562",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-disneypixar-wall-e": {
+    "title": "Disney\u2022Pixar Wall-E",
+    "url": "https://howlongtobeat.com/game/11009",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-doom-3": {
+    "title": "DOOM 3",
+    "url": "https://howlongtobeat.com/game/2705",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-doom-64": {
+    "title": "DOOM 64",
+    "url": "https://howlongtobeat.com/game/2709",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-freedom-wars-remastered": {
+    "title": "FREEDOM WARS Remastered",
+    "url": "https://howlongtobeat.com/game/20634",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-garou-mark-of-the-wolves": {
+    "title": "GAROU: MARK OF THE WOLVES",
+    "url": "https://howlongtobeat.com/game/3846",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-ghosthunter": {
+    "title": "Ghosthunter",
+    "url": "https://howlongtobeat.com/game/160158",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lock-s-quest": {
+    "title": "Lock's Quest",
+    "url": "https://howlongtobeat.com/game/5350",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-lumines-remastered": {
+    "title": "LUMINES REMASTERED",
+    "url": "https://howlongtobeat.com/game/57975",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-mount-blade-warband": {
+    "title": "Mount & Blade: Warband",
+    "url": "https://howlongtobeat.com/game/6240",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-outcast-second-contact": {
+    "title": "Outcast - Second Contact",
+    "url": "https://howlongtobeat.com/game/46465",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-r-type-dimensions-ex": {
+    "title": "R-Type Dimensions EX",
+    "url": "https://howlongtobeat.com/game/64821",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-rollercoaster-tycoon-3-complete-edition": {
+    "title": "RollerCoaster Tycoon 3 Complete Edition",
+    "url": "https://howlongtobeat.com/game/83478",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-strider": {
+    "title": "STRIDER",
+    "url": "https://howlongtobeat.com/game/16794",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-last-blade-2": {
+    "title": "THE LAST BLADE 2",
+    "url": "https://howlongtobeat.com/game/9991",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-the-raven-remastered": {
+    "title": "The Raven Remastered",
+    "url": "https://howlongtobeat.com/game/54254",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-thrillville-off-the-rails": {
+    "title": "Thrillville: Off the Rails",
+    "url": "https://howlongtobeat.com/game/10315",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tomb-raider-anniversary": {
+    "title": "Tomb Raider: Anniversary",
+    "url": "https://howlongtobeat.com/game/10476",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
+  },
+  "library-tomb-raider-legend": {
+    "title": "Tomb Raider: Legend",
+    "url": "https://howlongtobeat.com/game/10477",
+    "discoveredVia": "https://github.com/leinstay/steamdb"
   }
 }

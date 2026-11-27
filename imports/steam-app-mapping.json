@@ -1,0 +1,2952 @@
+{
+  "library-ace-attorney-investigations-collection": {
+    "appid": 2401970,
+    "title": "Ace Attorney Investigations Collection",
+    "reviewedAlias": false
+  },
+  "library-alan-wake": {
+    "appid": 108710,
+    "title": "Alan Wake",
+    "reviewedAlias": false
+  },
+  "library-the-alters": {
+    "appid": 1601570,
+    "title": "The Alters",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-iii-remastered": {
+    "appid": 911400,
+    "title": "Assassin's Creed III Remastered",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-odyssey": {
+    "appid": 812140,
+    "title": "Assassin's Creed Odyssey",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-valhalla": {
+    "appid": 2208920,
+    "title": "Assassin's Creed Valhalla",
+    "reviewedAlias": false
+  },
+  "library-atomic-heart": {
+    "appid": 668580,
+    "title": "Atomic Heart",
+    "reviewedAlias": false
+  },
+  "library-balatro": {
+    "appid": 2379780,
+    "title": "Balatro",
+    "reviewedAlias": false
+  },
+  "library-black-desert": {
+    "appid": 582660,
+    "title": "Black Desert",
+    "reviewedAlias": false
+  },
+  "library-black-myth-wukong": {
+    "appid": 2358720,
+    "title": "Black Myth: Wukong",
+    "reviewedAlias": false
+  },
+  "library-cities-skylines-ii": {
+    "appid": 949230,
+    "title": "Cities: Skylines II",
+    "reviewedAlias": false
+  },
+  "library-citizen-sleeper": {
+    "appid": 1578650,
+    "title": "Citizen Sleeper",
+    "reviewedAlias": false
+  },
+  "library-citizen-sleeper-2-starward-vector": {
+    "appid": 2442460,
+    "title": "Citizen Sleeper 2: Starward Vector",
+    "reviewedAlias": false
+  },
+  "library-control-ultimate-edition": {
+    "appid": 870780,
+    "title": "Control Ultimate Edition",
+    "reviewedAlias": false
+  },
+  "library-danganronpa-another-episode-ultra-despair-girls": {
+    "appid": 555950,
+    "title": "Danganronpa Another Episode: Ultra Despair Girls",
+    "reviewedAlias": false
+  },
+  "library-danganronpa-s-ultimate-summer-camp": {
+    "appid": 1691970,
+    "title": "Danganronpa S: Ultimate Summer Camp",
+    "reviewedAlias": false
+  },
+  "library-danganronpa-v3-killing-harmony": {
+    "appid": 567640,
+    "title": "Danganronpa V3: Killing Harmony",
+    "reviewedAlias": false
+  },
+  "library-dark-souls-iii": {
+    "appid": 374320,
+    "title": "DARK SOULS III",
+    "reviewedAlias": false
+  },
+  "library-dave-the-diver": {
+    "appid": 1868140,
+    "title": "DAVE THE DIVER",
+    "reviewedAlias": false
+  },
+  "library-days-gone": {
+    "appid": 1259420,
+    "title": "Days Gone",
+    "reviewedAlias": false
+  },
+  "library-death-stranding": {
+    "appid": 1190460,
+    "title": "DEATH STRANDING",
+    "reviewedAlias": true
+  },
+  "library-deus-ex-mankind-divided": {
+    "appid": 337000,
+    "title": "Deus Ex: Mankind Divided",
+    "reviewedAlias": false
+  },
+  "library-devil-may-cry-5": {
+    "appid": 601150,
+    "title": "Devil May Cry 5",
+    "reviewedAlias": false
+  },
+  "library-diablo-iv": {
+    "appid": 2344520,
+    "title": "Diablo IV",
+    "reviewedAlias": false
+  },
+  "library-divinity-original-sin-enhanced-edition": {
+    "appid": 373420,
+    "title": "Divinity: Original Sin - Enhanced Edition",
+    "reviewedAlias": true
+  },
+  "library-divinity-original-sin-2-definitive-edition": {
+    "appid": 435150,
+    "title": "Divinity: Original Sin 2 - Definitive Edition",
+    "reviewedAlias": true
+  },
+  "library-dragon-age-ii": {
+    "appid": 1238040,
+    "title": "Dragon Age II",
+    "reviewedAlias": true
+  },
+  "library-dragon-age-inquisition-game-of-the-year-edition": {
+    "appid": 1222690,
+    "title": "Dragon Age: Inquisition - Game of the Year Edition",
+    "reviewedAlias": true
+  },
+  "library-dragon-age-origins-ultimate-edition": {
+    "appid": 47810,
+    "title": "Dragon Age: Origins - Ultimate Edition",
+    "reviewedAlias": true
+  },
+  "library-dragon-age-the-veilguard": {
+    "appid": 1845910,
+    "title": "Dragon Age: The Veilguard",
+    "reviewedAlias": false
+  },
+  "library-dragon-quest-vii-reimagined": {
+    "appid": 2499860,
+    "title": "DRAGON QUEST VII Reimagined",
+    "reviewedAlias": false
+  },
+  "library-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
+    "appid": 1295510,
+    "title": "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition",
+    "reviewedAlias": true
+  },
+  "library-dragon-s-dogma-2": {
+    "appid": 2054970,
+    "title": "Dragon's Dogma 2",
+    "reviewedAlias": false
+  },
+  "library-dredge": {
+    "appid": 1562430,
+    "title": "DREDGE",
+    "reviewedAlias": false
+  },
+  "library-dying-light": {
+    "appid": 239140,
+    "title": "Dying Light",
+    "reviewedAlias": false
+  },
+  "library-dying-light-2-stay-human": {
+    "appid": 534380,
+    "title": "Dying Light 2 Stay Human",
+    "reviewedAlias": true
+  },
+  "library-elden-ring": {
+    "appid": 1245620,
+    "title": "ELDEN RING",
+    "reviewedAlias": false
+  },
+  "library-elden-ring-nightreign": {
+    "appid": 2622380,
+    "title": "ELDEN RING NIGHTREIGN",
+    "reviewedAlias": false
+  },
+  "library-the-elder-scrolls-iv-oblivion-remastered": {
+    "appid": 2623190,
+    "title": "The Elder Scrolls IV: Oblivion Remastered",
+    "reviewedAlias": false
+  },
+  "library-the-elder-scrolls-online": {
+    "appid": 306130,
+    "title": "The Elder Scrolls Online",
+    "reviewedAlias": false
+  },
+  "library-the-elder-scrolls-v-skyrim-special-edition": {
+    "appid": 489830,
+    "title": "The Elder Scrolls V: Skyrim Special Edition",
+    "reviewedAlias": false
+  },
+  "library-enshrouded": {
+    "appid": 1203620,
+    "title": "Enshrouded",
+    "reviewedAlias": false
+  },
+  "library-esoteric-ebb": {
+    "appid": 2057760,
+    "title": "Esoteric Ebb",
+    "reviewedAlias": false
+  },
+  "library-fallout-4": {
+    "appid": 377160,
+    "title": "Fallout 4",
+    "reviewedAlias": false
+  },
+  "library-fallout-76": {
+    "appid": 1151340,
+    "title": "Fallout 76",
+    "reviewedAlias": false
+  },
+  "library-fate-stay-night-remastered": {
+    "appid": 2396980,
+    "title": "Fate/stay night REMASTERED",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-vii-rebirth": {
+    "appid": 2909400,
+    "title": "FINAL FANTASY VII REBIRTH",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-vii-remake-intergrade": {
+    "appid": 1462040,
+    "title": "FINAL FANTASY VII REMAKE INTERGRADE",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-xiv-online-free-trial": {
+    "appid": 39210,
+    "title": "FINAL FANTASY XIV Online Free Trial",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-xv-windows-edition": {
+    "appid": 637650,
+    "title": "FINAL FANTASY XV WINDOWS EDITION",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-x-x-2-hd-remaster": {
+    "appid": 359870,
+    "title": "FINAL FANTASY X/X-2 HD Remaster",
+    "reviewedAlias": false
+  },
+  "library-the-first-berserker-khazan": {
+    "appid": 2680010,
+    "title": "The First Berserker: Khazan",
+    "reviewedAlias": false
+  },
+  "library-frostpunk-2": {
+    "appid": 1601580,
+    "title": "Frostpunk 2",
+    "reviewedAlias": false
+  },
+  "library-ghost-of-tsushima-director-s-cut": {
+    "appid": 2215430,
+    "title": "Ghost of Tsushima DIRECTOR'S CUT",
+    "reviewedAlias": false
+  },
+  "library-god-of-war": {
+    "appid": 1593500,
+    "title": "God of War",
+    "reviewedAlias": false
+  },
+  "library-god-of-war-ragnarok": {
+    "appid": 2322010,
+    "title": "God of War Ragnar\u00f6k",
+    "reviewedAlias": false
+  },
+  "library-grim-dawn": {
+    "appid": 219990,
+    "title": "Grim Dawn",
+    "reviewedAlias": false
+  },
+  "library-hades": {
+    "appid": 1145360,
+    "title": "Hades",
+    "reviewedAlias": false
+  },
+  "library-hades-ii": {
+    "appid": 1145350,
+    "title": "Hades II",
+    "reviewedAlias": false
+  },
+  "library-hi-fi-rush": {
+    "appid": 1817230,
+    "title": "Hi-Fi RUSH",
+    "reviewedAlias": false
+  },
+  "library-higurashi-when-they-cry-hou-ch-1-onikakushi": {
+    "appid": 310360,
+    "title": "Higurashi When They Cry Hou - Ch.1 Onikakushi",
+    "reviewedAlias": true
+  },
+  "library-hogwarts-legacy": {
+    "appid": 990080,
+    "title": "Hogwarts Legacy",
+    "reviewedAlias": false
+  },
+  "library-hollow-knight": {
+    "appid": 367520,
+    "title": "Hollow Knight",
+    "reviewedAlias": false
+  },
+  "library-hollow-knight-silksong": {
+    "appid": 1030300,
+    "title": "Hollow Knight: Silksong",
+    "reviewedAlias": false
+  },
+  "library-horizon-zero-dawn-complete-edition": {
+    "appid": 1151640,
+    "title": "Horizon Zero Dawn Complete Edition",
+    "reviewedAlias": false
+  },
+  "library-the-hundred-line-last-defense-academy": {
+    "appid": 3014080,
+    "title": "The Hundred Line -Last Defense Academy-",
+    "reviewedAlias": false
+  },
+  "library-indiana-jones-and-the-great-circle": {
+    "appid": 2677660,
+    "title": "Indiana Jones and the Great Circle",
+    "reviewedAlias": false
+  },
+  "library-katawa-shoujo": {
+    "appid": 3068300,
+    "title": "Katawa Shoujo",
+    "reviewedAlias": false
+  },
+  "library-kill-the-shadow": {
+    "appid": 2660230,
+    "title": "KILL THE SHADOW",
+    "reviewedAlias": false
+  },
+  "library-kingdom-come-deliverance-ii": {
+    "appid": 1771300,
+    "title": "Kingdom Come: Deliverance II",
+    "reviewedAlias": false
+  },
+  "library-konosuba-god-s-blessing-on-this-wonderful-world-love-for-these-clothes-of-desire": {
+    "appid": 2349140,
+    "title": "KONOSUBA - God's Blessing on this Wonderful World! Love For These Clothes Of Desire!",
+    "reviewedAlias": true
+  },
+  "library-the-legend-of-heroes-trails-beyond-the-horizon": {
+    "appid": 3316940,
+    "title": "The Legend of Heroes: Trails beyond the Horizon",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-from-zero": {
+    "appid": 1668510,
+    "title": "The Legend of Heroes: Trails from Zero",
+    "reviewedAlias": false
+  },
+  "library-trails-in-the-sky-1st-chapter": {
+    "appid": 3375780,
+    "title": "Trails in the Sky 1st Chapter",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-into-reverie": {
+    "appid": 1668540,
+    "title": "The Legend of Heroes: Trails into Reverie",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel": {
+    "appid": 538680,
+    "title": "The Legend of Heroes: Trails of Cold Steel",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-ii": {
+    "appid": 748490,
+    "title": "The Legend of Heroes: Trails of Cold Steel II",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iii": {
+    "appid": 991270,
+    "title": "The Legend of Heroes: Trails of Cold Steel III",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iv": {
+    "appid": 1198090,
+    "title": "The Legend of Heroes: Trails of Cold Steel IV",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak": {
+    "appid": 2138610,
+    "title": "The Legend of Heroes: Trails through Daybreak",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak-ii": {
+    "appid": 2668430,
+    "title": "The Legend of Heroes: Trails through Daybreak II",
+    "reviewedAlias": false
+  },
+  "library-the-legend-of-heroes-trails-to-azure": {
+    "appid": 1668520,
+    "title": "The Legend of Heroes: Trails to Azure",
+    "reviewedAlias": false
+  },
+  "library-lies-of-p": {
+    "appid": 1627720,
+    "title": "Lies of P",
+    "reviewedAlias": false
+  },
+  "library-life-is-strange-2": {
+    "appid": 532210,
+    "title": "Life is Strange 2",
+    "reviewedAlias": false
+  },
+  "library-life-is-strange-before-the-storm-remastered": {
+    "appid": 1265930,
+    "title": "Life is Strange: Before the Storm Remastered",
+    "reviewedAlias": false
+  },
+  "library-life-is-strange-double-exposure": {
+    "appid": 1874000,
+    "title": "Life is Strange: Double Exposure",
+    "reviewedAlias": false
+  },
+  "library-life-is-strange-remastered": {
+    "appid": 1265920,
+    "title": "Life is Strange Remastered",
+    "reviewedAlias": false
+  },
+  "library-like-a-dragon-infinite-wealth": {
+    "appid": 2072450,
+    "title": "Like a Dragon: Infinite Wealth",
+    "reviewedAlias": false
+  },
+  "library-lords-of-the-fallen-2023": {
+    "appid": 1501750,
+    "title": "Lords of the Fallen (2023)",
+    "reviewedAlias": false
+  },
+  "library-mafia-definitive-edition": {
+    "appid": 1030840,
+    "title": "Mafia: Definitive Edition",
+    "reviewedAlias": false
+  },
+  "library-mafia-ii-definitive-edition": {
+    "appid": 1030830,
+    "title": "Mafia II: Definitive Edition",
+    "reviewedAlias": false
+  },
+  "library-mafia-iii-definitive-edition": {
+    "appid": 360430,
+    "title": "Mafia III: Definitive Edition",
+    "reviewedAlias": false
+  },
+  "library-mafia-the-old-country": {
+    "appid": 1941540,
+    "title": "Mafia: The Old Country",
+    "reviewedAlias": false
+  },
+  "library-magical-girl-witch-trials": {
+    "appid": 3101040,
+    "title": "Magical Girl Witch Trials",
+    "reviewedAlias": false
+  },
+  "library-mandate-of-heaven": {
+    "appid": 3831120,
+    "title": "Mandate of Heaven",
+    "reviewedAlias": true
+  },
+  "library-manor-lords": {
+    "appid": 1363080,
+    "title": "Manor Lords",
+    "reviewedAlias": false
+  },
+  "library-mass-effect-legendary-edition": {
+    "appid": 1328670,
+    "title": "Mass Effect Legendary Edition",
+    "reviewedAlias": false
+  },
+  "library-master-detective-archives-rain-code-plus": {
+    "appid": 2903950,
+    "title": "Master Detective Archives: RAIN CODE Plus",
+    "reviewedAlias": false
+  },
+  "library-metaphor-refantazio": {
+    "appid": 2679460,
+    "title": "Metaphor: ReFantazio",
+    "reviewedAlias": false
+  },
+  "library-metro-2033-redux": {
+    "appid": 286690,
+    "title": "Metro 2033 Redux",
+    "reviewedAlias": false
+  },
+  "library-metro-last-light-redux": {
+    "appid": 287390,
+    "title": "Metro: Last Light Redux",
+    "reviewedAlias": false
+  },
+  "library-middle-earth-shadow-of-mordor": {
+    "appid": 241930,
+    "title": "Middle-earth: Shadow of Mordor",
+    "reviewedAlias": false
+  },
+  "library-middle-earth-shadow-of-war": {
+    "appid": 356190,
+    "title": "Middle-earth: Shadow of War",
+    "reviewedAlias": false
+  },
+  "library-missed-messages": {
+    "appid": 812810,
+    "title": "missed messages.",
+    "reviewedAlias": false
+  },
+  "library-monster-hunter-world": {
+    "appid": 582010,
+    "title": "Monster Hunter: World",
+    "reviewedAlias": false
+  },
+  "library-mortal-kombat-1": {
+    "appid": 1971870,
+    "title": "Mortal Kombat 1",
+    "reviewedAlias": false
+  },
+  "library-mount-blade-ii-bannerlord": {
+    "appid": 261550,
+    "title": "Mount & Blade II: Bannerlord",
+    "reviewedAlias": false
+  },
+  "library-murders-on-the-yangtze-river": {
+    "appid": 1746030,
+    "title": "Murders on the Yangtze River",
+    "reviewedAlias": false
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-3-full-burst": {
+    "appid": 234670,
+    "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+    "reviewedAlias": true
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-4": {
+    "appid": 349040,
+    "title": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4",
+    "reviewedAlias": false
+  },
+  "library-the-necromancer-s-tale": {
+    "appid": 1315320,
+    "title": "The Necromancer's Tale",
+    "reviewedAlias": false
+  },
+  "library-nier-automata-game-of-the-yorha-edition": {
+    "appid": 524220,
+    "title": "NieR:Automata - Game of the YoRHa Edition",
+    "reviewedAlias": true
+  },
+  "library-no-man-s-sky": {
+    "appid": 275850,
+    "title": "No Man's Sky",
+    "reviewedAlias": false
+  },
+  "library-no-rest-for-the-wicked": {
+    "appid": 1371980,
+    "title": "No Rest for the Wicked",
+    "reviewedAlias": false
+  },
+  "library-nobunaga-s-ambition-sphere-of-influence": {
+    "appid": 392470,
+    "title": "NOBUNAGA'S AMBITION: Sphere of Influence",
+    "reviewedAlias": false
+  },
+  "library-outer-wilds": {
+    "appid": 753640,
+    "title": "Outer Wilds",
+    "reviewedAlias": false
+  },
+  "library-pacific-drive": {
+    "appid": 1458140,
+    "title": "Pacific Drive",
+    "reviewedAlias": false
+  },
+  "library-palworld": {
+    "appid": 1623730,
+    "title": "Palworld",
+    "reviewedAlias": false
+  },
+  "library-path-of-exile": {
+    "appid": 238960,
+    "title": "Path of Exile",
+    "reviewedAlias": false
+  },
+  "library-pathfinder-wrath-of-the-righteous": {
+    "appid": 1184370,
+    "title": "Pathfinder: Wrath of the Righteous",
+    "reviewedAlias": true
+  },
+  "library-pentiment": {
+    "appid": 1205520,
+    "title": "Pentiment",
+    "reviewedAlias": false
+  },
+  "library-persona-3-reload": {
+    "appid": 2161700,
+    "title": "Persona 3 Reload",
+    "reviewedAlias": false
+  },
+  "library-persona-4-golden": {
+    "appid": 1113000,
+    "title": "Persona 4 Golden",
+    "reviewedAlias": false
+  },
+  "library-persona-5-strikers": {
+    "appid": 1382330,
+    "title": "Persona 5 Strikers",
+    "reviewedAlias": false
+  },
+  "library-persona-5-tactica": {
+    "appid": 2254740,
+    "title": "Persona 5 Tactica",
+    "reviewedAlias": false
+  },
+  "library-persona-5-the-phantom-x": {
+    "appid": 3061570,
+    "title": "Persona 5: The Phantom X",
+    "reviewedAlias": false
+  },
+  "library-phantom-blade-zero": {
+    "appid": 4115450,
+    "title": "Phantom Blade Zero",
+    "reviewedAlias": false
+  },
+  "library-pillars-of-eternity": {
+    "appid": 291650,
+    "title": "Pillars of Eternity",
+    "reviewedAlias": false
+  },
+  "library-pillars-of-eternity-ii-deadfire": {
+    "appid": 560130,
+    "title": "Pillars of Eternity II: Deadfire",
+    "reviewedAlias": false
+  },
+  "library-pragmata": {
+    "appid": 3357650,
+    "title": "PRAGMATA",
+    "reviewedAlias": false
+  },
+  "library-ready-or-not": {
+    "appid": 1144200,
+    "title": "Ready or Not",
+    "reviewedAlias": false
+  },
+  "library-remnant-ii": {
+    "appid": 1282100,
+    "title": "Remnant II",
+    "reviewedAlias": false
+  },
+  "library-resident-evil-2-2019": {
+    "appid": 883710,
+    "title": "Resident Evil 2 (2019)",
+    "reviewedAlias": false
+  },
+  "library-resident-evil-3-2020": {
+    "appid": 952060,
+    "title": "Resident Evil 3 (2020)",
+    "reviewedAlias": false
+  },
+  "library-resident-evil-4-2023": {
+    "appid": 2050650,
+    "title": "Resident Evil 4 (2023)",
+    "reviewedAlias": false
+  },
+  "library-resident-evil-resistance": {
+    "appid": 952070,
+    "title": "Resident Evil Resistance",
+    "reviewedAlias": true
+  },
+  "library-resident-evil-village": {
+    "appid": 1196590,
+    "title": "Resident Evil Village",
+    "reviewedAlias": false
+  },
+  "library-re-zero-starting-life-in-another-world-the-prophecy-of-the-throne": {
+    "appid": 1277510,
+    "title": "Re:ZERO -Starting Life in Another World- The Prophecy of the Throne",
+    "reviewedAlias": false
+  },
+  "library-risk-of-rain-2": {
+    "appid": 632360,
+    "title": "Risk of Rain 2",
+    "reviewedAlias": false
+  },
+  "library-satisfactory": {
+    "appid": 526870,
+    "title": "Satisfactory",
+    "reviewedAlias": false
+  },
+  "library-sea-of-thieves": {
+    "appid": 1172620,
+    "title": "Sea of Thieves",
+    "reviewedAlias": true
+  },
+  "library-sekiro-shadows-die-twice": {
+    "appid": 814380,
+    "title": "Sekiro: Shadows Die Twice",
+    "reviewedAlias": false
+  },
+  "library-shadow-tactics-blades-of-the-shogun": {
+    "appid": 418240,
+    "title": "Shadow Tactics: Blades of the Shogun",
+    "reviewedAlias": false
+  },
+  "library-shadowrun-dragonfall-director-s-cut": {
+    "appid": 300550,
+    "title": "Shadowrun: Dragonfall - Director's Cut",
+    "reviewedAlias": true
+  },
+  "library-shadowrun-hong-kong-extended-edition": {
+    "appid": 346940,
+    "title": "Shadowrun: Hong Kong - Extended Edition",
+    "reviewedAlias": true
+  },
+  "library-shadowrun-returns": {
+    "appid": 234650,
+    "title": "Shadowrun Returns",
+    "reviewedAlias": false
+  },
+  "library-the-shell-part-i-inferno": {
+    "appid": 2258770,
+    "title": "The Shell Part I: Inferno",
+    "reviewedAlias": false
+  },
+  "library-the-shell-part-ii-purgatorio": {
+    "appid": 2712550,
+    "title": "The Shell Part II: Purgatorio",
+    "reviewedAlias": false
+  },
+  "library-the-shell-part-iii-paradiso": {
+    "appid": 3296790,
+    "title": "The Shell Part III: Paradiso",
+    "reviewedAlias": false
+  },
+  "library-sid-meier-s-civilization-vii": {
+    "appid": 1295660,
+    "title": "Sid Meier's Civilization VII",
+    "reviewedAlias": false
+  },
+  "library-silent-hill-2-2024": {
+    "appid": 2124490,
+    "title": "SILENT HILL 2 (2024)",
+    "reviewedAlias": false
+  },
+  "library-silent-hill-f": {
+    "appid": 2947440,
+    "title": "SILENT HILL f",
+    "reviewedAlias": false
+  },
+  "library-slay-the-spire-2": {
+    "appid": 2868840,
+    "title": "Slay the Spire 2",
+    "reviewedAlias": false
+  },
+  "library-solasta-crown-of-the-magister": {
+    "appid": 1096530,
+    "title": "Solasta: Crown of the Magister",
+    "reviewedAlias": false
+  },
+  "library-solasta-ii": {
+    "appid": 2975950,
+    "title": "Solasta II",
+    "reviewedAlias": false
+  },
+  "library-starfield": {
+    "appid": 1716740,
+    "title": "Starfield",
+    "reviewedAlias": false
+  },
+  "library-subnautica": {
+    "appid": 264710,
+    "title": "Subnautica",
+    "reviewedAlias": false
+  },
+  "library-tainted-grail-the-fall-of-avalon": {
+    "appid": 1466060,
+    "title": "Tainted Grail: The Fall of Avalon",
+    "reviewedAlias": false
+  },
+  "library-the-thaumaturge": {
+    "appid": 1684350,
+    "title": "The Thaumaturge",
+    "reviewedAlias": false
+  },
+  "library-total-war-shogun-2": {
+    "appid": 201270,
+    "title": "Total War: SHOGUN 2",
+    "reviewedAlias": false
+  },
+  "library-total-war-three-kingdoms": {
+    "appid": 779340,
+    "title": "Total War: THREE KINGDOMS",
+    "reviewedAlias": false
+  },
+  "library-total-war-warhammer": {
+    "appid": 364360,
+    "title": "Total War: WARHAMMER",
+    "reviewedAlias": false
+  },
+  "library-total-war-warhammer-ii": {
+    "appid": 594570,
+    "title": "Total War: WARHAMMER II",
+    "reviewedAlias": false
+  },
+  "library-trails-in-the-sky-2nd-chapter": {
+    "appid": 4225980,
+    "title": "Trails in the Sky 2nd Chapter",
+    "reviewedAlias": false
+  },
+  "library-troubleshooter-abandoned-children": {
+    "appid": 470310,
+    "title": "TROUBLESHOOTER: Abandoned Children",
+    "reviewedAlias": false
+  },
+  "library-two-point-museum": {
+    "appid": 2185060,
+    "title": "Two Point Museum",
+    "reviewedAlias": false
+  },
+  "library-tyranny": {
+    "appid": 362960,
+    "title": "Tyranny",
+    "reviewedAlias": false
+  },
+  "library-undertale": {
+    "appid": 391540,
+    "title": "Undertale",
+    "reviewedAlias": false
+  },
+  "library-v-rising": {
+    "appid": 1604030,
+    "title": "V Rising",
+    "reviewedAlias": false
+  },
+  "library-valheim": {
+    "appid": 892970,
+    "title": "Valheim",
+    "reviewedAlias": false
+  },
+  "library-victoria-3": {
+    "appid": 529340,
+    "title": "Victoria 3",
+    "reviewedAlias": false
+  },
+  "library-warhammer-40-000-rogue-trader": {
+    "appid": 2186680,
+    "title": "Warhammer 40,000: Rogue Trader",
+    "reviewedAlias": false
+  },
+  "library-warhammer-end-times-vermintide": {
+    "appid": 235540,
+    "title": "Warhammer: End Times - Vermintide",
+    "reviewedAlias": true
+  },
+  "library-warhammer-vermintide-2": {
+    "appid": 552500,
+    "title": "Warhammer: Vermintide 2",
+    "reviewedAlias": false
+  },
+  "library-wasteland-3": {
+    "appid": 719040,
+    "title": "Wasteland 3",
+    "reviewedAlias": false
+  },
+  "library-watch-dogs-2": {
+    "appid": 447040,
+    "title": "Watch Dogs 2",
+    "reviewedAlias": false
+  },
+  "library-where-winds-meet": {
+    "appid": 3564740,
+    "title": "Where Winds Meet",
+    "reviewedAlias": false
+  },
+  "library-windrose": {
+    "appid": 3041230,
+    "title": "Windrose",
+    "reviewedAlias": false
+  },
+  "library-witch-on-the-holy-night": {
+    "appid": 2052410,
+    "title": "Witch on the Holy Night",
+    "reviewedAlias": false
+  },
+  "library-wuchang-fallen-feathers": {
+    "appid": 2277560,
+    "title": "WUCHANG: Fallen Feathers",
+    "reviewedAlias": false
+  },
+  "library-xcom-2": {
+    "appid": 268500,
+    "title": "XCOM 2",
+    "reviewedAlias": false
+  },
+  "library-yakuza-0-director-s-cut": {
+    "appid": 2988580,
+    "title": "Yakuza 0 Director's Cut",
+    "reviewedAlias": false
+  },
+  "library-yakuza-kiwami": {
+    "appid": 3717330,
+    "title": "Yakuza Kiwami",
+    "reviewedAlias": false
+  },
+  "library-yakuza-kiwami-2": {
+    "appid": 3717340,
+    "title": "Yakuza Kiwami 2",
+    "reviewedAlias": false
+  },
+  "library-yakuza-like-a-dragon": {
+    "appid": 1235140,
+    "title": "Yakuza: Like a Dragon",
+    "reviewedAlias": false
+  },
+  "library-zero-paradox-director-s-cut": {
+    "appid": 2863680,
+    "title": "ZERO PARADES: Director's Cut",
+    "reviewedAlias": true
+  },
+  "library-one-piece-odyssey": {
+    "appid": 814000,
+    "title": "One Piece Odyssey",
+    "reviewedAlias": false
+  },
+  "library-red-dead-redemption-2": {
+    "appid": 1174180,
+    "title": "Red Dead Redemption 2",
+    "reviewedAlias": false
+  },
+  "library-the-witcher-3-wild-hunt": {
+    "appid": 292030,
+    "title": "The Witcher 3: Wild Hunt",
+    "reviewedAlias": false
+  },
+  "library-persona-5-royal": {
+    "appid": 1687950,
+    "title": "Persona 5 Royal",
+    "reviewedAlias": false
+  },
+  "library-monster-hunter-stories-2-wings-of-ruin": {
+    "appid": 1277400,
+    "title": "Monster Hunter Stories 2: Wings of Ruin",
+    "reviewedAlias": false
+  },
+  "library-melty-blood-type-lumina": {
+    "appid": 1372280,
+    "title": "Melty Blood: Type Lumina",
+    "reviewedAlias": false
+  },
+  "library-marvel-s-spider-man-remastered": {
+    "appid": 1817070,
+    "title": "Marvel's Spider-Man Remastered",
+    "reviewedAlias": false
+  },
+  "library-indika": {
+    "appid": 1373960,
+    "title": "INDIKA",
+    "reviewedAlias": false
+  },
+  "library-heavy-rain": {
+    "appid": 960910,
+    "title": "Heavy Rain",
+    "reviewedAlias": false
+  },
+  "library-granblue-fantasy-relink": {
+    "appid": 881020,
+    "title": "Granblue Fantasy: Relink",
+    "reviewedAlias": false
+  },
+  "library-fate-samurai-remnant": {
+    "appid": 1902690,
+    "title": "Fate/Samurai Remnant",
+    "reviewedAlias": false
+  },
+  "library-detroit-become-human": {
+    "appid": 1222140,
+    "title": "Detroit: Become Human",
+    "reviewedAlias": false
+  },
+  "library-death-stranding-director-s-cut": {
+    "appid": 1850570,
+    "title": "DEATH STRANDING DIRECTOR'S CUT",
+    "reviewedAlias": false
+  },
+  "library-darkest-dungeon-ii": {
+    "appid": 1940340,
+    "title": "Darkest Dungeon II",
+    "reviewedAlias": false
+  },
+  "library-crime-boss-rockay-city": {
+    "appid": 2933080,
+    "title": "Crime Boss: Rockay City",
+    "reviewedAlias": false
+  },
+  "library-coral-island": {
+    "appid": 1158160,
+    "title": "Coral Island",
+    "reviewedAlias": false
+  },
+  "library-call-of-cthulhu": {
+    "appid": 399810,
+    "title": "Call of Cthulhu",
+    "reviewedAlias": false
+  },
+  "library-blue-prince": {
+    "appid": 1569580,
+    "title": "Blue Prince",
+    "reviewedAlias": false
+  },
+  "library-a-space-for-the-unbound": {
+    "appid": 1201270,
+    "title": "A Space for the Unbound",
+    "reviewedAlias": false
+  },
+  "library-until-dawn-2024": {
+    "appid": 2172010,
+    "title": "Until Dawn (2024)",
+    "reviewedAlias": false
+  },
+  "library-story-of-seasons-a-wonderful-life": {
+    "appid": 2111170,
+    "title": "STORY OF SEASONS: A Wonderful Life",
+    "reviewedAlias": false
+  },
+  "library-still-wakes-the-deep": {
+    "appid": 1622910,
+    "title": "Still Wakes the Deep",
+    "reviewedAlias": false
+  },
+  "library-marathon": {
+    "appid": 3065800,
+    "title": "Marathon",
+    "reviewedAlias": false
+  },
+  "library-stellar-blade": {
+    "appid": 3489700,
+    "title": "Stellar Blade",
+    "reviewedAlias": false
+  },
+  "library-baldur-s-gate-3": {
+    "appid": 1086940,
+    "title": "Baldur's Gate 3",
+    "reviewedAlias": false
+  },
+  "library-mindseye": {
+    "appid": 3265250,
+    "title": "MindsEye",
+    "reviewedAlias": false
+  },
+  "library-ai-the-somnium-files-nirvana-initiative": {
+    "appid": 1449200,
+    "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
+    "reviewedAlias": true
+  },
+  "library-vampire-the-masquerade-bloodlines-2": {
+    "appid": 532790,
+    "title": "Vampire: The Masquerade - Bloodlines 2",
+    "reviewedAlias": false
+  },
+  "library-cyberpunk-2077": {
+    "appid": 1091500,
+    "title": "Cyberpunk 2077",
+    "reviewedAlias": false
+  },
+  "library-the-crew-motorfest": {
+    "appid": 2698940,
+    "title": "The Crew Motorfest",
+    "reviewedAlias": false
+  },
+  "library-grand-theft-auto-v": {
+    "appid": 271590,
+    "title": "Grand Theft Auto V",
+    "reviewedAlias": true
+  },
+  "library-warhammer-40-000-darktide": {
+    "appid": 1361210,
+    "title": "Warhammer 40,000: Darktide",
+    "reviewedAlias": false
+  },
+  "library-nickelodeon-all-star-brawl-2": {
+    "appid": 2017080,
+    "title": "Nickelodeon All-Star Brawl 2",
+    "reviewedAlias": false
+  },
+  "library-ea-sports-fc-26": {
+    "appid": 3405690,
+    "title": "EA SPORTS FC 26",
+    "reviewedAlias": false
+  },
+  "library-grounded": {
+    "appid": 962130,
+    "title": "Grounded",
+    "reviewedAlias": false
+  },
+  "library-clair-obscur-expedition-33": {
+    "appid": 1903340,
+    "title": "Clair Obscur: Expedition 33",
+    "reviewedAlias": false
+  },
+  "library-kingdom-hearts-iii-re-mind-cloud-version": {
+    "appid": 2552450,
+    "title": "KINGDOM HEARTS III + Re Mind (Cloud Version)",
+    "reviewedAlias": true
+  },
+  "library-kingdom-hearts-hd-1-5-2-5-remix-cloud-version": {
+    "appid": 2552430,
+    "title": "KINGDOM HEARTS - HD 1.5 + 2.5 ReMIX (Cloud Version)",
+    "reviewedAlias": true
+  },
+  "library-final-fantasy-tactics-the-ivalice-chronicles": {
+    "appid": 1004640,
+    "title": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+    "reviewedAlias": true
+  },
+  "library-life-is-strange-true-colors": {
+    "appid": 936790,
+    "title": "Life is Strange: True Colors",
+    "reviewedAlias": false
+  },
+  "library-dragon-quest-iii-hd-2d-remake": {
+    "appid": 2701660,
+    "title": "DRAGON QUEST III HD-2D Remake",
+    "reviewedAlias": false
+  },
+  "library-dragon-quest-i-ii-hd-2d-remake": {
+    "appid": 2893570,
+    "title": "DRAGON QUEST I & II HD-2D Remake",
+    "reviewedAlias": false
+  },
+  "library-steins-gate-re-boot": {
+    "appid": 4012810,
+    "title": "STEINS;GATE RE:BOOT",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-i-pixel-remaster": {
+    "appid": 1173770,
+    "title": "FINAL FANTASY I (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-ii-pixel-remaster": {
+    "appid": 1173780,
+    "title": "FINAL FANTASY II (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-iii-pixel-remaster": {
+    "appid": 1173790,
+    "title": "FINAL FANTASY III (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-iv-pixel-remaster": {
+    "appid": 1173800,
+    "title": "FINAL FANTASY IV (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-v-pixel-remaster": {
+    "appid": 1173810,
+    "title": "FINAL FANTASY V (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-vi-pixel-remaster": {
+    "appid": 1173820,
+    "title": "FINAL FANTASY VI (Pixel Remaster)",
+    "reviewedAlias": false
+  },
+  "library-until-then": {
+    "appid": 1574820,
+    "title": "Until Then",
+    "reviewedAlias": false
+  },
+  "library-onimusha-way-of-the-sword": {
+    "appid": 2638890,
+    "title": "Onimusha: Way of the Sword",
+    "reviewedAlias": false
+  },
+  "library-the-finals": {
+    "appid": 2073850,
+    "title": "THE FINALS",
+    "reviewedAlias": false
+  },
+  "library-apex-legends": {
+    "appid": 1172470,
+    "title": "Apex Legends",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-xvi-echoes-of-the-fallen": {
+    "appid": 2744050,
+    "title": "FINAL FANTASY XVI: Echoes of the Fallen",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-xvi-the-rising-tide": {
+    "appid": 2744060,
+    "title": "FINAL FANTASY XVI: The Rising Tide",
+    "reviewedAlias": false
+  },
+  "library-final-fantasy-xvi": {
+    "appid": 2515020,
+    "title": "FINAL FANTASY XVI",
+    "reviewedAlias": false
+  },
+  "library-forza-horizon-6": {
+    "appid": 2483190,
+    "title": "Forza Horizon 6",
+    "reviewedAlias": false
+  },
+  "library-vampire-survivors": {
+    "appid": 1794680,
+    "title": "Vampire Survivors",
+    "reviewedAlias": false
+  },
+  "library-sid-meier-s-civilization-vi": {
+    "appid": 289070,
+    "title": "Sid Meier's Civilization VI",
+    "reviewedAlias": false
+  },
+  "library-nier-replicant-ver-1-22474487139": {
+    "appid": 1113560,
+    "title": "NieR Replicant ver.1.22474487139...",
+    "reviewedAlias": false
+  },
+  "library-melatonin": {
+    "appid": 1585220,
+    "title": "Melatonin",
+    "reviewedAlias": false
+  },
+  "library-marvel-rivals": {
+    "appid": 2767030,
+    "title": "Marvel Rivals",
+    "reviewedAlias": false
+  },
+  "library-frostpunk": {
+    "appid": 323190,
+    "title": "Frostpunk",
+    "reviewedAlias": false
+  },
+  "library-danganronpa-trigger-happy-havoc": {
+    "appid": 413410,
+    "title": "Danganronpa: Trigger Happy Havoc",
+    "reviewedAlias": false
+  },
+  "library-arc-raiders": {
+    "appid": 1808500,
+    "title": "ARC Raiders",
+    "reviewedAlias": false
+  },
+  "library-dota-2": {
+    "appid": 570,
+    "title": "Dota 2",
+    "reviewedAlias": false
+  },
+  "library-persona-3-reload-episode-aigis-the-answer": {
+    "appid": 2689210,
+    "title": "Persona 3 Reload: Episode Aigis -The Answer-",
+    "reviewedAlias": true
+  },
+  "library-the-outlast-trials": {
+    "appid": 1304930,
+    "title": "The Outlast Trials",
+    "reviewedAlias": false
+  },
+  "library-firewatch": {
+    "appid": 383870,
+    "title": "Firewatch",
+    "reviewedAlias": false
+  },
+  "library-dispatch": {
+    "appid": 2592160,
+    "title": "Dispatch",
+    "reviewedAlias": false
+  },
+  "library-the-witcher-3-wild-hunt-blood-and-wine": {
+    "appid": 378648,
+    "title": "The Witcher 3: Wild Hunt - Blood and Wine",
+    "reviewedAlias": true
+  },
+  "library-the-witcher-3-wild-hunt-hearts-of-stone": {
+    "appid": 378649,
+    "title": "The Witcher 3: Wild Hunt - Hearts of Stone",
+    "reviewedAlias": true
+  },
+  "library-forza-horizon-5": {
+    "appid": 1551360,
+    "title": "Forza Horizon 5",
+    "reviewedAlias": false
+  },
+  "library-disco-elysium-the-final-cut": {
+    "appid": 632470,
+    "title": "Disco Elysium - The Final Cut",
+    "reviewedAlias": true
+  },
+  "library-cyberpunk-2077-phantom-liberty": {
+    "appid": 2138330,
+    "title": "Cyberpunk 2077: Phantom Liberty",
+    "reviewedAlias": false
+  },
+  "library-the-crew-2": {
+    "appid": 646910,
+    "title": "The Crew 2",
+    "reviewedAlias": false
+  },
+  "library-a-hat-in-time": {
+    "appid": 253230,
+    "title": "A Hat in Time",
+    "reviewedAlias": false
+  },
+  "library-a-little-to-the-left": {
+    "appid": 1629520,
+    "title": "A Little to the Left",
+    "reviewedAlias": false
+  },
+  "library-a-quiet-place-the-road-ahead": {
+    "appid": 2233120,
+    "title": "A Quiet Place: The Road Ahead",
+    "reviewedAlias": false
+  },
+  "library-abiotic-factor": {
+    "appid": 427410,
+    "title": "Abiotic Factor",
+    "reviewedAlias": false
+  },
+  "library-adventure-time-pirates-of-the-enchiridion": {
+    "appid": 728240,
+    "title": "Adventure Time Pirates of the Enchiridion",
+    "reviewedAlias": false
+  },
+  "library-age-of-wonders-planetfall": {
+    "appid": 718850,
+    "title": "Age of Wonders: Planetfall",
+    "reviewedAlias": false
+  },
+  "library-anno-1800": {
+    "appid": 916440,
+    "title": "Anno 1800",
+    "reviewedAlias": false
+  },
+  "library-anodyne": {
+    "appid": 234900,
+    "title": "Anodyne",
+    "reviewedAlias": false
+  },
+  "library-another-crabs-treasure": {
+    "appid": 1887840,
+    "title": "Another Crab\u2019s Treasure",
+    "reviewedAlias": false
+  },
+  "library-ao-tennis-2": {
+    "appid": 1072500,
+    "title": "AO Tennis 2",
+    "reviewedAlias": false
+  },
+  "library-aragami": {
+    "appid": 280160,
+    "title": "Aragami",
+    "reviewedAlias": false
+  },
+  "library-arcade-paradise": {
+    "appid": 1388870,
+    "title": "Arcade Paradise",
+    "reviewedAlias": false
+  },
+  "library-art-of-rally": {
+    "appid": 550320,
+    "title": "art of rally",
+    "reviewedAlias": false
+  },
+  "library-as-dusk-falls": {
+    "appid": 1341820,
+    "title": "As Dusk Falls",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-chronicles-india": {
+    "appid": 359610,
+    "title": "Assassin's Creed Chronicles: India",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-chronicles-russia": {
+    "appid": 359600,
+    "title": "Assassin's Creed Chronicles: Russia",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-origins": {
+    "appid": 582160,
+    "title": "Assassin's Creed Origins",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-syndicate": {
+    "appid": 368500,
+    "title": "Assassin's Creed Syndicate",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-unity": {
+    "appid": 289650,
+    "title": "Assassin's Creed Unity",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-freedom-cry": {
+    "appid": 277590,
+    "title": "Assassin's Creed Freedom Cry",
+    "reviewedAlias": false
+  },
+  "library-assassin-s-creed-mirage": {
+    "appid": 3035570,
+    "title": "Assassin's Creed Mirage",
+    "reviewedAlias": false
+  },
+  "library-assassins-creed-chronicles-china": {
+    "appid": 354380,
+    "title": "Assassin\u2019s Creed Chronicles: China",
+    "reviewedAlias": false
+  },
+  "library-assassins-creed-iv-black-flag": {
+    "appid": 242050,
+    "title": "Assassin\u2019s Creed IV Black Flag",
+    "reviewedAlias": false
+  },
+  "library-assetto-corsa-competizione": {
+    "appid": 805550,
+    "title": "Assetto Corsa Competizione",
+    "reviewedAlias": false
+  },
+  "library-astroneer": {
+    "appid": 361420,
+    "title": "ASTRONEER",
+    "reviewedAlias": false
+  },
+  "library-atlas-fallen-reign-of-sand": {
+    "appid": 1230530,
+    "title": "Atlas Fallen: Reign of Sand",
+    "reviewedAlias": false
+  },
+  "library-atomfall": {
+    "appid": 801800,
+    "title": "Atomfall",
+    "reviewedAlias": false
+  },
+  "library-avatar-frontiers-of-pandora": {
+    "appid": 2840770,
+    "title": "Avatar: Frontiers of Pandora",
+    "reviewedAlias": false
+  },
+  "library-bang-on-balls-chronicles": {
+    "appid": 1227650,
+    "title": "Bang-On Balls: Chronicles",
+    "reviewedAlias": false
+  },
+  "library-banishers-ghosts-of-new-eden": {
+    "appid": 1493640,
+    "title": "Banishers: Ghosts of New Eden",
+    "reviewedAlias": false
+  },
+  "library-battle-chasers-nightwar": {
+    "appid": 451020,
+    "title": "Battle Chasers: Nightwar",
+    "reviewedAlias": false
+  },
+  "library-bee-simulator": {
+    "appid": 914750,
+    "title": "Bee Simulator",
+    "reviewedAlias": false
+  },
+  "library-ben-10": {
+    "appid": 703180,
+    "title": "Ben 10",
+    "reviewedAlias": false
+  },
+  "library-ben-10-power-trip": {
+    "appid": 1063040,
+    "title": "Ben 10: Power Trip",
+    "reviewedAlias": false
+  },
+  "library-biped": {
+    "appid": 1071870,
+    "title": "Biped",
+    "reviewedAlias": false
+  },
+  "library-blasphemous-2": {
+    "appid": 2114740,
+    "title": "Blasphemous 2",
+    "reviewedAlias": false
+  },
+  "library-bluey-the-videogame": {
+    "appid": 2078350,
+    "title": "Bluey: The Videogame",
+    "reviewedAlias": false
+  },
+  "library-bramble-the-mountain-king": {
+    "appid": 1623940,
+    "title": "Bramble: The Mountain King",
+    "reviewedAlias": false
+  },
+  "library-brawlout": {
+    "appid": 263720,
+    "title": "Brawlout",
+    "reviewedAlias": false
+  },
+  "library-broken-sword-shadow-of-the-templars-reforged": {
+    "appid": 2544110,
+    "title": "Broken Sword - Shadow of the Templars: Reforged",
+    "reviewedAlias": false
+  },
+  "library-bus-simulator-21-next-stop": {
+    "appid": 976590,
+    "title": "Bus Simulator 21 Next Stop",
+    "reviewedAlias": false
+  },
+  "library-call-of-the-sea": {
+    "appid": 1042490,
+    "title": "Call of The Sea",
+    "reviewedAlias": false
+  },
+  "library-captain-tsubasa-rise-of-new-champions": {
+    "appid": 1163550,
+    "title": "Captain Tsubasa: Rise of New Champions",
+    "reviewedAlias": false
+  },
+  "library-cat-quest": {
+    "appid": 593280,
+    "title": "Cat Quest",
+    "reviewedAlias": false
+  },
+  "library-cat-quest-ii": {
+    "appid": 914710,
+    "title": "Cat Quest II",
+    "reviewedAlias": false
+  },
+  "library-cat-quest-iii": {
+    "appid": 2305840,
+    "title": "Cat Quest III",
+    "reviewedAlias": false
+  },
+  "library-celeste": {
+    "appid": 504230,
+    "title": "Celeste",
+    "reviewedAlias": false
+  },
+  "library-chernobylite-complete-edition": {
+    "appid": 1016800,
+    "title": "Chernobylite Complete Edition",
+    "reviewedAlias": false
+  },
+  "library-chess-ultra": {
+    "appid": 518060,
+    "title": "Chess Ultra",
+    "reviewedAlias": false
+  },
+  "library-child-of-light": {
+    "appid": 256290,
+    "title": "Child of Light",
+    "reviewedAlias": false
+  },
+  "library-children-of-morta": {
+    "appid": 330020,
+    "title": "Children of Morta",
+    "reviewedAlias": false
+  },
+  "library-chivalry-2": {
+    "appid": 1824220,
+    "title": "Chivalry 2",
+    "reviewedAlias": false
+  },
+  "library-coffee-talk": {
+    "appid": 914800,
+    "title": "Coffee Talk",
+    "reviewedAlias": false
+  },
+  "library-coffee-talk-episode-2-hibiscus-butterfly": {
+    "appid": 1663220,
+    "title": "Coffee Talk Episode 2: Hibiscus & Butterfly",
+    "reviewedAlias": false
+  },
+  "library-construction-simulator": {
+    "appid": 1273400,
+    "title": "Construction Simulator",
+    "reviewedAlias": false
+  },
+  "library-contra-rogue-corps": {
+    "appid": 1020540,
+    "title": "CONTRA: ROGUE CORPS",
+    "reviewedAlias": false
+  },
+  "library-cricket-26-the-official-game-of-the-ashes": {
+    "appid": 3468650,
+    "title": "Cricket 26 - The Official Game of the Ashes",
+    "reviewedAlias": false
+  },
+  "library-crow-country": {
+    "appid": 1996010,
+    "title": "Crow Country",
+    "reviewedAlias": false
+  },
+  "library-crusader-kings-iii": {
+    "appid": 1158310,
+    "title": "Crusader Kings III",
+    "reviewedAlias": false
+  },
+  "library-dark-rose-valkyrie": {
+    "appid": 726950,
+    "title": "Dark Rose Valkyrie",
+    "reviewedAlias": false
+  },
+  "library-date-everything": {
+    "appid": 2201320,
+    "title": "Date Everything!",
+    "reviewedAlias": false
+  },
+  "library-dead-by-daylight": {
+    "appid": 381210,
+    "title": "Dead by Daylight",
+    "reviewedAlias": false
+  },
+  "library-dead-cells": {
+    "appid": 588650,
+    "title": "Dead Cells",
+    "reviewedAlias": false
+  },
+  "library-deadcraft": {
+    "appid": 1702260,
+    "title": "DEADCRAFT",
+    "reviewedAlias": false
+  },
+  "library-death-end-request": {
+    "appid": 990050,
+    "title": "Death end reQuest",
+    "reviewedAlias": false
+  },
+  "library-deliver-us-the-moon": {
+    "appid": 428660,
+    "title": "Deliver Us The Moon",
+    "reviewedAlias": false
+  },
+  "library-desperados-iii": {
+    "appid": 610370,
+    "title": "Desperados III",
+    "reviewedAlias": false
+  },
+  "library-dishonored-2": {
+    "appid": 403640,
+    "title": "Dishonored 2",
+    "reviewedAlias": false
+  },
+  "library-dishonored-death-of-the-outsider": {
+    "appid": 614570,
+    "title": "Dishonored: Death of the Outsider",
+    "reviewedAlias": false
+  },
+  "library-doom": {
+    "appid": 379720,
+    "title": "DOOM",
+    "reviewedAlias": false
+  },
+  "library-dragon-star-varnir": {
+    "appid": 1062040,
+    "title": "Dragon Star Varnir",
+    "reviewedAlias": false
+  },
+  "library-dreams": {
+    "appid": 4214640,
+    "title": "Dreams",
+    "reviewedAlias": false
+  },
+  "library-dungeons-of-hinterberg": {
+    "appid": 1983260,
+    "title": "Dungeons of Hinterberg",
+    "reviewedAlias": false
+  },
+  "library-dynasty-warriors-8-empires": {
+    "appid": 322520,
+    "title": "DYNASTY WARRIORS 8 Empires",
+    "reviewedAlias": false
+  },
+  "library-dynasty-warriors-9": {
+    "appid": 730310,
+    "title": "DYNASTY WARRIORS 9",
+    "reviewedAlias": false
+  },
+  "library-eagle-flight": {
+    "appid": 408250,
+    "title": "Eagle Flight",
+    "reviewedAlias": false
+  },
+  "library-earth-defense-force-5": {
+    "appid": 1007040,
+    "title": "EARTH DEFENSE FORCE 5",
+    "reviewedAlias": false
+  },
+  "library-earth-defense-force-iron-rain": {
+    "appid": 1039890,
+    "title": "EARTH DEFENSE FORCE:IRON RAIN",
+    "reviewedAlias": false
+  },
+  "library-earth-defense-force-world-brothers": {
+    "appid": 1497950,
+    "title": "EARTH DEFENSE FORCE:WORLD BROTHERS",
+    "reviewedAlias": false
+  },
+  "library-echoes-of-the-end-enhanced-edition": {
+    "appid": 2821610,
+    "title": "Echoes of the End: Enhanced Edition",
+    "reviewedAlias": false
+  },
+  "library-eiyuden-chronicle-hundred-heroes": {
+    "appid": 1658280,
+    "title": "Eiyuden Chronicle: Hundred Heroes",
+    "reviewedAlias": false
+  },
+  "library-eldest-souls": {
+    "appid": 1108590,
+    "title": "Eldest Souls",
+    "reviewedAlias": false
+  },
+  "library-elite-dangerous": {
+    "appid": 359320,
+    "title": "Elite Dangerous",
+    "reviewedAlias": false
+  },
+  "library-embr": {
+    "appid": 1062830,
+    "title": "Embr",
+    "reviewedAlias": false
+  },
+  "library-empire-of-sin": {
+    "appid": 604540,
+    "title": "Empire of Sin",
+    "reviewedAlias": false
+  },
+  "library-endless-dungeon-definitive-edition": {
+    "appid": 1485590,
+    "title": "ENDLESS Dungeon - Definitive Edition",
+    "reviewedAlias": false
+  },
+  "library-erica": {
+    "appid": 1514930,
+    "title": "Erica",
+    "reviewedAlias": false
+  },
+  "library-expeditions-a-mudrunner-game": {
+    "appid": 2477340,
+    "title": "Expeditions: A MudRunner Game",
+    "reviewedAlias": false
+  },
+  "library-fade-to-silence": {
+    "appid": 706020,
+    "title": "Fade to Silence",
+    "reviewedAlias": false
+  },
+  "library-far-cry-5": {
+    "appid": 552520,
+    "title": "Far Cry 5",
+    "reviewedAlias": false
+  },
+  "library-far-cry-new-dawn": {
+    "appid": 939960,
+    "title": "Far Cry New Dawn",
+    "reviewedAlias": false
+  },
+  "library-far-cry-4": {
+    "appid": 298110,
+    "title": "Far Cry 4",
+    "reviewedAlias": false
+  },
+  "library-far-cry-primal": {
+    "appid": 371660,
+    "title": "Far Cry Primal",
+    "reviewedAlias": false
+  },
+  "library-far-changing-tides": {
+    "appid": 1570010,
+    "title": "FAR: Changing Tides",
+    "reviewedAlias": false
+  },
+  "library-farcry-6": {
+    "appid": 2369390,
+    "title": "FARCRY 6",
+    "reviewedAlias": false
+  },
+  "library-farming-simulator-25": {
+    "appid": 2300320,
+    "title": "Farming Simulator 25",
+    "reviewedAlias": false
+  },
+  "library-fbc-firebreak": {
+    "appid": 2272540,
+    "title": "FBC: Firebreak",
+    "reviewedAlias": false
+  },
+  "library-fia-european-truck-racing-championship": {
+    "appid": 940580,
+    "title": "FIA European Truck Racing Championship",
+    "reviewedAlias": false
+  },
+  "library-firefighting-simulator-ignite": {
+    "appid": 1669480,
+    "title": "Firefighting Simulator: Ignite",
+    "reviewedAlias": false
+  },
+  "library-five-nights-at-freddy-s-help-wanted": {
+    "appid": 732690,
+    "title": "Five Nights at Freddy's: Help Wanted",
+    "reviewedAlias": false
+  },
+  "library-five-nights-at-freddy-s-help-wanted-2": {
+    "appid": 2287520,
+    "title": "Five Nights at Freddy's: Help Wanted 2",
+    "reviewedAlias": false
+  },
+  "library-flintlock-the-siege-of-dawn": {
+    "appid": 1832040,
+    "title": "Flintlock: The Siege of Dawn",
+    "reviewedAlias": false
+  },
+  "library-for-honor": {
+    "appid": 304390,
+    "title": "FOR HONOR",
+    "reviewedAlias": false
+  },
+  "library-for-the-king": {
+    "appid": 527230,
+    "title": "For The King",
+    "reviewedAlias": false
+  },
+  "library-fury-unleashed": {
+    "appid": 465200,
+    "title": "Fury Unleashed",
+    "reviewedAlias": false
+  },
+  "library-gigantosaurus-the-game": {
+    "appid": 1177020,
+    "title": "Gigantosaurus The Game",
+    "reviewedAlias": false
+  },
+  "library-golf-with-your-friends": {
+    "appid": 431240,
+    "title": "Golf With Your Friends",
+    "reviewedAlias": false
+  },
+  "library-grand-ages-medieval": {
+    "appid": 310470,
+    "title": "Grand Ages: Medieval",
+    "reviewedAlias": false
+  },
+  "library-green-hell": {
+    "appid": 815370,
+    "title": "Green Hell",
+    "reviewedAlias": false
+  },
+  "library-gris": {
+    "appid": 683320,
+    "title": "GRIS",
+    "reviewedAlias": false
+  },
+  "library-hell-is-us": {
+    "appid": 1620730,
+    "title": "Hell is Us",
+    "reviewedAlias": false
+  },
+  "library-hell-let-loose": {
+    "appid": 686810,
+    "title": "Hell Let Loose",
+    "reviewedAlias": false
+  },
+  "library-helldivers-2": {
+    "appid": 553850,
+    "title": "HELLDIVERS 2",
+    "reviewedAlias": false
+  },
+  "library-hello-neighbor": {
+    "appid": 521890,
+    "title": "Hello Neighbor",
+    "reviewedAlias": false
+  },
+  "library-hotel-transylvania-scary-tale-adventures": {
+    "appid": 1433500,
+    "title": "Hotel Transylvania: Scary-Tale Adventures",
+    "reviewedAlias": false
+  },
+  "library-hotline-miami": {
+    "appid": 219150,
+    "title": "Hotline Miami",
+    "reviewedAlias": false
+  },
+  "library-hotline-miami-2-wrong-number": {
+    "appid": 274170,
+    "title": "Hotline Miami 2: Wrong Number",
+    "reviewedAlias": false
+  },
+  "library-human-fall-flat": {
+    "appid": 477160,
+    "title": "Human: Fall Flat",
+    "reviewedAlias": false
+  },
+  "library-humanity": {
+    "appid": 1581480,
+    "title": "HUMANITY",
+    "reviewedAlias": false
+  },
+  "library-humankind": {
+    "appid": 1124300,
+    "title": "HUMANKIND",
+    "reviewedAlias": false
+  },
+  "library-i-am-bread": {
+    "appid": 327890,
+    "title": "I am Bread",
+    "reviewedAlias": false
+  },
+  "library-ice-age-scrat-s-nutty-adventure": {
+    "appid": 751060,
+    "title": "Ice Age: Scrat's Nutty Adventure",
+    "reviewedAlias": false
+  },
+  "library-immortals-fenyx-rising": {
+    "appid": 2221920,
+    "title": "Immortals Fenyx Rising",
+    "reviewedAlias": false
+  },
+  "library-jumanji-the-video-game": {
+    "appid": 896950,
+    "title": "JUMANJI: The Video Game",
+    "reviewedAlias": false
+  },
+  "library-killer-frequency": {
+    "appid": 1903620,
+    "title": "Killer Frequency",
+    "reviewedAlias": false
+  },
+  "library-killing-floor-2": {
+    "appid": 232090,
+    "title": "Killing Floor 2",
+    "reviewedAlias": false
+  },
+  "library-kingdom-come-deliverance": {
+    "appid": 379430,
+    "title": "Kingdom Come: Deliverance",
+    "reviewedAlias": false
+  },
+  "library-kingdom-new-lands": {
+    "appid": 496300,
+    "title": "Kingdom: New Lands",
+    "reviewedAlias": false
+  },
+  "library-lego-batman-3-beyond-gotham": {
+    "appid": 313690,
+    "title": "LEGO Batman 3: Beyond Gotham",
+    "reviewedAlias": false
+  },
+  "library-lego-city-undercover": {
+    "appid": 578330,
+    "title": "LEGO CITY Undercover",
+    "reviewedAlias": false
+  },
+  "library-lego-dc-super-villains": {
+    "appid": 829110,
+    "title": "LEGO DC Super-Villains",
+    "reviewedAlias": false
+  },
+  "library-lego-horizon-adventures": {
+    "appid": 2428810,
+    "title": "LEGO Horizon Adventures",
+    "reviewedAlias": false
+  },
+  "library-lego-jurassic-world": {
+    "appid": 352400,
+    "title": "LEGO Jurassic World",
+    "reviewedAlias": false
+  },
+  "library-lego-marvel-s-avengers": {
+    "appid": 405310,
+    "title": "LEGO Marvel's Avengers",
+    "reviewedAlias": false
+  },
+  "library-lego-the-hobbit": {
+    "appid": 285160,
+    "title": "LEGO The Hobbit",
+    "reviewedAlias": false
+  },
+  "library-lego-worlds": {
+    "appid": 332310,
+    "title": "LEGO Worlds",
+    "reviewedAlias": false
+  },
+  "library-like-a-dragon-pirate-yakuza-in-hawaii": {
+    "appid": 3061810,
+    "title": "Like a Dragon: Pirate Yakuza in Hawaii",
+    "reviewedAlias": false
+  },
+  "library-little-big-workshop": {
+    "appid": 574720,
+    "title": "Little Big Workshop",
+    "reviewedAlias": false
+  },
+  "library-lonely-mountains-downhill": {
+    "appid": 711540,
+    "title": "Lonely Mountains: Downhill",
+    "reviewedAlias": false
+  },
+  "library-magicka-2": {
+    "appid": 238370,
+    "title": "Magicka 2",
+    "reviewedAlias": false
+  },
+  "library-maneater": {
+    "appid": 629820,
+    "title": "Maneater",
+    "reviewedAlias": false
+  },
+  "library-marvel-s-guardians-of-the-galaxy": {
+    "appid": 1088850,
+    "title": "Marvel's Guardians of the Galaxy",
+    "reviewedAlias": false
+  },
+  "library-marvel-s-spider-man-miles-morales": {
+    "appid": 1817190,
+    "title": "Marvel's Spider-Man: Miles Morales",
+    "reviewedAlias": false
+  },
+  "library-marvels-spider-man-2": {
+    "appid": 2651280,
+    "title": "Marvel\u2019s Spider-Man 2",
+    "reviewedAlias": false
+  },
+  "library-megadimension-neptunia-vii": {
+    "appid": 460120,
+    "title": "Megadimension Neptunia VII",
+    "reviewedAlias": false
+  },
+  "library-metal-eden": {
+    "appid": 990380,
+    "title": "Metal Eden",
+    "reviewedAlias": false
+  },
+  "library-metro-exodus": {
+    "appid": 412020,
+    "title": "Metro Exodus",
+    "reviewedAlias": false
+  },
+  "library-mighty-morphin-power-rangers-rita-s-rewind": {
+    "appid": 2816870,
+    "title": "Mighty Morphin Power Rangers: Rita's Rewind",
+    "reviewedAlias": false
+  },
+  "library-monopoly-madness": {
+    "appid": 2383760,
+    "title": "MONOPOLY Madness",
+    "reviewedAlias": false
+  },
+  "library-monster-energy-supercross-25-the-official-video-game": {
+    "appid": 2581370,
+    "title": "Monster Energy Supercross 25 - The Official Video Game",
+    "reviewedAlias": false
+  },
+  "library-monster-hunter-stories": {
+    "appid": 2356560,
+    "title": "Monster Hunter Stories",
+    "reviewedAlias": false
+  },
+  "library-monster-jam-showdown": {
+    "appid": 2350280,
+    "title": "Monster Jam Showdown",
+    "reviewedAlias": false
+  },
+  "library-monster-train": {
+    "appid": 1102190,
+    "title": "Monster Train",
+    "reviewedAlias": false
+  },
+  "library-monster-truck-championship": {
+    "appid": 1209360,
+    "title": "Monster Truck Championship",
+    "reviewedAlias": false
+  },
+  "library-moonlighter": {
+    "appid": 606150,
+    "title": "Moonlighter",
+    "reviewedAlias": false
+  },
+  "library-mordhau": {
+    "appid": 629760,
+    "title": "MORDHAU",
+    "reviewedAlias": false
+  },
+  "library-motogp26": {
+    "appid": 3875050,
+    "title": "MotoGP26",
+    "reviewedAlias": false
+  },
+  "library-my-friend-peppa-pig": {
+    "appid": 1635590,
+    "title": "My Friend Peppa Pig",
+    "reviewedAlias": false
+  },
+  "library-mycopunk": {
+    "appid": 3247750,
+    "title": "Mycopunk",
+    "reviewedAlias": false
+  },
+  "library-mystic-pillars-x-kantara": {
+    "appid": 1197030,
+    "title": "Mystic Pillars X Kantara",
+    "reviewedAlias": false
+  },
+  "library-neva": {
+    "appid": 2420660,
+    "title": "Neva",
+    "reviewedAlias": false
+  },
+  "library-new-monopoly": {
+    "appid": 2929170,
+    "title": "NEW MONOPOLY",
+    "reviewedAlias": false
+  },
+  "library-ninja-gaiden-ragebound": {
+    "appid": 2542120,
+    "title": "NINJA GAIDEN: Ragebound",
+    "reviewedAlias": false
+  },
+  "library-no-more-heroes-3": {
+    "appid": 1744330,
+    "title": "No More Heroes 3",
+    "reviewedAlias": false
+  },
+  "library-nobunaga-s-ambition-taishi": {
+    "appid": 628890,
+    "title": "NOBUNAGA'S AMBITION: Taishi",
+    "reviewedAlias": false
+  },
+  "library-observer-system-redux": {
+    "appid": 1386900,
+    "title": "Observer: System Redux",
+    "reviewedAlias": false
+  },
+  "library-oddballers": {
+    "appid": 1064070,
+    "title": "ODDBALLERS",
+    "reviewedAlias": false
+  },
+  "library-oddworld-new-n-tasty": {
+    "appid": 314660,
+    "title": "Oddworld: New 'n' Tasty",
+    "reviewedAlias": false
+  },
+  "library-oddworld-soulstorm-enhanced-edition": {
+    "appid": 619390,
+    "title": "Oddworld: Soulstorm Enhanced Edition",
+    "reviewedAlias": false
+  },
+  "library-omega-quintet": {
+    "appid": 683280,
+    "title": "Omega Quintet",
+    "reviewedAlias": false
+  },
+  "library-orcs-must-die-3": {
+    "appid": 1522820,
+    "title": "Orcs Must Die! 3",
+    "reviewedAlias": false
+  },
+  "library-outlast-2": {
+    "appid": 414700,
+    "title": "Outlast 2",
+    "reviewedAlias": false
+  },
+  "library-overcooked-all-you-can-eat": {
+    "appid": 1243830,
+    "title": "Overcooked! All You Can Eat",
+    "reviewedAlias": false
+  },
+  "library-overpass-2": {
+    "appid": 1830630,
+    "title": "Overpass 2",
+    "reviewedAlias": false
+  },
+  "library-pathfinder-wrath-of-the-righteous-enhanced-edition": {
+    "appid": 1184370,
+    "title": "Pathfinder: Wrath of the Righteous - Enhanced Edition",
+    "reviewedAlias": false
+  },
+  "library-paw-patrol-mighty-pups-save-adventure-bay": {
+    "appid": 1374990,
+    "title": "PAW Patrol Mighty Pups Save Adventure Bay",
+    "reviewedAlias": false
+  },
+  "library-paw-patrol-the-movie-adventure-city-calls": {
+    "appid": 1434310,
+    "title": "PAW Patrol The Movie: Adventure City Calls",
+    "reviewedAlias": false
+  },
+  "library-paw-patrol-world": {
+    "appid": 1952520,
+    "title": "PAW Patrol World",
+    "reviewedAlias": false
+  },
+  "library-paw-patrol-grand-prix": {
+    "appid": 1770490,
+    "title": "PAW Patrol: Grand Prix",
+    "reviewedAlias": false
+  },
+  "library-paw-patrol-on-a-roll": {
+    "appid": 758730,
+    "title": "Paw Patrol: On a Roll!",
+    "reviewedAlias": false
+  },
+  "library-phogs": {
+    "appid": 850320,
+    "title": "PHOGS!",
+    "reviewedAlias": false
+  },
+  "library-pile-up-box-by-box": {
+    "appid": 1109820,
+    "title": "Pile Up! Box by Box",
+    "reviewedAlias": false
+  },
+  "library-pj-masks-heroes-of-the-night": {
+    "appid": 1635600,
+    "title": "PJ Masks: Heroes of the Night",
+    "reviewedAlias": false
+  },
+  "library-planet-coaster-2": {
+    "appid": 2688950,
+    "title": "Planet Coaster 2",
+    "reviewedAlias": false
+  },
+  "library-planet-zoo": {
+    "appid": 703080,
+    "title": "Planet Zoo",
+    "reviewedAlias": false
+  },
+  "library-plateup": {
+    "appid": 1599600,
+    "title": "PlateUp!",
+    "reviewedAlias": false
+  },
+  "library-poker-club": {
+    "appid": 1174460,
+    "title": "Poker Club",
+    "reviewedAlias": false
+  },
+  "library-police-simulator-patrol-officers": {
+    "appid": 997010,
+    "title": "Police Simulator: Patrol Officers",
+    "reviewedAlias": false
+  },
+  "library-power-rangers-battle-for-the-grid": {
+    "appid": 1110100,
+    "title": "Power Rangers: Battle For The Grid",
+    "reviewedAlias": false
+  },
+  "library-prey": {
+    "appid": 480490,
+    "title": "Prey",
+    "reviewedAlias": false
+  },
+  "library-prince-of-persia-the-lost-crown": {
+    "appid": 2751000,
+    "title": "Prince of Persia The Lost Crown",
+    "reviewedAlias": false
+  },
+  "library-pure-pool": {
+    "appid": 300610,
+    "title": "Pure Pool",
+    "reviewedAlias": false
+  },
+  "library-rage-2": {
+    "appid": 548570,
+    "title": "RAGE 2",
+    "reviewedAlias": false
+  },
+  "library-rain-world": {
+    "appid": 312520,
+    "title": "Rain World",
+    "reviewedAlias": false
+  },
+  "library-raji-an-ancient-epic": {
+    "appid": 730390,
+    "title": "Raji: An Ancient Epic",
+    "reviewedAlias": false
+  },
+  "library-ratchet-clank-rift-apart": {
+    "appid": 1895880,
+    "title": "Ratchet & Clank: Rift Apart",
+    "reviewedAlias": false
+  },
+  "library-rayman-legends": {
+    "appid": 242550,
+    "title": "Rayman Legends",
+    "reviewedAlias": false
+  },
+  "library-rebel-galaxy": {
+    "appid": 290300,
+    "title": "Rebel Galaxy",
+    "reviewedAlias": false
+  },
+  "library-return-to-monkey-island": {
+    "appid": 2060130,
+    "title": "Return to Monkey Island",
+    "reviewedAlias": false
+  },
+  "library-returnal": {
+    "appid": 1649240,
+    "title": "Returnal",
+    "reviewedAlias": false
+  },
+  "library-riders-republic": {
+    "appid": 2290180,
+    "title": "Riders Republic",
+    "reviewedAlias": false
+  },
+  "library-rise-of-the-ronin": {
+    "appid": 1340990,
+    "title": "Rise of the Ronin",
+    "reviewedAlias": false
+  },
+  "library-roguebook": {
+    "appid": 1076200,
+    "title": "Roguebook",
+    "reviewedAlias": false
+  },
+  "library-rugby-25": {
+    "appid": 2340870,
+    "title": "Rugby 25",
+    "reviewedAlias": false
+  },
+  "library-rune-factory-4-special": {
+    "appid": 1580240,
+    "title": "Rune Factory 4 Special",
+    "reviewedAlias": false
+  },
+  "library-runescape-dragonwilds": {
+    "appid": 1374490,
+    "title": "RuneScape: Dragonwilds",
+    "reviewedAlias": false
+  },
+  "library-sackboy-a-big-adventure": {
+    "appid": 1599660,
+    "title": "Sackboy: A Big Adventure",
+    "reviewedAlias": false
+  },
+  "library-sakuna-of-rice-and-ruin": {
+    "appid": 1356670,
+    "title": "Sakuna: Of Rice and Ruin",
+    "reviewedAlias": false
+  },
+  "library-salt-and-sacrifice": {
+    "appid": 1437400,
+    "title": "Salt and Sacrifice",
+    "reviewedAlias": false
+  },
+  "library-samurai-warriors-5": {
+    "appid": 1591530,
+    "title": "SAMURAI WARRIORS 5",
+    "reviewedAlias": false
+  },
+  "library-season-a-letter-to-the-future": {
+    "appid": 695330,
+    "title": "SEASON: A letter to the future",
+    "reviewedAlias": false
+  },
+  "library-session-skate-sim": {
+    "appid": 861650,
+    "title": "Session: Skate Sim",
+    "reviewedAlias": false
+  },
+  "library-shadow-warrior-2": {
+    "appid": 324800,
+    "title": "Shadow Warrior 2",
+    "reviewedAlias": false
+  },
+  "library-skull-and-bones": {
+    "appid": 2853730,
+    "title": "Skull and Bones",
+    "reviewedAlias": false
+  },
+  "library-slitterhead": {
+    "appid": 2631250,
+    "title": "Slitterhead",
+    "reviewedAlias": false
+  },
+  "library-sniper-elite-4": {
+    "appid": 312660,
+    "title": "Sniper Elite 4",
+    "reviewedAlias": false
+  },
+  "library-sniper-elite-5": {
+    "appid": 1029690,
+    "title": "Sniper Elite 5",
+    "reviewedAlias": false
+  },
+  "library-sniper-elite-resistance": {
+    "appid": 2169200,
+    "title": "Sniper Elite: Resistance",
+    "reviewedAlias": false
+  },
+  "library-snow-bros-wonderland": {
+    "appid": 3214870,
+    "title": "Snow Bros. Wonderland",
+    "reviewedAlias": false
+  },
+  "library-somerville": {
+    "appid": 1671410,
+    "title": "Somerville",
+    "reviewedAlias": false
+  },
+  "library-sonic-x-shadow-generations": {
+    "appid": 2513280,
+    "title": "SONIC X SHADOW GENERATIONS",
+    "reviewedAlias": false
+  },
+  "library-south-park-the-fractured-but-whole": {
+    "appid": 488790,
+    "title": "South Park: The Fractured but Whole",
+    "reviewedAlias": false
+  },
+  "library-south-park-the-stick-of-truth": {
+    "appid": 213670,
+    "title": "South Park: The Stick of Truth",
+    "reviewedAlias": false
+  },
+  "library-space-engineers": {
+    "appid": 244850,
+    "title": "Space Engineers",
+    "reviewedAlias": false
+  },
+  "library-space-hulk-deathwing-enhanced-edition": {
+    "appid": 816090,
+    "title": "Space Hulk: Deathwing - Enhanced Edition",
+    "reviewedAlias": false
+  },
+  "library-star-wars-outlaws": {
+    "appid": 2842040,
+    "title": "Star Wars Outlaws",
+    "reviewedAlias": false
+  },
+  "library-steep": {
+    "appid": 460920,
+    "title": "STEEP",
+    "reviewedAlias": false
+  },
+  "library-stick-fight-the-game": {
+    "appid": 674940,
+    "title": "Stick Fight: The Game",
+    "reviewedAlias": false
+  },
+  "library-story-of-seasons-friends-of-mineral-town": {
+    "appid": 978780,
+    "title": "STORY OF SEASONS: Friends of Mineral Town",
+    "reviewedAlias": false
+  },
+  "library-story-of-seasons-pioneers-of-olive-town": {
+    "appid": 1392960,
+    "title": "STORY OF SEASONS: Pioneers of Olive Town",
+    "reviewedAlias": false
+  },
+  "library-surviving-the-aftermath": {
+    "appid": 684450,
+    "title": "Surviving the Aftermath",
+    "reviewedAlias": false
+  },
+  "library-sword-of-the-sea": {
+    "appid": 2453160,
+    "title": "Sword of the Sea",
+    "reviewedAlias": false
+  },
+  "library-syberia-the-world-before": {
+    "appid": 1410640,
+    "title": "Syberia - The World Before",
+    "reviewedAlias": false
+  },
+  "library-tails-noir": {
+    "appid": 865610,
+    "title": "Tails Noir",
+    "reviewedAlias": false
+  },
+  "library-test-drive-unlimited-solar-crown": {
+    "appid": 1249970,
+    "title": "Test Drive Unlimited Solar Crown",
+    "reviewedAlias": false
+  },
+  "library-tetris-effect-connected": {
+    "appid": 1003590,
+    "title": "Tetris Effect: Connected",
+    "reviewedAlias": false
+  },
+  "library-the-casting-of-frank-stone": {
+    "appid": 2223840,
+    "title": "The Casting of Frank Stone",
+    "reviewedAlias": false
+  },
+  "library-the-evil-within-2": {
+    "appid": 601430,
+    "title": "The Evil Within 2",
+    "reviewedAlias": false
+  },
+  "library-the-exit-8": {
+    "appid": 2653790,
+    "title": "The Exit 8",
+    "reviewedAlias": false
+  },
+  "library-the-forgotten-city": {
+    "appid": 874260,
+    "title": "The Forgotten City",
+    "reviewedAlias": false
+  },
+  "library-the-gardens-between": {
+    "appid": 600990,
+    "title": "The Gardens Between",
+    "reviewedAlias": false
+  },
+  "library-the-invincible": {
+    "appid": 731040,
+    "title": "The Invincible",
+    "reviewedAlias": false
+  },
+  "library-the-last-of-us-part-i": {
+    "appid": 1888930,
+    "title": "The Last of Us Part I",
+    "reviewedAlias": false
+  },
+  "library-the-lego-movie-videogame": {
+    "appid": 267530,
+    "title": "The LEGO Movie Videogame",
+    "reviewedAlias": false
+  },
+  "library-the-long-dark": {
+    "appid": 305620,
+    "title": "The Long Dark",
+    "reviewedAlias": false
+  },
+  "library-the-lord-of-the-rings-return-to-moria": {
+    "appid": 2933130,
+    "title": "The Lord of the Rings: Return to Moria",
+    "reviewedAlias": false
+  },
+  "library-the-midnight-walk": {
+    "appid": 2863640,
+    "title": "The Midnight Walk",
+    "reviewedAlias": false
+  },
+  "library-the-pedestrian": {
+    "appid": 466630,
+    "title": "The Pedestrian",
+    "reviewedAlias": false
+  },
+  "library-the-rogue-prince-of-persia": {
+    "appid": 2717880,
+    "title": "The Rogue Prince of Persia",
+    "reviewedAlias": false
+  },
+  "library-the-settlers-new-allies": {
+    "appid": 2750080,
+    "title": "The Settlers: New Allies",
+    "reviewedAlias": false
+  },
+  "library-the-surge": {
+    "appid": 378540,
+    "title": "The Surge",
+    "reviewedAlias": false
+  },
+  "library-the-surge-2": {
+    "appid": 644830,
+    "title": "The Surge 2",
+    "reviewedAlias": false
+  },
+  "library-the-technomancer": {
+    "appid": 338390,
+    "title": "The Technomancer",
+    "reviewedAlias": false
+  },
+  "library-thehunter-call-of-the-wild": {
+    "appid": 518790,
+    "title": "theHunter: Call of the Wild",
+    "reviewedAlias": false
+  },
+  "library-thief": {
+    "appid": 239160,
+    "title": "Thief",
+    "reviewedAlias": false
+  },
+  "library-thymesia": {
+    "appid": 1343240,
+    "title": "Thymesia",
+    "reviewedAlias": false
+  },
+  "library-tin-hearts": {
+    "appid": 1831700,
+    "title": "Tin Hearts",
+    "reviewedAlias": false
+  },
+  "library-tom-clancy-s-ghost-recon-wildlands": {
+    "appid": 460930,
+    "title": "Tom Clancy's Ghost Recon Wildlands",
+    "reviewedAlias": false
+  },
+  "library-tom-clancy-s-ghost-recon-breakpoint": {
+    "appid": 2231380,
+    "title": "Tom Clancy's Ghost Recon Breakpoint",
+    "reviewedAlias": false
+  },
+  "library-tom-clancys-rainbow-six-extraction": {
+    "appid": 2379390,
+    "title": "Tom Clancy\u2019s Rainbow Six Extraction",
+    "reviewedAlias": false
+  },
+  "library-tom-clancys-the-division-2": {
+    "appid": 2221490,
+    "title": "Tom Clancy\u2019s The Division 2",
+    "reviewedAlias": false
+  },
+  "library-tom-clancys-the-division": {
+    "appid": 365590,
+    "title": "Tom Clancy\u2019s The Division",
+    "reviewedAlias": false
+  },
+  "library-totally-reliable-delivery-service": {
+    "appid": 1011670,
+    "title": "Totally Reliable Delivery Service",
+    "reviewedAlias": false
+  },
+  "library-townsmen-a-kingdom-rebuilt": {
+    "appid": 938380,
+    "title": "Townsmen - A Kingdom Rebuilt",
+    "reviewedAlias": false
+  },
+  "library-trackmania-turbo": {
+    "appid": 375900,
+    "title": "Trackmania Turbo",
+    "reviewedAlias": false
+  },
+  "library-transference": {
+    "appid": 647570,
+    "title": "Transference",
+    "reviewedAlias": false
+  },
+  "library-trepang2": {
+    "appid": 1164940,
+    "title": "Trepang2",
+    "reviewedAlias": false
+  },
+  "library-trials-fusion": {
+    "appid": 245490,
+    "title": "Trials Fusion",
+    "reviewedAlias": false
+  },
+  "library-trials-of-the-blood-dragon": {
+    "appid": 435480,
+    "title": "Trials of The Blood Dragon",
+    "reviewedAlias": false
+  },
+  "library-trials-rising": {
+    "appid": 641080,
+    "title": "Trials Rising",
+    "reviewedAlias": false
+  },
+  "library-tricky-towers": {
+    "appid": 437920,
+    "title": "Tricky Towers",
+    "reviewedAlias": false
+  },
+  "library-trine-4-the-nightmare-prince": {
+    "appid": 690640,
+    "title": "Trine 4: The Nightmare Prince",
+    "reviewedAlias": false
+  },
+  "library-tron-run-r": {
+    "appid": 392000,
+    "title": "TRON RUN/r",
+    "reviewedAlias": false
+  },
+  "library-tropico-5": {
+    "appid": 245620,
+    "title": "Tropico 5",
+    "reviewedAlias": false
+  },
+  "library-two-point-campus": {
+    "appid": 1649080,
+    "title": "Two Point Campus",
+    "reviewedAlias": false
+  },
+  "library-umamusume-pretty-derby-party-dash": {
+    "appid": 2313020,
+    "title": "Umamusume: Pretty Derby \u2013 Party Dash",
+    "reviewedAlias": false
+  },
+  "library-under-the-waves": {
+    "appid": 1975440,
+    "title": "Under The Waves",
+    "reviewedAlias": false
+  },
+  "library-uno": {
+    "appid": 470220,
+    "title": "UNO",
+    "reviewedAlias": false
+  },
+  "library-until-dawn": {
+    "appid": 2172010,
+    "title": "Until Dawn",
+    "reviewedAlias": false
+  },
+  "library-untitled-goose-game": {
+    "appid": 837470,
+    "title": "Untitled Goose Game",
+    "reviewedAlias": false
+  },
+  "library-vampyr": {
+    "appid": 427290,
+    "title": "Vampyr",
+    "reviewedAlias": false
+  },
+  "library-vikings-wolves-of-midgard": {
+    "appid": 404590,
+    "title": "Vikings - Wolves of Midgard",
+    "reviewedAlias": false
+  },
+  "library-warhammer-40-000-space-marine-2": {
+    "appid": 2183900,
+    "title": "Warhammer 40,000: Space Marine 2",
+    "reviewedAlias": false
+  },
+  "library-warhammer-chaosbane": {
+    "appid": 774241,
+    "title": "Warhammer: Chaosbane",
+    "reviewedAlias": false
+  },
+  "library-warriors-abyss": {
+    "appid": 3178350,
+    "title": "WARRIORS: Abyss",
+    "reviewedAlias": false
+  },
+  "library-watch-dogs-legion": {
+    "appid": 2239550,
+    "title": "Watch Dogs: Legion",
+    "reviewedAlias": false
+  },
+  "library-watch-dogs": {
+    "appid": 243470,
+    "title": "Watch Dogs",
+    "reviewedAlias": false
+  },
+  "library-werewolf-the-apocalypse-earthblood": {
+    "appid": 679110,
+    "title": "Werewolf: The Apocalypse \u2013 Earthblood",
+    "reviewedAlias": false
+  },
+  "library-werewolves-within": {
+    "appid": 488950,
+    "title": "Werewolves Within",
+    "reviewedAlias": false
+  },
+  "library-west-of-dead": {
+    "appid": 1016790,
+    "title": "West of Dead",
+    "reviewedAlias": false
+  },
+  "library-wizard-with-a-gun": {
+    "appid": 1150530,
+    "title": "Wizard with a Gun",
+    "reviewedAlias": false
+  },
+  "library-wo-long-fallen-dynasty": {
+    "appid": 1448440,
+    "title": "Wo Long: Fallen Dynasty",
+    "reviewedAlias": false
+  },
+  "library-wolfenstein-the-new-order": {
+    "appid": 201810,
+    "title": "Wolfenstein: The New Order",
+    "reviewedAlias": false
+  },
+  "library-wolfenstein-the-old-blood": {
+    "appid": 350080,
+    "title": "Wolfenstein: The Old Blood",
+    "reviewedAlias": false
+  },
+  "library-wolfenstein-youngblood": {
+    "appid": 1056960,
+    "title": "Wolfenstein: Youngblood",
+    "reviewedAlias": false
+  },
+  "library-wolfenstein-ii-the-new-colossus": {
+    "appid": 612880,
+    "title": "Wolfenstein II: The New Colossus",
+    "reviewedAlias": false
+  },
+  "library-world-war-z": {
+    "appid": 699130,
+    "title": "World War Z",
+    "reviewedAlias": false
+  },
+  "library-worms-w-m-d": {
+    "appid": 327030,
+    "title": "Worms W.M.D",
+    "reviewedAlias": false
+  },
+  "library-wrc-generations-the-fia-wrc-official-game": {
+    "appid": 1953520,
+    "title": "WRC Generations \u2013 The FIA WRC Official Game",
+    "reviewedAlias": false
+  },
+  "library-ys-ix-monstrum-nox": {
+    "appid": 1732330,
+    "title": "Ys IX: Monstrum Nox",
+    "reviewedAlias": false
+  },
+  "library-ys-viii-lacrimosa-of-dana": {
+    "appid": 579180,
+    "title": "Ys VIII: Lacrimosa of DANA",
+    "reviewedAlias": false
+  },
+  "library-zombi": {
+    "appid": 339230,
+    "title": "ZOMBI",
+    "reviewedAlias": false
+  },
+  "library-zombie-army-4-dead-war": {
+    "appid": 694280,
+    "title": "Zombie Army 4: Dead War",
+    "reviewedAlias": false
+  },
+  "library-battle-engine-aquila": {
+    "appid": 1346400,
+    "title": "Battle Engine Aquila",
+    "reviewedAlias": false
+  },
+  "library-beyond-two-souls": {
+    "appid": 960990,
+    "title": "BEYOND: Two Souls",
+    "reviewedAlias": false
+  },
+  "library-blood-omen-2-legacy-of-kain": {
+    "appid": 242960,
+    "title": "Blood Omen 2: Legacy of Kain",
+    "reviewedAlias": false
+  },
+  "library-crysis-remastered": {
+    "appid": 1715130,
+    "title": "Crysis Remastered",
+    "reviewedAlias": false
+  },
+  "library-dino-crisis": {
+    "appid": 4249130,
+    "title": "Dino Crisis",
+    "reviewedAlias": false
+  },
+  "library-dino-crisis-2": {
+    "appid": 4249140,
+    "title": "DINO CRISIS 2",
+    "reviewedAlias": false
+  },
+  "library-disneypixar-wall-e": {
+    "appid": 331750,
+    "title": "Disney\u2022Pixar Wall-E",
+    "reviewedAlias": false
+  },
+  "library-doom-3": {
+    "appid": 208200,
+    "title": "DOOM 3",
+    "reviewedAlias": false
+  },
+  "library-doom-64": {
+    "appid": 1148590,
+    "title": "DOOM 64",
+    "reviewedAlias": false
+  },
+  "library-echoshift": {
+    "appid": 4199420,
+    "title": "echoshift",
+    "reviewedAlias": false
+  },
+  "library-freedom-wars-remastered": {
+    "appid": 3004100,
+    "title": "FREEDOM WARS Remastered",
+    "reviewedAlias": false
+  },
+  "library-garou-mark-of-the-wolves": {
+    "appid": 366240,
+    "title": "GAROU: MARK OF THE WOLVES",
+    "reviewedAlias": false
+  },
+  "library-lock-s-quest": {
+    "appid": 490080,
+    "title": "Lock's Quest",
+    "reviewedAlias": false
+  },
+  "library-lumines-remastered": {
+    "appid": 851670,
+    "title": "LUMINES REMASTERED",
+    "reviewedAlias": false
+  },
+  "library-mount-blade-warband": {
+    "appid": 48700,
+    "title": "Mount & Blade: Warband",
+    "reviewedAlias": false
+  },
+  "library-outcast-second-contact": {
+    "appid": 618970,
+    "title": "Outcast - Second Contact",
+    "reviewedAlias": false
+  },
+  "library-primal": {
+    "appid": 4980500,
+    "title": "Primal",
+    "reviewedAlias": false
+  },
+  "library-r-type-dimensions-ex": {
+    "appid": 928390,
+    "title": "R-Type Dimensions EX",
+    "reviewedAlias": false
+  },
+  "library-rollercoaster-tycoon-3-complete-edition": {
+    "appid": 1368820,
+    "title": "RollerCoaster Tycoon 3 Complete Edition",
+    "reviewedAlias": false
+  },
+  "library-strider": {
+    "appid": 235210,
+    "title": "STRIDER",
+    "reviewedAlias": false
+  },
+  "library-the-last-blade-2": {
+    "appid": 702110,
+    "title": "THE LAST BLADE 2",
+    "reviewedAlias": false
+  },
+  "library-the-raven-remastered": {
+    "appid": 736810,
+    "title": "The Raven Remastered",
+    "reviewedAlias": false
+  },
+  "library-thrillville-off-the-rails": {
+    "appid": 6080,
+    "title": "Thrillville: Off the Rails",
+    "reviewedAlias": false
+  },
+  "library-tomb-raider-anniversary": {
+    "appid": 8000,
+    "title": "Tomb Raider: Anniversary",
+    "reviewedAlias": false
+  },
+  "library-tomb-raider-legend": {
+    "appid": 7000,
+    "title": "Tomb Raider: Legend",
+    "reviewedAlias": false
+  }
+}

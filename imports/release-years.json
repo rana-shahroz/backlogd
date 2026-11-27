@@ -1,0 +1,3246 @@
+{
+  "library-ace-attorney-investigations-collection": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2401970/"
+  },
+  "library-alan-wake": {
+    "releaseYear": 2012,
+    "releaseSource": "https://store.steampowered.com/app/108710/"
+  },
+  "library-the-alters": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1601570/"
+  },
+  "library-assassin-s-creed-iii-remastered": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/911400/"
+  },
+  "library-assassin-s-creed-odyssey": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/812140/"
+  },
+  "library-assassin-s-creed-valhalla": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/2208920/"
+  },
+  "library-atomic-heart": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/668580/"
+  },
+  "library-balatro": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2379780/"
+  },
+  "library-black-desert": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/582660/"
+  },
+  "library-black-myth-wukong": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2358720/"
+  },
+  "library-cities-skylines-ii": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/949230/"
+  },
+  "library-citizen-sleeper": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1578650/"
+  },
+  "library-citizen-sleeper-2-starward-vector": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2442460/"
+  },
+  "library-control-ultimate-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/870780/"
+  },
+  "library-danganronpa-another-episode-ultra-despair-girls": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/555950/"
+  },
+  "library-danganronpa-s-ultimate-summer-camp": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1691970/"
+  },
+  "library-danganronpa-v3-killing-harmony": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/567640/"
+  },
+  "library-dark-souls-iii": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/374320/"
+  },
+  "library-dave-the-diver": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1868140/"
+  },
+  "library-days-gone": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1259420/"
+  },
+  "library-death-stranding": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1190460/"
+  },
+  "library-deus-ex-mankind-divided": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/337000/"
+  },
+  "library-devil-may-cry-5": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/601150/"
+  },
+  "library-diablo-iv": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2344520/"
+  },
+  "library-divinity-original-sin-enhanced-edition": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/373420/"
+  },
+  "library-divinity-original-sin-2-definitive-edition": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/435150/"
+  },
+  "library-dragon-age-ii": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1238040/"
+  },
+  "library-dragon-age-inquisition-game-of-the-year-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1222690/"
+  },
+  "library-dragon-age-origins-ultimate-edition": {
+    "releaseYear": 2010,
+    "releaseSource": "https://store.steampowered.com/app/47810/"
+  },
+  "library-dragon-age-the-veilguard": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1845910/"
+  },
+  "library-dragon-quest-vii-reimagined": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2499860/"
+  },
+  "library-dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1295510/"
+  },
+  "library-dragon-s-dogma-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2054970/"
+  },
+  "library-dredge": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1562430/"
+  },
+  "library-dying-light": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/239140/"
+  },
+  "library-dying-light-2-stay-human": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/534380/"
+  },
+  "library-elden-ring": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1245620/"
+  },
+  "library-elden-ring-nightreign": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2622380/"
+  },
+  "library-the-elder-scrolls-iv-oblivion-remastered": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2623190/"
+  },
+  "library-the-elder-scrolls-online": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/306130/"
+  },
+  "library-the-elder-scrolls-v-skyrim-special-edition": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/489830/"
+  },
+  "library-enshrouded": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/1203620/"
+  },
+  "library-esoteric-ebb": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2057760/"
+  },
+  "library-fallout-4": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/377160/"
+  },
+  "library-fallout-76": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1151340/"
+  },
+  "library-fate-stay-night-remastered": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2396980/"
+  },
+  "library-final-fantasy-vii-rebirth": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2909400/"
+  },
+  "library-final-fantasy-vii-remake-intergrade": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1462040/"
+  },
+  "library-final-fantasy-xiv-online-free-trial": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.steampowered.com/app/39210/"
+  },
+  "library-final-fantasy-xv-windows-edition": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/637650/"
+  },
+  "library-final-fantasy-x-x-2-hd-remaster": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/359870/"
+  },
+  "library-the-first-berserker-khazan": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2680010/"
+  },
+  "library-frostpunk-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1601580/"
+  },
+  "library-ghost-of-tsushima-director-s-cut": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2215430/"
+  },
+  "library-god-of-war": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1593500/"
+  },
+  "library-god-of-war-ragnarok": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2322010/"
+  },
+  "library-grim-dawn": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/219990/"
+  },
+  "library-hades": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1145360/"
+  },
+  "library-hades-ii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1145350/"
+  },
+  "library-hi-fi-rush": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1817230/"
+  },
+  "library-higurashi-when-they-cry-hou-ch-1-onikakushi": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/310360/"
+  },
+  "library-hogwarts-legacy": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/990080/"
+  },
+  "library-hollow-knight": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/367520/"
+  },
+  "library-hollow-knight-silksong": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1030300/"
+  },
+  "library-horizon-zero-dawn-complete-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1151640/"
+  },
+  "library-the-hundred-line-last-defense-academy": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3014080/"
+  },
+  "library-indiana-jones-and-the-great-circle": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2677660/"
+  },
+  "library-katawa-shoujo": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/3068300/"
+  },
+  "library-kill-the-shadow": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2660230/"
+  },
+  "library-kingdom-come-deliverance-ii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1771300/"
+  },
+  "library-konosuba-god-s-blessing-on-this-wonderful-world-love-for-these-clothes-of-desire": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2349140/"
+  },
+  "library-the-legend-of-heroes-trails-beyond-the-horizon": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/3316940/"
+  },
+  "library-the-legend-of-heroes-trails-from-zero": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1668510/"
+  },
+  "library-trails-in-the-sky-1st-chapter": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3375780/"
+  },
+  "library-the-legend-of-heroes-trails-into-reverie": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1668540/"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/538680/"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-ii": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/748490/"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iii": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/991270/"
+  },
+  "library-the-legend-of-heroes-trails-of-cold-steel-iv": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1198090/"
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2138610/"
+  },
+  "library-the-legend-of-heroes-trails-through-daybreak-ii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2668430/"
+  },
+  "library-the-legend-of-heroes-trails-to-azure": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1668520/"
+  },
+  "library-lies-of-p": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1627720/"
+  },
+  "library-life-is-strange-2": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/532210/"
+  },
+  "library-life-is-strange-before-the-storm-remastered": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1265930/"
+  },
+  "library-life-is-strange-double-exposure": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1874000/"
+  },
+  "library-life-is-strange-remastered": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1265920/"
+  },
+  "library-like-a-dragon-infinite-wealth": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2072450/"
+  },
+  "library-lords-of-the-fallen-2023": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1501750/"
+  },
+  "library-mafia-definitive-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1030840/"
+  },
+  "library-mafia-ii-definitive-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1030830/"
+  },
+  "library-mafia-iii-definitive-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/360430/"
+  },
+  "library-mafia-the-old-country": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1941540/"
+  },
+  "library-magical-girl-witch-trials": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3101040/"
+  },
+  "library-mandate-of-heaven": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3831120/"
+  },
+  "library-manor-lords": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1363080/"
+  },
+  "library-mass-effect-legendary-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1328670/"
+  },
+  "library-master-detective-archives-rain-code-plus": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2903950/"
+  },
+  "library-metaphor-refantazio": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2679460/"
+  },
+  "library-metro-2033-redux": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.steampowered.com/app/286690/"
+  },
+  "library-metro-last-light-redux": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.steampowered.com/app/287390/"
+  },
+  "library-middle-earth-shadow-of-mordor": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.steampowered.com/app/241930/"
+  },
+  "library-middle-earth-shadow-of-war": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/356190/"
+  },
+  "library-missed-messages": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/812810/"
+  },
+  "library-monster-hunter-world": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/582010/"
+  },
+  "library-mortal-kombat-1": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1971870/"
+  },
+  "library-mount-blade-ii-bannerlord": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/261550/"
+  },
+  "library-murders-on-the-yangtze-river": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1746030/"
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-3-full-burst": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.steampowered.com/app/234670/"
+  },
+  "library-naruto-shippuden-ultimate-ninja-storm-4": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/349040/"
+  },
+  "library-the-necromancer-s-tale": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1315320/"
+  },
+  "library-nier-automata-game-of-the-yorha-edition": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/524220/"
+  },
+  "library-no-man-s-sky": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/275850/"
+  },
+  "library-no-rest-for-the-wicked": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1371980/"
+  },
+  "library-nobunaga-s-ambition-sphere-of-influence": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/392470/"
+  },
+  "library-outer-wilds": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/753640/"
+  },
+  "library-pacific-drive": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1458140/"
+  },
+  "library-palworld": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/1623730/"
+  },
+  "library-path-of-exile": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.steampowered.com/app/238960/"
+  },
+  "library-pathfinder-wrath-of-the-righteous": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1184370/"
+  },
+  "library-pentiment": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1205520/"
+  },
+  "library-persona-3-reload": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2161700/"
+  },
+  "library-persona-4-golden": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1113000/"
+  },
+  "library-persona-5-strikers": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1382330/"
+  },
+  "library-persona-5-tactica": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2254740/"
+  },
+  "library-persona-5-the-phantom-x": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3061570/"
+  },
+  "library-phantom-blade-zero": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/4115450/"
+  },
+  "library-pillars-of-eternity": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/291650/"
+  },
+  "library-pillars-of-eternity-ii-deadfire": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/560130/"
+  },
+  "library-pragmata": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/3357650/"
+  },
+  "library-ready-or-not": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1144200/"
+  },
+  "library-remnant-ii": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1282100/"
+  },
+  "library-resident-evil-2-2019": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/883710/"
+  },
+  "library-resident-evil-3-2020": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/952060/"
+  },
+  "library-resident-evil-4-2023": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2050650/"
+  },
+  "library-resident-evil-village": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1196590/"
+  },
+  "library-re-zero-starting-life-in-another-world-the-prophecy-of-the-throne": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1277510/"
+  },
+  "library-risk-of-rain-2": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/632360/"
+  },
+  "library-satisfactory": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/526870/"
+  },
+  "library-sea-of-thieves": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1172620/"
+  },
+  "library-sekiro-shadows-die-twice": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/814380/"
+  },
+  "library-shadow-tactics-blades-of-the-shogun": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/418240/"
+  },
+  "library-shadowrun-dragonfall-director-s-cut": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.steampowered.com/app/300550/"
+  },
+  "library-shadowrun-hong-kong-extended-edition": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/346940/"
+  },
+  "library-shadowrun-returns": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.steampowered.com/app/234650/"
+  },
+  "library-the-shell-part-i-inferno": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2258770/"
+  },
+  "library-the-shell-part-ii-purgatorio": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2712550/"
+  },
+  "library-the-shell-part-iii-paradiso": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3296790/"
+  },
+  "library-sid-meier-s-civilization-vii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1295660/"
+  },
+  "library-silent-hill-2-2024": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2124490/"
+  },
+  "library-silent-hill-f": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2947440/"
+  },
+  "library-slay-the-spire-2": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2868840/"
+  },
+  "library-solasta-crown-of-the-magister": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1096530/"
+  },
+  "library-solasta-ii": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2975950/"
+  },
+  "library-starfield": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1716740/"
+  },
+  "library-subnautica": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/264710/"
+  },
+  "library-tainted-grail-the-fall-of-avalon": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1466060/"
+  },
+  "library-the-thaumaturge": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1684350/"
+  },
+  "library-total-war-shogun-2": {
+    "releaseYear": 2011,
+    "releaseSource": "https://store.steampowered.com/app/201270/"
+  },
+  "library-total-war-three-kingdoms": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/779340/"
+  },
+  "library-total-war-warhammer": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/364360/"
+  },
+  "library-total-war-warhammer-ii": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/594570/"
+  },
+  "library-trails-in-the-sky-2nd-chapter": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/4225980/"
+  },
+  "library-troubleshooter-abandoned-children": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/470310/"
+  },
+  "library-two-point-museum": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2185060/"
+  },
+  "library-tyranny": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/362960/"
+  },
+  "library-undertale": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/391540/"
+  },
+  "library-v-rising": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1604030/"
+  },
+  "library-valheim": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/892970/"
+  },
+  "library-victoria-3": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/529340/"
+  },
+  "library-warhammer-40-000-rogue-trader": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2186680/"
+  },
+  "library-warhammer-end-times-vermintide": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/235540/"
+  },
+  "library-warhammer-vermintide-2": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/552500/"
+  },
+  "library-wasteland-3": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/719040/"
+  },
+  "library-watch-dogs-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/447040/"
+  },
+  "library-where-winds-meet": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3564740/"
+  },
+  "library-windrose": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/3041230/"
+  },
+  "library-witch-on-the-holy-night": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2052410/"
+  },
+  "library-wuchang-fallen-feathers": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2277560/"
+  },
+  "library-xcom-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/268500/"
+  },
+  "library-yakuza-0-director-s-cut": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2988580/"
+  },
+  "library-yakuza-kiwami": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3717330/"
+  },
+  "library-yakuza-kiwami-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3717340/"
+  },
+  "library-yakuza-like-a-dragon": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1235140/"
+  },
+  "library-zero-paradox-director-s-cut": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2863680/"
+  },
+  "library-one-piece-odyssey": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/814000/"
+  },
+  "library-red-dead-redemption-2": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/1174180/"
+  },
+  "library-the-witcher-3-wild-hunt": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/292030/"
+  },
+  "library-persona-5-royal": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1687950/"
+  },
+  "library-monster-hunter-stories-2-wings-of-ruin": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1277400/"
+  },
+  "library-melty-blood-type-lumina": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1372280/"
+  },
+  "library-marvel-s-spider-man-remastered": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1817070/"
+  },
+  "library-indika": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1373960/"
+  },
+  "library-heavy-rain": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/960910/"
+  },
+  "library-granblue-fantasy-relink": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/881020/"
+  },
+  "library-fate-samurai-remnant": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1902690/"
+  },
+  "library-detroit-become-human": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1222140/"
+  },
+  "library-demon-s-souls-2020": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000368"
+  },
+  "library-death-stranding-director-s-cut": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1850570/"
+  },
+  "library-darkest-dungeon-ii": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1940340/"
+  },
+  "library-crime-boss-rockay-city": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2933080/"
+  },
+  "library-coral-island": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1158160/"
+  },
+  "library-call-of-cthulhu": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/399810/"
+  },
+  "library-blue-prince": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1569580/"
+  },
+  "library-bloodborne": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200520"
+  },
+  "library-a-space-for-the-unbound": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1201270/"
+  },
+  "library-until-dawn-2024": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2172010/"
+  },
+  "library-story-of-seasons-a-wonderful-life": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2111170/"
+  },
+  "library-still-wakes-the-deep": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1622910/"
+  },
+  "library-marathon": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/3065800/"
+  },
+  "library-stellar-blade": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3489700/"
+  },
+  "library-baldur-s-gate-3": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/1086940/"
+  },
+  "library-mindseye": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3265250/"
+  },
+  "library-ai-the-somnium-files-nirvana-initiative": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1449200/"
+  },
+  "library-vampire-the-masquerade-bloodlines-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/532790/"
+  },
+  "library-cyberpunk-2077": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1091500/"
+  },
+  "library-the-crew-motorfest": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2698940/"
+  },
+  "library-grand-theft-auto-v": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.steampowered.com/app/271590/"
+  },
+  "library-warhammer-40-000-darktide": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1361210/"
+  },
+  "library-nickelodeon-all-star-brawl-2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2017080/"
+  },
+  "library-ea-sports-fc-26": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/3405690/"
+  },
+  "library-grounded": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/962130/"
+  },
+  "library-clair-obscur-expedition-33": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1903340/"
+  },
+  "library-kingdom-hearts-iii-re-mind-cloud-version": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2552450/"
+  },
+  "library-kingdom-hearts-hd-1-5-2-5-remix-cloud-version": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2552430/"
+  },
+  "library-final-fantasy-tactics-the-ivalice-chronicles": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/1004640/"
+  },
+  "library-life-is-strange-true-colors": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/936790/"
+  },
+  "library-dragon-quest-iii-hd-2d-remake": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2701660/"
+  },
+  "library-dragon-quest-i-ii-hd-2d-remake": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/2893570/"
+  },
+  "library-steins-gate-re-boot": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/4012810/"
+  },
+  "library-final-fantasy-i-pixel-remaster": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1173770/"
+  },
+  "library-final-fantasy-ii-pixel-remaster": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1173780/"
+  },
+  "library-final-fantasy-iii-pixel-remaster": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1173790/"
+  },
+  "library-final-fantasy-iv-pixel-remaster": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1173800/"
+  },
+  "library-final-fantasy-v-pixel-remaster": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1173810/"
+  },
+  "library-final-fantasy-vi-pixel-remaster": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1173820/"
+  },
+  "library-until-then": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/1574820/"
+  },
+  "library-onimusha-way-of-the-sword": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2638890/"
+  },
+  "library-the-finals": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.steampowered.com/app/2073850/"
+  },
+  "library-apex-legends": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.steampowered.com/app/1172470/"
+  },
+  "library-final-fantasy-xvi-echoes-of-the-fallen": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2744050/"
+  },
+  "library-final-fantasy-xvi-the-rising-tide": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2744060/"
+  },
+  "library-final-fantasy-xvi": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2515020/"
+  },
+  "library-forza-horizon-6": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.steampowered.com/app/2483190/"
+  },
+  "library-vampire-survivors": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.steampowered.com/app/1794680/"
+  },
+  "library-sid-meier-s-civilization-vi": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.steampowered.com/app/289070/"
+  },
+  "library-marvel-rivals": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2767030/"
+  },
+  "library-frostpunk": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.steampowered.com/app/323190/"
+  },
+  "library-dota-2": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.steampowered.com/app/570/"
+  },
+  "library-forza-horizon-5": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1551360/"
+  },
+  "library-disco-elysium-the-final-cut": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/632470/"
+  },
+  "library-a-hat-in-time": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228903"
+  },
+  "library-a-little-to-the-left": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008945"
+  },
+  "library-a-quiet-place-the-road-ahead": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009366"
+  },
+  "library-a-train-express": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232814"
+  },
+  "library-abiotic-factor": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.steampowered.com/app/427410/"
+  },
+  "library-adventure-time-pirates-of-the-enchiridion": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231468"
+  },
+  "library-age-of-wonders-planetfall": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232658"
+  },
+  "library-alienation": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/206089"
+  },
+  "library-anno-1800": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003143"
+  },
+  "library-anno-mutationem-collector-s-edition": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001119"
+  },
+  "library-anodyne": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221831"
+  },
+  "library-another-crabs-treasure": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009923"
+  },
+  "library-ao-tennis-2": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233432"
+  },
+  "library-aragami": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216879"
+  },
+  "library-arcade-paradise": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002527"
+  },
+  "library-art-of-rally": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002789"
+  },
+  "library-as-dusk-falls": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008922"
+  },
+  "library-assassin-s-creed-chronicles-india": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205867"
+  },
+  "library-assassin-s-creed-chronicles-russia": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/212280"
+  },
+  "library-assassin-s-creed-origins": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.steampowered.com/app/582160/"
+  },
+  "library-assassin-s-creed-rogue-remastered": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/230095"
+  },
+  "library-assassin-s-creed-syndicate": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/212339"
+  },
+  "library-assassin-s-creed-unity": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200088"
+  },
+  "library-assassin-s-creed-freedom-cry": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200098"
+  },
+  "library-assassin-s-creed-mirage": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/3035570/"
+  },
+  "library-assassins-creed-chronicles-china": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200102"
+  },
+  "library-assassins-creed-iv-black-flag": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200089"
+  },
+  "library-assassins-creed-the-ezio-collection": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/225519"
+  },
+  "library-assetto-corsa-competizione": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234902"
+  },
+  "library-astroneer": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.steampowered.com/app/361420/"
+  },
+  "library-atelier-ryza-3-alchemist-of-the-end-the-secret-key": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005432"
+  },
+  "library-atlas-fallen-reign-of-sand": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002689"
+  },
+  "library-atomfall": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007896"
+  },
+  "library-avatar-frontiers-of-pandora": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/235179"
+  },
+  "library-back-4-blood-standard-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233064"
+  },
+  "library-bad-north": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231064"
+  },
+  "library-ball-x-pit": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10016190"
+  },
+  "library-bang-on-balls-chronicles": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006478"
+  },
+  "library-banishers-ghosts-of-new-eden": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006098"
+  },
+  "library-battle-chasers-nightwar": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224815"
+  },
+  "library-bee-simulator": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233889"
+  },
+  "library-ben-10": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229756"
+  },
+  "library-ben-10-power-trip": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234613"
+  },
+  "library-biped": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000494"
+  },
+  "library-blades-of-fire": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011854"
+  },
+  "library-blasphemous-2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007264"
+  },
+  "library-bluey-the-videogame": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006070"
+  },
+  "library-bound": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/214367"
+  },
+  "library-bramble-the-mountain-king": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004805"
+  },
+  "library-brawlout": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221878"
+  },
+  "library-broken-sword-shadow-of-the-templars-reforged": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008760"
+  },
+  "library-bus-simulator-21-next-stop": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233251"
+  },
+  "library-call-of-the-sea": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000938"
+  },
+  "library-captain-tsubasa-rise-of-new-champions": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233219"
+  },
+  "library-car-mechanic-simulator": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233200"
+  },
+  "library-cartoon-network-battle-crashers": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/222958"
+  },
+  "library-cat-quest": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229453"
+  },
+  "library-cat-quest-ii": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234578"
+  },
+  "library-cat-quest-iii": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007859"
+  },
+  "library-celeste": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231477"
+  },
+  "library-chernobylite-complete-edition": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002921"
+  },
+  "library-chess-ultra": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/225783"
+  },
+  "library-child-of-light": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200740"
+  },
+  "library-children-of-morta": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231069"
+  },
+  "library-chivalry-2": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234762"
+  },
+  "library-cities-skylines-playstation4-edition": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224821"
+  },
+  "library-coffee-talk": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234471"
+  },
+  "library-coffee-talk-episode-2-hibiscus-butterfly": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004780"
+  },
+  "library-conan-exiles": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231261"
+  },
+  "library-concrete-genie": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233628"
+  },
+  "library-conscript": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010232"
+  },
+  "library-construction-simulator": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000438"
+  },
+  "library-contra-rogue-corps": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234544"
+  },
+  "library-cricket-26-the-official-game-of-the-ashes": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013889"
+  },
+  "library-crow-country": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009392"
+  },
+  "library-crusader-kings-iii": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001858"
+  },
+  "library-dark-rose-valkyrie": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227128"
+  },
+  "library-date-everything": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010892"
+  },
+  "library-dead-by-daylight": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227319"
+  },
+  "library-dead-cells": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231053"
+  },
+  "library-dead-or-alive-5-last-round": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/220997"
+  },
+  "library-deadcraft": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003340"
+  },
+  "library-death-end-request": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228997"
+  },
+  "library-death-stranding-2-on-the-beach": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001538"
+  },
+  "library-deliver-us-the-moon": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234692"
+  },
+  "library-desperados-iii": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231727"
+  },
+  "library-destiny-2-legacy-collection-2025": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221852"
+  },
+  "library-disgaea-5-alliance-of-vengeance": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200972"
+  },
+  "library-dishonored-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201017"
+  },
+  "library-dishonored-death-of-the-outsider": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229481"
+  },
+  "library-doom": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201101"
+  },
+  "library-doom-eternal-standard-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232624"
+  },
+  "library-dragon-star-varnir": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232591"
+  },
+  "library-dreams": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/206887"
+  },
+  "library-dungeons-of-hinterberg": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007196"
+  },
+  "library-dynasty-warriors-8-empires": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221097"
+  },
+  "library-dynasty-warriors-9": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229001"
+  },
+  "library-eagle-flight": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216171"
+  },
+  "library-earth-defense-force-5": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/222995"
+  },
+  "library-earth-defense-force-iron-rain": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232625"
+  },
+  "library-earth-defense-force-world-brothers": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001019"
+  },
+  "library-echoes-of-the-end-enhanced-edition": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10012310"
+  },
+  "library-eiyuden-chronicle-hundred-heroes": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003484"
+  },
+  "library-eldest-souls": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002570"
+  },
+  "library-elite-dangerous": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221902"
+  },
+  "library-embr": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001730"
+  },
+  "library-empire-of-sin": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/235085"
+  },
+  "library-endless-dungeon-definitive-edition": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002162"
+  },
+  "library-enotria-the-last-song-standard-edition": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008826"
+  },
+  "library-entwined": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201386"
+  },
+  "library-erica": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234806"
+  },
+  "library-everybody-s-golf": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/209065"
+  },
+  "library-expeditions-a-mudrunner-game": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008790"
+  },
+  "library-fade-to-silence": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231804"
+  },
+  "library-far-cry-3-blood-dragon-classic-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003269"
+  },
+  "library-far-cry-5": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221692"
+  },
+  "library-far-cry-new-dawn": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232910"
+  },
+  "library-far-cry-4": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201624"
+  },
+  "library-far-cry-primal": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201634"
+  },
+  "library-far-changing-tides": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002934"
+  },
+  "library-farcry-3-classic-edition": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231486"
+  },
+  "library-farcry-6": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233961"
+  },
+  "library-farming-simulator-25": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009612"
+  },
+  "library-fbc-firebreak": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10012303"
+  },
+  "library-fia-european-truck-racing-championship": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233081"
+  },
+  "library-final-fantasy-vii-remake": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228744"
+  },
+  "library-firefighting-simulator-ignite": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008409"
+  },
+  "library-five-nights-at-freddy-s-help-wanted": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234277"
+  },
+  "library-five-nights-at-freddy-s-help-wanted-2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009325"
+  },
+  "library-flintlock-the-siege-of-dawn": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004425"
+  },
+  "library-for-honor": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221694"
+  },
+  "library-for-the-king": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232512"
+  },
+  "library-frostpunk-console-edition": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233993"
+  },
+  "library-fury-unleashed": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234278"
+  },
+  "library-ghost-of-tsushima-directors-cut-playstation-plus": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/235227"
+  },
+  "library-gigantosaurus-the-game": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234646"
+  },
+  "library-golf-with-your-friends": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/235061"
+  },
+  "library-granblue-fantasy-versus-rising-standard-edition": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007911"
+  },
+  "library-granblue-fantasy-relink-standard-edition": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229066"
+  },
+  "library-grand-ages-medieval": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201954"
+  },
+  "library-gravity-rush-2": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221698"
+  },
+  "library-green-hell": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002038"
+  },
+  "library-gris": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234650"
+  },
+  "library-hell-is-us": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005051"
+  },
+  "library-hell-let-loose": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001996"
+  },
+  "library-helldivers-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000657"
+  },
+  "library-hello-neighbor": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231096"
+  },
+  "library-hogwarts-legacy-ps4-version": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232447"
+  },
+  "library-hollow-knight-voidheart-edition": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232654"
+  },
+  "library-horizon-forbidden-west": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000886"
+  },
+  "library-hotel-transylvania-scary-tale-adventures": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001919"
+  },
+  "library-hotline-miami": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005940"
+  },
+  "library-hotline-miami-2-wrong-number": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006547"
+  },
+  "library-human-fall-flat": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227139"
+  },
+  "library-humanity": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233011"
+  },
+  "library-humankind": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004309"
+  },
+  "library-hungry-shark-world": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232286"
+  },
+  "library-i-am-bread": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202132"
+  },
+  "library-ice-age-scrat-s-nutty-adventure": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231098"
+  },
+  "library-immortals-fenyx-rising": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234423"
+  },
+  "library-infamous-first-light": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202140"
+  },
+  "library-insurgency-sandstorm-ps4-ps5": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227147"
+  },
+  "library-jumanji-the-video-game": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233283"
+  },
+  "library-killer-frequency": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005847"
+  },
+  "library-killing-floor-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221915"
+  },
+  "library-killzone-shadow-fall": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202335"
+  },
+  "library-kingdom-come-deliverance": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227410"
+  },
+  "library-kingdom-new-lands": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231088"
+  },
+  "library-knack": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202340"
+  },
+  "library-legendary-fishing": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232460"
+  },
+  "library-lego-batman-3-beyond-gotham": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202496"
+  },
+  "library-lego-city-undercover": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224875"
+  },
+  "library-lego-dc-super-villains": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231944"
+  },
+  "library-lego-horizon-adventures": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007722"
+  },
+  "library-lego-jurassic-world": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202450"
+  },
+  "library-lego-marvel-s-avengers": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202494"
+  },
+  "library-lego-ninjago-movie-video-game": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228782"
+  },
+  "library-lego-the-hobbit": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202454"
+  },
+  "library-lego-worlds": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202508"
+  },
+  "library-like-a-dragon-pirate-yakuza-in-hawaii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011704"
+  },
+  "library-little-big-workshop": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000661"
+  },
+  "library-lonely-mountains-downhill": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234290"
+  },
+  "library-magicka-2": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202615"
+  },
+  "library-mahjong": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/218717"
+  },
+  "library-malicious-fallen": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/222304"
+  },
+  "library-maneater": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233202"
+  },
+  "library-marvel-s-guardians-of-the-galaxy": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234665"
+  },
+  "library-marvel-s-spider-man-miles-morales": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000649"
+  },
+  "library-marvels-spider-man-2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002456"
+  },
+  "library-matterfall": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224903"
+  },
+  "library-medievil": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234427"
+  },
+  "library-megadimension-neptunia-vii": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202663"
+  },
+  "library-metal-eden": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008291"
+  },
+  "library-metro-exodus": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231769"
+  },
+  "library-mighty-morphin-power-rangers-rita-s-rewind": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009198"
+  },
+  "library-monopoly-madness": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002216"
+  },
+  "library-monster-energy-supercross-25-the-official-video-game": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009931"
+  },
+  "library-monster-hunter-stories": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007582"
+  },
+  "library-monster-jam-showdown": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008248"
+  },
+  "library-monster-train": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010256"
+  },
+  "library-monster-truck-championship": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000346"
+  },
+  "library-moonlighter": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229817"
+  },
+  "library-mordhau": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004427"
+  },
+  "library-motogp26": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10016581"
+  },
+  "library-my-friend-peppa-pig": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002581"
+  },
+  "library-mycopunk": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10018765"
+  },
+  "library-mystic-pillars-x-kantara": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008721"
+  },
+  "library-neva": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008521"
+  },
+  "library-new-monopoly": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008585"
+  },
+  "library-ninja-gaiden-ragebound": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013857"
+  },
+  "library-nioh": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/213861"
+  },
+  "library-no-more-heroes-3": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004267"
+  },
+  "library-nobunaga-s-ambition-taishi": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/225235"
+  },
+  "library-observer-system-redux": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001519"
+  },
+  "library-oddballers": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003316"
+  },
+  "library-oddworld-new-n-tasty": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203202"
+  },
+  "library-oddworld-soulstorm-enhanced-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227431"
+  },
+  "library-omega-quintet": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203215"
+  },
+  "library-orcs-must-die-3": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002601"
+  },
+  "library-outlast-2": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224919"
+  },
+  "library-overcooked-all-you-can-eat": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000899"
+  },
+  "library-overpass": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233719"
+  },
+  "library-overpass-2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006027"
+  },
+  "library-pathfinder-wrath-of-the-righteous-enhanced-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.steampowered.com/app/1184370/"
+  },
+  "library-paw-patrol-mighty-pups-save-adventure-bay": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000811"
+  },
+  "library-paw-patrol-the-movie-adventure-city-calls": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001866"
+  },
+  "library-paw-patrol-world": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005670"
+  },
+  "library-paw-patrol-grand-prix": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003932"
+  },
+  "library-paw-patrol-on-a-roll": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231136"
+  },
+  "library-persona5-royal-ultimate-edition": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234529"
+  },
+  "library-phogs": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000598"
+  },
+  "library-pile-up-box-by-box": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000873"
+  },
+  "library-pj-masks-heroes-of-the-night": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002220"
+  },
+  "library-planet-coaster-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009610"
+  },
+  "library-planet-zoo": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009025"
+  },
+  "library-plateup": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007566"
+  },
+  "library-poker-club": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000299"
+  },
+  "library-police-simulator-patrol-officers": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000663"
+  },
+  "library-poppy-playtime-chapter-1": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009028"
+  },
+  "library-poppy-playtime-chapter-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010437"
+  },
+  "library-power-rangers-battle-for-the-grid": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233468"
+  },
+  "library-prey": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224929"
+  },
+  "library-prince-of-persia-the-lost-crown": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005985"
+  },
+  "library-prison-architect-playstation4-edition": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216605"
+  },
+  "library-pure-pool": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203539"
+  },
+  "library-rabbids-invasion": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203654"
+  },
+  "library-rabbids-party-of-legends": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002576"
+  },
+  "library-rage-2": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229997"
+  },
+  "library-rain-world": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221982"
+  },
+  "library-raji-an-ancient-epic": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000875"
+  },
+  "library-ratchet-clank-rift-apart": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000669"
+  },
+  "library-rayman-legends": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203902"
+  },
+  "library-readyset-heroes": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234774"
+  },
+  "library-rebel-galaxy": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203666"
+  },
+  "library-resogun": {
+    "releaseYear": 2013,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203706"
+  },
+  "library-return-to-monkey-island": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006133"
+  },
+  "library-returnal": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000176"
+  },
+  "library-riders-republic": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000459"
+  },
+  "library-rise-of-the-ronin": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003386"
+  },
+  "library-rise-of-the-tomb-raider-20-year-celebration": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221750"
+  },
+  "library-risk-urban-assault": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/210671"
+  },
+  "library-roguebook": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001348"
+  },
+  "library-rugby-25": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008324"
+  },
+  "library-rune-factory-4-special": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002870"
+  },
+  "library-runescape-dragonwilds": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10017405"
+  },
+  "library-s-t-a-l-k-e-r-legends-of-the-zone-trilogy": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008577"
+  },
+  "library-sackboy-a-big-adventure": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000177"
+  },
+  "library-sakuna-of-rice-and-ruin": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229323"
+  },
+  "library-salt-and-sacrifice": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003231"
+  },
+  "library-samurai-warriors-5": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001263"
+  },
+  "library-season-a-letter-to-the-future": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001697"
+  },
+  "library-secret-neighbor": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001738"
+  },
+  "library-session-skate-sim": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004240"
+  },
+  "library-shadow-of-the-beast": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204156"
+  },
+  "library-shadow-of-the-colossus": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/225857"
+  },
+  "library-shadow-of-the-tomb-raider": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231844"
+  },
+  "library-shadow-warrior-2": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221784"
+  },
+  "library-skate-story": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10014385"
+  },
+  "library-skull-and-bones": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/225700"
+  },
+  "library-slitterhead": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009203"
+  },
+  "library-sniper-elite-4": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216395"
+  },
+  "library-sniper-elite-5": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234363"
+  },
+  "library-sniper-elite-resistance": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008716"
+  },
+  "library-snow-bros-wonderland": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009300"
+  },
+  "library-somerville": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007617"
+  },
+  "library-sonic-x-shadow-generations": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008755"
+  },
+  "library-south-park-the-fractured-but-whole": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216489"
+  },
+  "library-south-park-the-stick-of-truth": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204162"
+  },
+  "library-space-engineers": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002535"
+  },
+  "library-space-hulk-deathwing-enhanced-edition": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227988"
+  },
+  "library-space-junkies": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232966"
+  },
+  "library-star-wars-outlaws": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005323"
+  },
+  "library-starlink-battle-for-atlas-digital-edition": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231957"
+  },
+  "library-steep": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221765"
+  },
+  "library-stellaris-console-edition": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013520"
+  },
+  "library-stick-fight-the-game": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232043"
+  },
+  "library-story-of-seasons-friends-of-mineral-town": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002035"
+  },
+  "library-story-of-seasons-pioneers-of-olive-town": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003254"
+  },
+  "library-stranded-deep": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232519"
+  },
+  "library-surgeon-simulator-a-e-anniversary-edition": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204513"
+  },
+  "library-surviving-the-aftermath": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233784"
+  },
+  "library-sword-of-the-sea": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011227"
+  },
+  "library-syberia-the-world-before": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001404"
+  },
+  "library-tails-noir": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002568"
+  },
+  "library-tales-of-arise-beyond-the-dawn-edition": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234823"
+  },
+  "library-tearaway-unfolded": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/215974"
+  },
+  "library-terraria-playstation4-edition": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205080"
+  },
+  "library-test-drive-unlimited-solar-crown": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003910"
+  },
+  "library-tetris-effect-connected": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232708"
+  },
+  "library-the-casting-of-frank-stone": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008245"
+  },
+  "library-the-crew-2-standard-edition": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227552"
+  },
+  "library-the-evil-within-2": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228861"
+  },
+  "library-the-exit-8": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011105"
+  },
+  "library-the-forgotten-city": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002458"
+  },
+  "library-the-gardens-between": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/231167"
+  },
+  "library-the-invincible": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002666"
+  },
+  "library-the-last-guardian": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204826"
+  },
+  "library-the-last-of-us-part-ii": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/230079"
+  },
+  "library-the-last-of-us-part-i": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002694"
+  },
+  "library-the-lego-movie-videogame": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204880"
+  },
+  "library-the-long-dark": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229391"
+  },
+  "library-the-lord-of-the-rings-return-to-moria": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008445"
+  },
+  "library-the-midnight-walk": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009390"
+  },
+  "library-the-pedestrian": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001568"
+  },
+  "library-the-rogue-prince-of-persia": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013971"
+  },
+  "library-the-settlers-new-allies": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234411"
+  },
+  "library-the-surge": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216542"
+  },
+  "library-the-surge-2": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232357"
+  },
+  "library-the-technomancer": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/217462"
+  },
+  "library-the-witch-and-the-hundred-knight-revival-edition": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/226877"
+  },
+  "library-thehunter-call-of-the-wild": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228868"
+  },
+  "library-thief": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204538"
+  },
+  "library-this-war-of-mine-final-cut": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003699"
+  },
+  "library-thymesia": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003778"
+  },
+  "library-tin-hearts": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10002494"
+  },
+  "library-tom-clancy-s-ghost-recon-wildlands": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201697"
+  },
+  "library-tom-clancy-s-ghost-recon-breakpoint": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233112"
+  },
+  "library-tom-clancy-s-rainbow-six-siege-elite-edition": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203897"
+  },
+  "library-tom-clancys-rainbow-six-extraction": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233592"
+  },
+  "library-tom-clancys-the-division-2": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232391"
+  },
+  "library-tom-clancys-the-division": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204941"
+  },
+  "library-tomb-raider-definitive-edition": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/212740"
+  },
+  "library-totally-reliable-delivery-service": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000393"
+  },
+  "library-townsmen-a-kingdom-rebuilt": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233992"
+  },
+  "library-trackmania-turbo": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205023"
+  },
+  "library-train-sim-world-5-standard-edition": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011130"
+  },
+  "library-transference": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229520"
+  },
+  "library-trepang2": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007968"
+  },
+  "library-trials-fusion": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203938"
+  },
+  "library-trials-of-the-blood-dragon": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216382"
+  },
+  "library-trials-rising": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228851"
+  },
+  "library-tricky-towers": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221793"
+  },
+  "library-trine-4-the-nightmare-prince": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/230059"
+  },
+  "library-tron-run-r": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221794"
+  },
+  "library-tropico-5": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204990"
+  },
+  "library-two-point-campus": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001458"
+  },
+  "library-two-point-hospital-jumbo-edition": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234969"
+  },
+  "library-umamusume-pretty-derby-party-dash": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008192"
+  },
+  "library-uncharted-4-a-thiefs-end": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205354"
+  },
+  "library-under-the-waves": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005244"
+  },
+  "library-uno": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/217373"
+  },
+  "library-until-dawn": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.steampowered.com/app/2172010/"
+  },
+  "library-until-dawn-2015": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205132"
+  },
+  "library-untitled-goose-game": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000039"
+  },
+  "library-valiant-hearts-the-great-war": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205194"
+  },
+  "library-vampyr": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205200"
+  },
+  "library-venba": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004312"
+  },
+  "library-vikings-wolves-of-midgard": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/224994"
+  },
+  "library-warhammer-40-000-space-marine-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10003330"
+  },
+  "library-warhammer-chaosbane": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233226"
+  },
+  "library-warriors-abyss": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10012449"
+  },
+  "library-watch-dogs-legion": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232581"
+  },
+  "library-watch-dogs": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205264"
+  },
+  "library-werewolf-the-apocalypse-earthblood": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234709"
+  },
+  "library-werewolves-within": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221804"
+  },
+  "library-west-of-dead": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234315"
+  },
+  "library-wheel-of-fortune": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229531"
+  },
+  "library-wizard-with-a-gun": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004448"
+  },
+  "library-wo-long-fallen-dynasty": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004116"
+  },
+  "library-wolfenstein-the-new-order": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205292"
+  },
+  "library-wolfenstein-the-old-blood": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205293"
+  },
+  "library-wolfenstein-youngblood": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232887"
+  },
+  "library-wolfenstein-ii-the-new-colossus": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229533"
+  },
+  "library-world-war-z": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/230658"
+  },
+  "library-worms-w-m-d": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/219617"
+  },
+  "library-wrc-generations-the-fia-wrc-official-game": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004982"
+  },
+  "library-wwe-2k26-standard-edition": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10015300"
+  },
+  "library-you-suck-at-parking": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10001817"
+  },
+  "library-ys-ix-monstrum-nox": {
+    "releaseYear": 2021,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233994"
+  },
+  "library-ys-viii-lacrimosa-of-dana": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221809"
+  },
+  "library-zombi": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205514"
+  },
+  "library-zombie-army-4-dead-war": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232371"
+  },
+  "library-alone-in-the-dark-2-1996": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011762"
+  },
+  "library-alone-in-the-dark-the-new-nightmare-2001": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009035"
+  },
+  "library-ape-academy": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004810"
+  },
+  "library-ape-academy-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006482"
+  },
+  "library-ape-escape": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004394"
+  },
+  "library-ape-escape-p": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006481"
+  },
+  "library-ape-escape-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200006"
+  },
+  "library-arc-the-lad-twilight-of-the-spirits": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200308"
+  },
+  "library-armored-core": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010252"
+  },
+  "library-armored-core-master-of-arena": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010298"
+  },
+  "library-armored-core-project-phantasma": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010297"
+  },
+  "library-atari-flashback-classics-vol-1": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/222943"
+  },
+  "library-atari-flashback-classics-vol-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/222944"
+  },
+  "library-battle-engine-aquila": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013168"
+  },
+  "library-beyond-two-souls": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/200599"
+  },
+  "library-blade-dancer-lineage-of-light": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006483"
+  },
+  "library-blood-omen-2-legacy-of-kain": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011646"
+  },
+  "library-blood-omen-legacy-of-kain": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011076"
+  },
+  "library-cool-boarders": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009298"
+  },
+  "library-crysis-remastered": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10000350"
+  },
+  "library-dark-cloud": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201189"
+  },
+  "library-dark-cloud-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/206958"
+  },
+  "library-daxter": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005947"
+  },
+  "library-deus-ex-the-conspiracy": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013576"
+  },
+  "library-dino-crisis": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005160"
+  },
+  "library-dino-crisis-2": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10018570"
+  },
+  "library-dishonored-definitive-edition": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228538"
+  },
+  "library-disney-s-atlantis-the-lost-empire": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007642"
+  },
+  "library-disneypixar-up": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007630"
+  },
+  "library-disneypixar-wall-e": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007632"
+  },
+  "library-doom-1993": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233884"
+  },
+  "library-doom-3": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234453"
+  },
+  "library-doom-64": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/234454"
+  },
+  "library-doom-ii-classic": {
+    "releaseYear": 2019,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233883"
+  },
+  "library-dropship-united-peace-force": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011397"
+  },
+  "library-echochrome": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004656"
+  },
+  "library-echoshift": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005031"
+  },
+  "library-everybody-s-golf-2-ps1": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004604"
+  },
+  "library-fantavision": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/201538"
+  },
+  "library-forbidden-siren": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010950"
+  },
+  "library-freedom-wars-remastered": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011083"
+  },
+  "library-g-police": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008137"
+  },
+  "library-garou-mark-of-the-wolves": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/208240"
+  },
+  "library-ghosthunter": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010578"
+  },
+  "library-gitaroo-man": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10017591"
+  },
+  "library-god-of-war-iii-remastered": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228618"
+  },
+  "library-gods-eater-burst": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005103"
+  },
+  "library-grandia": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008233"
+  },
+  "library-gravity-crash-portable": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007237"
+  },
+  "library-gravity-rush-remastered": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/226357"
+  },
+  "library-harvest-moon-back-to-nature": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005231"
+  },
+  "library-herc-s-adventures": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007636"
+  },
+  "library-hot-shots-tennis": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/207034"
+  },
+  "library-indiana-jones-and-the-staff-of-kings": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007635"
+  },
+  "library-indigo-prophecy": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/221705"
+  },
+  "library-jak-3": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202184"
+  },
+  "library-jak-and-daxter-the-lost-frontier": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007600"
+  },
+  "library-jak-and-daxter-the-precursor-legacy": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010137"
+  },
+  "library-jak-ii": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202185"
+  },
+  "library-jak-x-combat-racing": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/229131"
+  },
+  "library-jeanne-d-arc": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007464"
+  },
+  "library-jet-rider": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008415"
+  },
+  "library-jet-rider-2": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009010"
+  },
+  "library-jumping-flash": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004413"
+  },
+  "library-key-of-heaven": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005028"
+  },
+  "library-killzone-liberation": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006484"
+  },
+  "library-kinetica": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202368"
+  },
+  "library-kurushi": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004410"
+  },
+  "library-kurushi-final-mental-blocks": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004412"
+  },
+  "library-legacy-of-kain-defiance": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10012698"
+  },
+  "library-lego-star-wars-ii-the-original-trilogy": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007589"
+  },
+  "library-lock-s-quest": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227162"
+  },
+  "library-locoroco-midnight-carnival": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004655"
+  },
+  "library-locoroco-2-remastered": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227869"
+  },
+  "library-locoroco-remastered": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227868"
+  },
+  "library-lumines-remastered": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216665"
+  },
+  "library-medievil-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10009384"
+  },
+  "library-medievil-resurrection": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005032"
+  },
+  "library-mega-man-x-command-mission": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10019857"
+  },
+  "library-metro-redux": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/202806"
+  },
+  "library-mount-blade-warband": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/209608"
+  },
+  "library-mr-moskeeto": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010951"
+  },
+  "library-mr-driller": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005104"
+  },
+  "library-myst-ps1": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008667"
+  },
+  "library-no-heroes-allowed": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005034"
+  },
+  "library-oddworld-abe-s-exoddus-ps1-emulation": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005198"
+  },
+  "library-oddworld-abe-s-oddysee-ps1-emulation": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005197"
+  },
+  "library-okage-shadow-king": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203179"
+  },
+  "library-onimusha-dawn-of-dreams": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10019710"
+  },
+  "library-outcast-second-contact": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227430"
+  },
+  "library-parappa-the-rapper-2": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203521"
+  },
+  "library-patapon-2-remastered": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/235243"
+  },
+  "library-patapon-3": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007599"
+  },
+  "library-patapon-remastered": {
+    "releaseYear": 2017,
+    "releaseSource": "https://store.playstation.com/en-us/concept/227969"
+  },
+  "library-pinball-heroes": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005043"
+  },
+  "library-primal": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203612"
+  },
+  "library-psi-ops-the-mindgate-conspiracy": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10016223"
+  },
+  "library-pursuit-force": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10006276"
+  },
+  "library-pursuit-force-extreme-justice": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005512"
+  },
+  "library-q-bert-rebooted": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203623"
+  },
+  "library-r-type-dimensions-ex": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/233101"
+  },
+  "library-r4-ridge-racer-type-4": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005099"
+  },
+  "library-rainbow-moon": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203873"
+  },
+  "library-rally-cross": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007648"
+  },
+  "library-ratchet-clank-size-matters": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007644"
+  },
+  "library-resident-evil-3-nemesis": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005151"
+  },
+  "library-resident-evil-directors-cut": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005142"
+  },
+  "library-resistance-retribution": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004653"
+  },
+  "library-ridge-racer-2": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005097"
+  },
+  "library-ridge-racer": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10015861"
+  },
+  "library-rise-of-the-kasai": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203685"
+  },
+  "library-riven-ps1": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008668"
+  },
+  "library-rogue-galaxy": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/203705"
+  },
+  "library-rollercoaster-tycoon-3-complete-edition": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10012956"
+  },
+  "library-secret-agent-clank": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007598"
+  },
+  "library-serious-sam-collection": {
+    "releaseYear": 2020,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204506"
+  },
+  "library-skygunner": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011230"
+  },
+  "library-sly-2-band-of-thieves": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010691"
+  },
+  "library-sly-3-honour-among-thieves": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010692"
+  },
+  "library-sly-raccoon": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010296"
+  },
+  "library-soul-reaver-2": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013858"
+  },
+  "library-soulcalibur-iii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10016210"
+  },
+  "library-star-wars-demolition": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004921"
+  },
+  "library-star-wars-episode-i-the-phantom-menace": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004910"
+  },
+  "library-star-wars-rebel-assault-ii-the-hidden-empire": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004922"
+  },
+  "library-star-wars-the-clone-wars": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010584"
+  },
+  "library-star-wars-bounty-hunter-classic-2002": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204269"
+  },
+  "library-star-wars-jedi-starfighter": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204271"
+  },
+  "library-star-wars-racer-revenge": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204268"
+  },
+  "library-strider": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/204227"
+  },
+  "library-summoner-ps2-emulation-2000": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011028"
+  },
+  "library-super-stardust-portable": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004813"
+  },
+  "library-syphon-filter": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004395"
+  },
+  "library-syphon-filter-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004603"
+  },
+  "library-syphon-filter-3": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005946"
+  },
+  "library-syphon-filter-dark-mirror": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004652"
+  },
+  "library-syphon-filter-logan-s-shadow": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004651"
+  },
+  "library-tekken-3": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10015791"
+  },
+  "library-tekken-6": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005101"
+  },
+  "library-tekken-dark-resurrection": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10015859"
+  },
+  "library-tekken2": {
+    "releaseYear": 2022,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005100"
+  },
+  "library-the-last-blade-2": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/216401"
+  },
+  "library-the-last-of-us-left-behind-stand-alone": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228639"
+  },
+  "library-the-last-of-us-remastered": {
+    "releaseYear": 2014,
+    "releaseSource": "https://store.playstation.com/en-us/concept/228638"
+  },
+  "library-the-legend-of-dragoon": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004605"
+  },
+  "library-the-mark-of-kri": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/211634"
+  },
+  "library-the-raven-remastered": {
+    "releaseYear": 2018,
+    "releaseSource": "https://store.playstation.com/en-us/concept/232046"
+  },
+  "library-thrillville": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007618"
+  },
+  "library-thrillville-off-the-rails": {
+    "releaseYear": 2023,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007620"
+  },
+  "library-time-crisis": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10016535"
+  },
+  "library-timesplitters": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011401"
+  },
+  "library-tomb-raider-anniversary": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013616"
+  },
+  "library-tomb-raider-legend": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10010747"
+  },
+  "library-twisted-metal": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008366"
+  },
+  "library-twisted-metal-world-tour": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008368"
+  },
+  "library-twisted-metal-4": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013708"
+  },
+  "library-twisted-metal-iii": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10013707"
+  },
+  "library-uncharted-the-nathan-drake-collection": {
+    "releaseYear": 2015,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205353"
+  },
+  "library-war-of-the-monsters": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011396"
+  },
+  "library-wild-arms": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004409"
+  },
+  "library-wild-arms-2": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10005513"
+  },
+  "library-wild-arms-3": {
+    "releaseYear": 2016,
+    "releaseSource": "https://store.playstation.com/en-us/concept/205307"
+  },
+  "library-wild-arms-4": {
+    "releaseYear": 2026,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10011231"
+  },
+  "library-worms-armageddon-ps1-emulation": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004899"
+  },
+  "library-worms-pinball-ps1-emulation": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10008316"
+  },
+  "library-worms-world-party-ps1-emulation": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004900"
+  },
+  "library-worms-ps1-emulation": {
+    "releaseYear": 2025,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10004898"
+  },
+  "library-2xtreme": {
+    "releaseYear": 2024,
+    "releaseSource": "https://store.playstation.com/en-us/concept/10007645"
+  }
+}

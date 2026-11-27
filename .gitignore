@@ -10,3 +10,5 @@ sw2-ss/
 imports/raw/
 
 Screenshot*.png
+
+__pycache__/
