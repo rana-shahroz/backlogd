@@ -24,7 +24,7 @@ function render(){
  $('#spotlight').hidden=view!=='library'||!!collection;
  $('#spotlight').style.display=view==='library'&&!collection?'':'none';
  const featured=games.find(g=>g.appid===1245620)||games[0];$('#hero-button').disabled=!featured;$('#hero-button').onclick=()=>featured&&openGame(featured.id);
- if(featured){$('#hero-title').textContent=featured.title.toUpperCase();$('.spotlight-label span').textContent=featured.sample?'FEATURED FROM THE PREVIEW':'FROM YOUR LIBRARY';}
+ if(featured){$('#hero-art').src=featured.appid===1245620?'./assets/hero.jpg':safeUrl(featured.cover);$('#hero-art').hidden=!featured.cover;$('#hero-title').textContent=featured.title.toUpperCase();$('.spotlight-label span').textContent=featured.sample?'FEATURED FROM THE PREVIEW':'FROM YOUR LIBRARY';}
  $('#section-title').firstChild.textContent=collection?collection+' ':view==='journal'?'Your timeline ':view==='collections'?'Series & shelves ':view==='wishlist'?'On your radar ':'The collection ';
  const filters=currentFilters(),filtered=filterGames(games,filters);$('#result-count').textContent=filtered.length;
  const hideToolbar=view==='journal'||view==='collections';$('.toolbar').hidden=hideToolbar;$('.toolbar').style.display=hideToolbar?'none':'';
