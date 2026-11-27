@@ -119,3 +119,5 @@ Your exact game title,12.5,20,35,https://howlongtobeat.com/game/123,2026-11-27
 ```
 
 These numbers are illustrative. Metadata-only rows without platform/app ID update matching games only and never add a fictional Steam copy. Leave unknown hours empty. Existing manually entered estimates are preserved; use Edit details to change them.
+
+Deployment runs tests and builds static files, then updates only the `gh-pages` branch of this repository and requests a Pages build. Pages is configured to publish that branch. This avoids the failed Actions artifact lookup; it does not touch the professional website repository.
