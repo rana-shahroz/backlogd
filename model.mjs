@@ -18,7 +18,7 @@ export function normalizeGame(raw){
   collections:(Array.isArray(raw.collections)?raw.collections:String(raw.collections||'').split(';')).map(x=>text(x,100).trim()).filter(Boolean).slice(0,30),
   series:text(raw.series,100),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
   hltb:{main:num(raw.hltb?.main),extra:num(raw.hltb?.extra),complete:num(raw.hltb?.complete)},hltbUrl:safeUrl(text(raw.hltbUrl,1000)),metadataChecked:date(raw.metadataChecked),
-  steamMinutes:num(raw.steamMinutes??raw.playtime_forever),purchaseYear:num(raw.purchaseYear,2100),exclusive:text(raw.exclusive,100),notes:text(raw.notes,20000),
+  steamMinutes:num(raw.steamMinutes??raw.playtime_forever),purchaseYear:num(raw.purchaseYear??raw.purchaseyear,2100),exclusive:text(raw.exclusive,100),notes:text(raw.notes,20000),
   sample:raw.sample===true,addedAt:text(raw.addedAt||new Date().toISOString(),40),
   playthroughs:(Array.isArray(raw.playthroughs)?raw.playthroughs:[]).slice(0,1000).map(p=>({id:text(p.id||uid(),100),platform:PLATFORMS.includes(p.platform)?p.platform:'Steam',start:date(p.start),end:date(p.end),hours:num(p.hours),rating:num(p.rating,10),notes:text(p.notes,20000)}))};
 }

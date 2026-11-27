@@ -10,3 +10,5 @@ test('Reject duplicate ids and invalid backup formats',()=>{assert.throws(()=>no
 test('Unsafe URL and HTML imports cannot become markup',()=>{assert.equal(safeUrl('javascript:alert(1)'), '');assert.equal(safeUrl('data:text/html,test'),'');assert.equal(escape('<img onerror="a">'),'&lt;img onerror=&quot;a&quot;&gt;');});
 test('Search includes collections, platform filters include secondary copy',()=>{const a=game({collections:['Favorites'],copies:[{platform:'Steam',ownership:'Digital'},{platform:'PS5',ownership:'Physical'}]});assert.equal(filterGames([a],{q:'favorites',platform:'PS5'}).length,1);assert.equal(filterGames([a],{platform:'Switch 2'}).length,0);});
 test('Invalid ratings/hours normalize to unknown',()=>{const g=game({rating:11,hltb:{main:-1},steamMinutes:'bad'});assert.equal(g.rating,null);assert.equal(g.hltb.main,null);assert.equal(g.steamMinutes,null);});
+
+test('CSV purchase year survives case-insensitive headers',()=>{const {games}=parseImport('title,platform,status,purchaseYear\nNext adventure,PS5,Wishlist,2027\n','wishlist.csv');assert.equal(games[0].purchaseYear,2027);assert.equal(games[0].copies[0].ownership,'Not owned');});
