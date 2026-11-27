@@ -10,11 +10,11 @@ const date=v=>/^\d{4}-\d{2}-\d{2}$/.test(String(v))?String(v):'';
 export function normalizeGame(raw){
  if(!raw||typeof raw!=='object'||!String(raw.title??raw.name??'').trim())throw Error('Every game needs a title.');
  const appid=raw.appid==null?null:Number(raw.appid);
- const copies=Array.isArray(raw.copies)&&raw.copies.length?raw.copies:[{platform:raw.platform||'Steam',ownership:raw.status==='Wishlist'?'Not owned':'Digital'}];
+ const copies=Array.isArray(raw.copies)&&raw.copies.length?raw.copies:[{platform:raw.platform||'Steam',ownership:OWNERSHIP.includes(raw.ownership)?raw.ownership:raw.status==='Wishlist'?'Not owned':'Digital'}];
  return {id:text(raw.id||uid(),100),title:text(raw.title||raw.name,200).trim(),appid:Number.isSafeInteger(appid)&&appid>0?appid:null,
   cover:safeUrl(text(raw.cover,1500)),status:STATUSES.includes(raw.status)?raw.status:'Unsorted',
   copies:copies.slice(0,20).map(c=>({platform:PLATFORMS.includes(c.platform)?c.platform:'Other',ownership:OWNERSHIP.includes(c.ownership)?c.ownership:'Digital'})),
-  playingOn:PLATFORMS.includes(raw.playingOn)?raw.playingOn:copies[0].platform,
+  playingOn:PLATFORMS.includes(raw.playingOn??raw.playingon)?(raw.playingOn??raw.playingon):copies[0].platform,
   collections:(Array.isArray(raw.collections)?raw.collections:String(raw.collections||'').split(';')).map(x=>text(x,100).trim()).filter(Boolean).slice(0,30),
   series:text(raw.series,100),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
   hltb:{main:num(raw.hltb?.main),extra:num(raw.hltb?.extra),complete:num(raw.hltb?.complete)},hltbUrl:safeUrl(text(raw.hltbUrl,1000)),metadataChecked:date(raw.metadataChecked),

@@ -1,3 +1,6 @@
-title,platform,status,collections,series,rating,purchaseYear
-Your physical game,Switch 2,Backlog,Favorites;Weekend,,,
-A future purchase,PS5,Wishlist,,, ,2027
+title,platform,ownership,status,collections,series,rating,purchaseYear,appid,playingOn,notes
+Example Steam game,Steam,Digital,Backlog,Weekend;Favorites,,,,,Steam,
+Example physical game,Switch 2,Physical,Unsorted,,,,,,Switch 2,
+Example purchased PS5 game,PS5,Digital,Finished,,,8,,,PS5,
+Example claimed monthly game,PS5,PS Plus claimed,Backlog,,,,,,PS5,
+Example future purchase,PS5,Not owned,Wishlist,,,,2027,,PS5,

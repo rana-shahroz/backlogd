@@ -37,9 +37,9 @@ Accepted formats:
 
 1. Backlogd v1 JSON backup. Merge by default, or explicitly replace the entire library.
 2. Steam Web API GetOwnedGames JSON (`{"response":{"games":[...]}}`). Name/app ID/playtime are imported. Collections are not available in this payload. No API keys belong in the file.
-3. CSV with `title` (or `name`) and optional `platform`, `status`, `collections`, `series`, `rating`, `purchaseYear`, `cover` columns. Collections use semicolons within the cell. See `examples/import-template.csv`.
+3. CSV with `title` (or `name`) and optional `platform`, `ownership`, `playingOn`, `status`, `collections`, `series`, `rating`, `purchaseYear`, `cover` columns. Collections use semicolons within the cell. See `examples/import-template.csv`.
 
-Supported platforms: Steam, PS5, Switch 2, Switch, Other. Unsupported values become Other. Status: Unsorted, Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Unsorted. The default import ownership is Digital; correct physical/subscription copies in Edit details.
+Supported platforms: Steam, PS5, Switch 2, Switch, Other. Unsupported values become Other. Status: Unsorted, Backlog, Up next, Playing, Paused, Finished, Completed 100%, Dropped, Wishlist. Unsupported or blank status becomes Unsorted. Use the optional ownership column: Digital, Physical, PS Plus catalog, PS Plus claimed, Borrowed, or Not owned. The default is Digital (Not owned for Wishlist). playingOn optionally records the intended play platform.
 
 Screenshots, saved HTML and physical-case photos need conversion before app import; send them to the project assistant rather than uploading them to the app. Do not send Steam/PSN/Nintendo cookies or passwords. A public Steam profile does not guarantee anonymous game-library access.
 
