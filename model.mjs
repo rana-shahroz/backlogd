@@ -1,0 +1,53 @@
+export const STATUSES=['Unsorted','Backlog','Up next','Playing','Paused','Finished','Completed 100%','Dropped','Wishlist'];
+export const PLATFORMS=['Steam','PS5','Switch 2','Switch','Other'];
+export const OWNERSHIP=['Digital','Physical','PS Plus catalog','PS Plus claimed','Borrowed','Not owned'];
+export function uid(){return globalThis.crypto?.randomUUID?.() ?? `g-${Date.now()}-${Math.random().toString(36).slice(2)}`;}
+export function escape(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+export function safeUrl(s){if(!s)return '';try{const u=new URL(s,'https://backlogd.invalid/');return ['https:','http:'].includes(u.protocol)?s:'';}catch{return '';}}
+const text=(v,max=2000)=>String(v??'').slice(0,max);
+const num=(v,max=100000)=> (typeof v==='string'&&!v.trim())||v==null?null:Number.isFinite(Number(v))&&Number(v)>=0&&Number(v)<=max?Number(v):null;
+const date=v=>/^\d{4}-\d{2}-\d{2}$/.test(String(v))?String(v):'';
+export function normalizeGame(raw){
+ if(!raw||typeof raw!=='object'||!String(raw.title??raw.name??'').trim())throw Error('Every game needs a title.');
+ const appid=raw.appid==null?null:Number(raw.appid);
+ const copies=Array.isArray(raw.copies)&&raw.copies.length?raw.copies:[{platform:raw.platform||'Steam',ownership:raw.status==='Wishlist'?'Not owned':'Digital'}];
+ return {id:text(raw.id||uid(),100),title:text(raw.title||raw.name,200).trim(),appid:Number.isSafeInteger(appid)&&appid>0?appid:null,
+  cover:safeUrl(text(raw.cover,1500)),status:STATUSES.includes(raw.status)?raw.status:'Unsorted',
+  copies:copies.slice(0,20).map(c=>({platform:PLATFORMS.includes(c.platform)?c.platform:'Other',ownership:OWNERSHIP.includes(c.ownership)?c.ownership:'Digital'})),
+  playingOn:PLATFORMS.includes(raw.playingOn)?raw.playingOn:copies[0].platform,
+  collections:(Array.isArray(raw.collections)?raw.collections:String(raw.collections||'').split(';')).map(x=>text(x,100).trim()).filter(Boolean).slice(0,30),
+  series:text(raw.series,100),rating:num(raw.rating,10),metacritic:num(raw.metacritic,100),metacriticPlatform:text(raw.metacriticPlatform,60),metacriticUrl:safeUrl(text(raw.metacriticUrl,1000)),
+  hltb:{main:num(raw.hltb?.main),extra:num(raw.hltb?.extra),complete:num(raw.hltb?.complete)},hltbUrl:safeUrl(text(raw.hltbUrl,1000)),metadataChecked:date(raw.metadataChecked),
+  steamMinutes:num(raw.steamMinutes??raw.playtime_forever),purchaseYear:num(raw.purchaseYear,2100),exclusive:text(raw.exclusive,100),notes:text(raw.notes,20000),
+  sample:raw.sample===true,addedAt:text(raw.addedAt||new Date().toISOString(),40),
+  playthroughs:(Array.isArray(raw.playthroughs)?raw.playthroughs:[]).slice(0,1000).map(p=>({id:text(p.id||uid(),100),platform:PLATFORMS.includes(p.platform)?p.platform:'Steam',start:date(p.start),end:date(p.end),hours:num(p.hours),rating:num(p.rating,10),notes:text(p.notes,20000)}))};
+}
+export function normalizeLibrary(raw){
+ if(raw?.version!==1||!Array.isArray(raw.games))throw Error('Not a Backlogd v1 backup.');
+ if(raw.games.length>10000)throw Error('Import is limited to 10,000 games.');
+ const games=raw.games.map(normalizeGame);if(new Set(games.map(g=>g.id)).size!==games.length)throw Error('Duplicate game IDs in backup.');
+ return {version:1,games};
+}
+export function filterGames(games,{q='',platform='',status='',view='library',collection='',sort='title'}={}){
+ const query=q.toLowerCase().trim();let out=games.filter(g=>(!query||[g.title,g.series,...g.collections].join(' ').toLowerCase().includes(query))&&(!platform||g.copies.some(c=>c.platform===platform))&&(!status||g.status===status)&&(!collection||g.collections.includes(collection)||g.series===collection)&&(view!=='up-next'||g.status==='Up next')&&(view!=='wishlist'||g.status==='Wishlist'));
+ return out.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1)||a.title.localeCompare(b.title):sort==='length'?(a.hltb.main??Infinity)-(b.hltb.main??Infinity)||a.title.localeCompare(b.title):sort==='recent'?b.addedAt.localeCompare(a.addedAt):a.title.localeCompare(b.title));
+}
+export function parseCSV(s){
+ const rows=[];let row=[],cell='',quote=false;for(let i=0;i<s.length;i++){const c=s[i];if(c==='"'){if(quote&&s[i+1]==='"'){cell+='"';i++;}else quote=!quote;}else if(c===','&&!quote){row.push(cell);cell='';}else if((c==='\n'||c==='\r')&&!quote){if(c==='\r'&&s[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell='';}else cell+=c;}
+ if(quote)throw Error('Unclosed quote in CSV.');row.push(cell);if(row.some(x=>x.trim()))rows.push(row);if(rows.length<2)throw Error('CSV needs headers and at least one game.');
+ const headers=rows.shift().map(h=>h.trim().toLowerCase().replace(/^\uFEFF/,''));if(!headers.includes('title')&&!headers.includes('name'))throw Error('CSV needs a title column.');
+ return rows.map(r=>Object.fromEntries(headers.map((h,i)=>[h,r[i]||''])));
+}
+export function parseImport(content,filename){
+ let records,backup=false;if(filename.toLowerCase().endsWith('.csv'))records=parseCSV(content);else{const data=JSON.parse(content);if(data.version===1&&Array.isArray(data.games)){return {games:normalizeLibrary(data).games,backup:true};}records=data.response?.games??data.games??(Array.isArray(data)?data:null);}
+ if(!Array.isArray(records)||!records.length)throw Error('No games found. Use a Backlogd backup, Steam API JSON, or CSV with a title column.');
+ if(records.length>10000)throw Error('Import is limited to 10,000 games.');
+ return {backup,games:records.map(r=>normalizeGame({...r,id:r.id||(r.appid?`steam-${r.appid}`:uid()),cover:r.cover||(r.appid?`https://cdn.akamai.steamstatic.com/steam/apps/${Number(r.appid)}/library_600x900_2x.jpg`:''),sample:false}))};
+}
+export function mergeGames(existing,incoming,removeSamples=false){
+ const out=existing.filter(g=>!(removeSamples&&g.sample)).map(g=>structuredClone(g));let added=0,skipped=0;
+ for(const game of incoming){const match=out.find(g=>g.id===game.id||(game.appid&&g.appid===game.appid)||g.title.toLowerCase()===game.title.toLowerCase());
+ if(match){for(const c of game.copies)if(!match.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership))match.copies.push(c);if(game.steamMinutes!=null)match.steamMinutes=game.steamMinutes;skipped++;}
+ else{out.push(structuredClone(game));added++;}}
+ return {games:out,added,skipped};
+}

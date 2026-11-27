@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "demo-1245620",
+      "appid": 1245620,
+      "title": "ELDEN RING",
+      "cover": "./assets/1245620.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Elden Ring",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1086940",
+      "appid": 1086940,
+      "title": "Baldur\u2019s Gate 3",
+      "cover": "./assets/1086940.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Baldur\u2019s Gate",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1145360",
+      "appid": 1145360,
+      "title": "Hades",
+      "cover": "./assets/1145360.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Hades",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-367520",
+      "appid": 367520,
+      "title": "Hollow Knight",
+      "cover": "./assets/367520.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Hollow Knight",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1091500",
+      "appid": 1091500,
+      "title": "Cyberpunk 2077",
+      "cover": "./assets/1091500.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Cyberpunk",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-292030",
+      "appid": 292030,
+      "title": "The Witcher 3: Wild Hunt",
+      "cover": "./assets/292030.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "The Witcher",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1174180",
+      "appid": 1174180,
+      "title": "Red Dead Redemption 2",
+      "cover": "./assets/1174180.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Red Dead Redemption",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-413150",
+      "appid": 413150,
+      "title": "Stardew Valley",
+      "cover": "./assets/413150.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-620",
+      "appid": 620,
+      "title": "Portal 2",
+      "cover": "./assets/620.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Portal",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-105600",
+      "appid": 105600,
+      "title": "Terraria",
+      "cover": "./assets/105600.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-504230",
+      "appid": 504230,
+      "title": "Celeste",
+      "cover": "./assets/504230.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-814380",
+      "appid": 814380,
+      "title": "Sekiro: Shadows Die Twice",
+      "cover": "./assets/814380.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-374320",
+      "appid": 374320,
+      "title": "DARK SOULS III",
+      "cover": "./assets/374320.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Dark Souls",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-570",
+      "appid": 570,
+      "title": "Dota 2",
+      "cover": "./assets/570.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-548430",
+      "appid": 548430,
+      "title": "Deep Rock Galactic",
+      "cover": "./assets/548430.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-990080",
+      "appid": 990080,
+      "title": "Hogwarts Legacy",
+      "cover": "./assets/990080.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Wizarding World",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1593500",
+      "appid": 1593500,
+      "title": "God of War",
+      "cover": "./assets/1593500.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "God of War",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1817070",
+      "appid": 1817070,
+      "title": "Marvel\u2019s Spider-Man Remastered",
+      "cover": "./assets/1817070.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Marvel\u2019s Spider-Man",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-1151640",
+      "appid": 1151640,
+      "title": "Horizon Zero Dawn",
+      "cover": "./assets/1151640.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Horizon",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "demo-582010",
+      "appid": 582010,
+      "title": "Monster Hunter: World",
+      "cover": "./assets/582010.jpg",
+      "status": "Unsorted",
+      "copies": [
+        {
+          "platform": "Steam",
+          "ownership": "Digital"
+        }
+      ],
+      "playingOn": "Steam",
+      "collections": [],
+      "series": "Monster Hunter",
+      "sample": true,
+      "addedAt": "2026-11-27T00:00:00.000Z"
+    }
+  ]
+}
