@@ -82,7 +82,7 @@ Free-plan limits and idle pausing can change. As checked on 2026-11-27, Supabase
 
 ## Publishing
 
-The workflow deploys `dist/` to a separate GitHub Pages project, **not** the professional homepage repository. Public project repositories can use GitHub Pages without a paid plan. Enable Pages with GitHub Actions as its source. The project route is `/backlogd/`; moving to `/games/` can be a later deployment change.
+The workflow deploys `dist/` to a separate GitHub Pages project, **not** the professional homepage repository. Public project repositories can use GitHub Pages without a paid plan. Pages publishes from the root of the `gh-pages` branch; the Actions workflow updates that branch after tests pass. The project route is `/backlogd/`; moving to `/games/` can be a later deployment change.
 
 The page has `noindex,nofollow` and no link from the professional homepage. Those are discoverability hints, not access control. This app has no artificial client-side password wall.
 
