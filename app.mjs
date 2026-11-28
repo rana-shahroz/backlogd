@@ -105,3 +105,7 @@ window.addEventListener('storage',evt=>{if(evt.key===KEY){try{library=normalizeL
 try{const savedSort=localStorage.getItem('backlogd-sort');if([...$('#sort').options].some(o=>o.value===savedSort))$('#sort').value=savedSort;}catch{}
 if(!storageRecovery){const reset=localStorage.getItem(PRESENTATION)!=='done';const base=reset?mergeCurated(library.games,normalizeLibrary(seed).games):library.games;const enriched=upgradePresentation(enrichMetadata(base,normalizeLibrary(seed).games),normalizeLibrary(seed).games,reset);if(JSON.stringify(enriched)!==JSON.stringify(library.games)){if(reset)localStorage.setItem(KEY+'-before-presentation-v2',JSON.stringify(library));if(persist({version:1,games:enriched}))localStorage.setItem(PRESENTATION,'done');}else localStorage.setItem(PRESENTATION,'done');}
 render();
+
+// Stable links for exported personal-library shortcuts.
+const linkedGame=new URLSearchParams(location.search).get("game");
+if(linkedGame&&library.games.some(g=>g.id===linkedGame))openGame(linkedGame);
