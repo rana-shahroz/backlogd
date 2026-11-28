@@ -1,19 +1,54 @@
 {
-  "games": 841,
-  "copies": 1210,
-  "observations": 1213,
+  "games": 880,
+  "copies": 1319,
+  "observations": 1321,
   "steam_tiles": 187,
   "excluded_demos": [
     {
+      "title": "DIGITAL CONTENT VIEWER",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 5, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+    },
+    {
+      "title": "Romancing SaGa 2: Revenge of the Seven Demo",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 5, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+    },
+    {
+      "title": "Echoes of Aincrad Demo Version",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 7, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+    },
+    {
+      "title": "PERSONA 3 RELOAD DIGITAL ART BOOK",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 7, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+    },
+    {
+      "title": "PERSONA 3 RELOAD DIGITAL ORIGINAL SOUNDTRACK",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 7, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+    },
+    {
+      "title": "PERSONA 3 RELOAD DIGITAL ART BOOK",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 7, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+    },
+    {
+      "title": "PERSONA 3 RELOAD DIGITAL ORIGINAL SOUNDTRACK",
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 7, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+    },
+    {
       "title": "FINAL FANTASY XVI DEMO",
-      "reason": "Explicit demo; not full-game ownership.",
-      "source": "PlayStation screenshot 6, row 10 (2026-11-26)"
+      "reason": "Demo or non-game bonus content; not a full game.",
+      "source": "PlayStation screenshot 16, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
     }
   ],
   "platform_games": {
     "Steam": 187,
-    "PS4": 546,
-    "PS5": 387,
+    "PS4": 574,
+    "PS5": 428,
     "Switch": 14,
     "Switch 2": 10
   },
@@ -22,7 +57,7 @@
   "completed_imported": 37,
   "played_imported": 0,
   "playing_imported": 0,
-  "backlog_imported": 804,
+  "backlog_imported": 843,
   "psplus_catalog_games": 619,
   "ratings_imported": 0,
   "backloggd_status": "User-confirmed 37 Finished; remaining entries in Backlog. No ratings visible. Web profile remains blocked by bot challenge."

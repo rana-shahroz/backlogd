@@ -128,7 +128,7 @@
   },
   "marvel-s-spider-man-remastered": {
     "cover": "./assets/library/hd-marvel-s-spider-man-remastered.jpg",
-    "source": "Cover artwork: exact Steam store title match Marvel’s Spider-Man Remastered at https://store.steampowered.com/app/1817070/ (artwork only; no ownership inference)",
+    "source": "Cover artwork: exact Steam store title match Marvel\u2019s Spider-Man Remastered at https://store.steampowered.com/app/1817070/ (artwork only; no ownership inference)",
     "replace": true,
     "width": 600,
     "height": 900
@@ -177,7 +177,7 @@
   },
   "darkest-dungeon-ii": {
     "cover": "./assets/library/hd-darkest-dungeon-ii.jpg",
-    "source": "Cover artwork: exact Steam store title match Darkest Dungeon® II at https://store.steampowered.com/app/1940340/ (artwork only; no ownership inference)",
+    "source": "Cover artwork: exact Steam store title match Darkest Dungeon\u00ae II at https://store.steampowered.com/app/1940340/ (artwork only; no ownership inference)",
     "replace": true,
     "width": 600,
     "height": 900
@@ -198,7 +198,7 @@
   },
   "call-of-cthulhu": {
     "cover": "./assets/library/hd-call-of-cthulhu.jpg",
-    "source": "Cover artwork: exact Steam store title match Call of Cthulhu® at https://store.steampowered.com/app/399810/ (artwork only; no ownership inference)",
+    "source": "Cover artwork: exact Steam store title match Call of Cthulhu\u00ae at https://store.steampowered.com/app/399810/ (artwork only; no ownership inference)",
     "replace": true,
     "width": 600,
     "height": 900
@@ -331,7 +331,7 @@
   },
   "sid-meier-s-civilization-vi": {
     "cover": "./assets/library/hd-sid-meier-s-civilization-vi.jpg",
-    "source": "Cover artwork: exact Steam store title match Sid Meier’s Civilization® VI at https://store.steampowered.com/app/289070/ (artwork only; no ownership inference)",
+    "source": "Cover artwork: exact Steam store title match Sid Meier\u2019s Civilization\u00ae VI at https://store.steampowered.com/app/289070/ (artwork only; no ownership inference)",
     "replace": true,
     "width": 600,
     "height": 900
@@ -5220,5 +5220,291 @@
     "width": 600,
     "height": 900,
     "steamArtAppid": 7000
+  },
+  "kingdom-hearts-hd-1-5-2-5-remix": {
+    "cover": "./assets/covers/kingdom-hearts-hd-1-5-2-5-remix-cloud-version.webp",
+    "source": "Representative same-game artwork reused from KINGDOM HEARTS - HD 1.5 + 2.5 ReMIX (Cloud Version); platform edition retained independently.",
+    "replace": true
+  },
+  "kingdom-hearts-iii-re-mind": {
+    "cover": "./assets/covers/kingdom-hearts-iii-re-mind-cloud-version.webp",
+    "source": "Representative same-game artwork reused from KINGDOM HEARTS III + Re Mind (Cloud Version); platform edition retained independently.",
+    "replace": true
+  },
+  "final-fantasy-xv": {
+    "cover": "./assets/covers/final-fantasy-xv-windows-edition.jpg",
+    "source": "Representative same-game artwork reused from FINAL FANTASY XV WINDOWS EDITION; platform edition retained independently.",
+    "replace": true
+  },
+  "nier-automata": {
+    "cover": "./assets/covers/nier-automata-game-of-the-yorha-edition.webp",
+    "source": "Representative same-game artwork reused from NieR:Automata - Game of the YoRHa Edition; platform edition retained independently.",
+    "replace": true
+  },
+  "dragon-age-inquisition": {
+    "cover": "./assets/covers/dragon-age-inquisition-game-of-the-year-edition.webp",
+    "source": "Representative same-game artwork reused from Dragon Age: Inquisition - Game of the Year Edition; platform edition retained independently.",
+    "replace": true
+  },
+  "kingdom-hearts-hd-2-8-final-chapter-prologue": {
+    "cover": "./assets/covers/kingdom-hearts-hd-2-8-final-chapter-prologue-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2552440/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552440/library_600x900_2x.jpg?t=1791479424",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2552440
+  },
+  "warhammer-survivors": {
+    "cover": "./assets/covers/warhammer-survivors-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/3669620/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3669620/fa4dd38e50c9ad0d107887ae3bc7a1e6c3cd7cba/library_capsule_2x.jpg?t=1795783362",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 3669620
+  },
+  "monster-train-2": {
+    "cover": "./assets/covers/monster-train-2-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2742830/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2742830/31030af53f318f6a06566ba3bcb8723b006fd45f/library_600x900_2x.jpg?t=1794332813",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2742830
+  },
+  "tomb-raider-iv-vi-remastered": {
+    "cover": "./assets/covers/tomb-raider-iv-vi-remastered-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2525380/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2525380/library_600x900_2x.jpg?t=1788752633",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2525380
+  },
+  "dead-island-2": {
+    "cover": "./assets/covers/dead-island-2-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/934700/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/934700/library_600x900_2x.jpg?t=1790170542",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 934700
+  },
+  "f1-25": {
+    "cover": "./assets/covers/f1-25-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/3059520/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3059520/660d69e1717e93fcabc23f85100d123892ace85c/library_capsule_2x.jpg?t=1786646076",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 3059520
+  },
+  "earth-defense-force-world-brothers-2": {
+    "cover": "./assets/covers/earth-defense-force-world-brothers-2-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2370170/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2370170/library_600x900_2x.jpg?t=1782116115",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2370170
+  },
+  "hunt-showdown-1896": {
+    "cover": "./assets/covers/hunt-showdown-1896-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/594650/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594650/library_600x900_2x.jpg?t=1791385253",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 594650
+  },
+  "monster-hunter-world-iceborne": {
+    "cover": "./assets/covers/monster-hunter-world-iceborne-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1118010/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118010/capsule_616x353.jpg?t=1727684185",
+    "replace": true,
+    "width": 616,
+    "height": 353,
+    "steamArtAppid": 1118010
+  },
+  "chained-echoes": {
+    "cover": "./assets/covers/chained-echoes-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1229240/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1229240/library_600x900_2x.jpg?t=1788522273",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1229240
+  },
+  "wobbly-life": {
+    "cover": "./assets/covers/wobbly-life-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1211020/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1211020/library_600x900_2x.jpg?t=1795168940",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1211020
+  },
+  "wuthering-waves": {
+    "cover": "./assets/covers/wuthering-waves-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/3513350/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/075494dcac9d43280880c549c9c0c783020ae7e1/library_capsule_2x.jpg?t=1794439536",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 3513350
+  },
+  "signalis": {
+    "cover": "./assets/covers/signalis-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1262350/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1262350/library_600x900_2x.jpg?t=1773697315",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1262350
+  },
+  "big-walk": {
+    "cover": "./assets/covers/big-walk-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1478500/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/5ce4747b1a7c3f3431fefd16976ce4316ac3615e/library_capsule_2x.jpg?t=1785911674",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1478500
+  },
+  "tales-of-arise": {
+    "cover": "./assets/covers/tales-of-arise-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/740130/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/740130/960b6585abd4d02af0ca81733e0859b25e918f4b/library_capsule_2x.jpg?t=1783413316",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 740130
+  },
+  "what-remains-of-edith-finch": {
+    "cover": "./assets/covers/what-remains-of-edith-finch-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/501300/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/501300/library_600x900_2x.jpg?t=1785424558",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 501300
+  },
+  "eternights": {
+    "cover": "./assets/covers/eternights-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1402110/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1402110/library_600x900_2x.jpg?t=1759232313",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1402110
+  },
+  "romancing-saga-2-revenge-of-the-seven": {
+    "cover": "./assets/covers/romancing-saga-2-revenge-of-the-seven-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2455640/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2455640/library_600x900_2x.jpg?t=1777013886",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2455640
+  },
+  "shin-megami-tensei-v-vengeance": {
+    "cover": "./assets/covers/shin-megami-tensei-v-vengeance-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1875830/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1875830/library_600x900_2x.jpg?t=1763530264",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1875830
+  },
+  "crosscode": {
+    "cover": "./assets/covers/crosscode-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/368340/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/368340/library_600x900_2x.jpg?t=1788522282",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 368340
+  },
+  "call-of-duty-modern-warfare-iii-2023": {
+    "cover": "./assets/covers/call-of-duty-modern-warfare-iii-2023-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/3595270/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3595270/a3070fe258d1e2a0232aad783d34f927629dbd21/library_capsule_2x.jpg?t=1778886604",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 3595270
+  },
+  "for-the-king-ii": {
+    "cover": "./assets/covers/for-the-king-ii-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1676840/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1676840/library_600x900_2x.jpg?t=1794248102",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1676840
+  },
+  "1000xresist": {
+    "cover": "./assets/covers/1000xresist-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1675830/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1675830/library_600x900_2x.jpg?t=1795802669",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1675830
+  },
+  "tales-of-xillia-remastered": {
+    "cover": "./assets/covers/tales-of-xillia-remastered-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2246670/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246670/a325615d056c5bd8ef322feee10bc78be182f0a4/library_600x900_2x.jpg?t=1766734223",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2246670
+  },
+  "tales-of-berseria-remastered": {
+    "cover": "./assets/covers/tales-of-berseria-remastered-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2331020/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2331020/d2e776224505a6d108368537bac65a09fb9e40e7/library_capsule_2x.jpg?t=1773200891",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2331020
+  },
+  "far-cry-6": {
+    "cover": "./assets/covers/far-cry-6-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/2369390/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2369390/library_600x900_2x.jpg?t=1793372616",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 2369390
+  },
+  "zenless-zone-zero": {
+    "cover": "./assets/covers/zenless-zone-zero-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/4162040/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4162040/bae92fe95e33651e06bf6fdaa877bcf44ac11918/library_capsule_2x.jpg?t=1792533213",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 4162040
+  },
+  "bleach-rebirth-of-souls": {
+    "cover": "./assets/covers/bleach-rebirth-of-souls-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/1689620/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1689620/8b2b068d9a881f09b152f06f28d9d1ee61d99ed8/library_600x900_2x.jpg?t=1765454766",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 1689620
+  },
+  "warhammer-chaosbane-slayer-edition": {
+    "cover": "./assets/covers/warhammer-chaosbane-slayer-edition-full.webp",
+    "source": "Original Steam store artwork: https://store.steampowered.com/app/774241/ (artwork only; no ownership inference)",
+    "imageUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/774241/library_600x900_2x.jpg?t=1778175102",
+    "replace": true,
+    "width": 600,
+    "height": 900,
+    "steamArtAppid": 774241
   }
 }

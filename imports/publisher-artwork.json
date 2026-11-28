@@ -94,5 +94,61 @@
     "width": 600,
     "height": 900,
     "replace": true
+  },
+  "13-sentinels-aegis-rim": {
+    "cover": "./assets/covers/13-sentinels-aegis-rim-publisher.webp",
+    "source": "https://store.playstation.com/en-us/concept/233095/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202103/0516/2NTRiFSg68lu54YbUMWgYv2w.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "catherine-full-body": {
+    "cover": "./assets/covers/catherine-full-body-publisher.webp",
+    "source": "https://store.playstation.com/en-us/product/UP2611-CUSA14836_00-CATHERINEFBUS009/",
+    "imageUrl": "https://image.api.playstation.com/cdn/UP2611/CUSA14836_00/vwBWM2cSByMTN05ob5pbtbVTdx8W7mW1.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "alan-wake-2": {
+    "cover": "./assets/covers/alan-wake-2-publisher.webp",
+    "source": "https://www.playstation.com/en-us/games/alan-wake-2/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2420/2b117db6108244a85769f8009df39f8006b226d8a2831b3a.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "alan-wake-remastered": {
+    "cover": "./assets/covers/alan-wake-remastered-publisher.webp",
+    "source": "https://www.playstation.com/en-us/games/alan-wake-remastered/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/img/rnd/202109/2709/wMyl8RQ9Tvi99wjgPPEBGVyX.png",
+    "width": 1024,
+    "height": 1024,
+    "replace": true
+  },
+  "zenless-zone-zero": {
+    "cover": "./assets/covers/zenless-zone-zero-publisher.webp",
+    "source": "https://www.playstation.com/en-us/games/zenless-zone-zero/",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/1406/d49402c271539cba203f446395138d5f3689647e2fc30abd.png",
+    "width": 1024,
+    "height": 1024,
+    "replace": true
+  },
+  "crimson-desert-enhanced": {
+    "cover": "./assets/covers/crimson-desert-enhanced-publisher.webp",
+    "source": "https://store.playstation.com/en-us/concept/10002363",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202603/1311/7f6eac305ef26d5fd7c6fd34800d38df8975177d0333fc13.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
+  },
+  "nte": {
+    "cover": "./assets/covers/nte-publisher.webp",
+    "source": "https://store.playstation.com/en-us/product/UB1244-PPSA26558_00-PWRDNTEGB0000000",
+    "imageUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202610/0908/e665ed6098027ca74647e281e73d28a2aa293cf047e58058.jpg",
+    "width": 3840,
+    "height": 2160,
+    "replace": true
   }
 }

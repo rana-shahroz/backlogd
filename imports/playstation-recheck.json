@@ -1,0 +1,28 @@
+{
+  "review_date": "2026-11-28",
+  "screenshots": 16,
+  "rows_per_screenshot": {
+    "1": 14,
+    "2": 10,
+    "3": 14,
+    "4": 10,
+    "5": 14,
+    "6": 10,
+    "7": 14,
+    "8": 10,
+    "9": 14,
+    "10": 10,
+    "11": 14,
+    "12": 10,
+    "13": 14,
+    "14": 10,
+    "15": 14,
+    "16": 10
+  },
+  "visible_rows": 192,
+  "excluded_demo_bonus_rows": 8,
+  "repeated_rows": 2,
+  "unique_full_game_platform_copies": 182,
+  "unique_full_game_titles": 134,
+  "ownership": "All screenshot games are Digital (owned) per explicit user confirmation, independent of visible PS Plus badge."
+}

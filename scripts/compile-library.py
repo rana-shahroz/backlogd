@@ -51,18 +51,19 @@ for page,(block,path) in enumerate(zip(blocks,steam_files),1):
   if 'Free Trial' in title:note='Playable free trial, explicitly included at user request. Not ownership of the paid game or its expansions.'
   add(title,'Steam','Free trial' if 'Free Trial' in title else 'Library access',src,'',note)
 # PS list has row heights of approximately 80 px. Duplicate visible rows are deduplicated as copies.
-psfiles=sorted((ROOT/'psn-ss').glob('*.png'));assert len(psfiles)==6
+psfiles=sorted((ROOT/'psn-ss').glob('*.png'));assert len(psfiles)==16
 for line in (ROOT/'imports/playstation-transcription.tsv').read_text().splitlines():
  if not line or line.startswith('#'):continue
  page,row,title,platform,plus=line.split('|');page=int(page);row=int(row)
- src=f'PlayStation screenshot {page}, row {row} ({SOURCE_DATE})'
- if title.endswith('DEMO'):excluded.append({'title':title,'reason':'Explicit demo; not full-game ownership.','source':src});continue
- note='PS Plus badge visible. Catalog versus claimed monthly entitlement and current availability are not verified.' if plus=='yes' else 'Visible in the PlayStation library without a PS Plus badge. Purchase versus another entitlement is not independently verified.'
+ src=f'PlayStation screenshot {page}, row {row} ({SOURCE_DATE}); file: {psfiles[page-1].name}'
+ if re.search(r'\bdemo\b|DIGITAL CONTENT VIEWER|DIGITAL ART BOOK|DIGITAL ORIGINAL SOUNDTRACK',title,re.I):excluded.append({'title':title,'reason':'Demo or non-game bonus content; not a full game.','source':src});continue
+ note='User confirms on 2026-11-28: treat all PlayStation screenshot games as purchased/owned, including PS Plus-badged entries. Screenshot PS Plus badge: '+plus+'. Badge is retained as source evidence, not used to downgrade ownership.'
  if title=='Ghost of Tsushima DIRECTOR\'S CUT':note+=' Screenshot title says Ghost of Tsushima; Director’s Cut edition is not verified.'
  if title=='The Elder Scrolls V: Skyrim Special Edition':note+=' Screenshot title says Skyrim; Special Edition versus Anniversary upgrade is not verified.'
  if title=='The Witcher 3: Wild Hunt':note+=' PS4 label: Complete Edition; PS5 label: Remastered. Grouped as platform versions of the same game.'
- if title=='EA SPORTS FC 26':note+=' Two identical PS5 rows in screenshot 6 were consolidated.'
- add(title,platform,'PS Plus (unverified)' if plus=='yes' else 'Library access',src,'',note)
+ if title=='EA SPORTS FC 26':note+=' Re-read 2026-11-28: screenshot 16 row 5 is PS4; row 6 is PS5. Previous transcription incorrectly labelled row 5 PS5.'
+ g=add(title,platform,'Digital',src,'',note)
+ g['sources']=list(dict.fromkeys(g['sources']+['User confirms PlayStation screenshot games are owned, including PS Plus badges (2026-11-28)']))
 # Nintendo home tiles are evidence of library presence, not native generation/edition in all cases.
 rects=[(18,18,135,158),(151,18,269,158),(285,18,402,158),(417,18,535,158),(550,43,666,133),(18,205,135,296),(151,205,269,296),(285,205,402,296),(417,205,535,296),(550,180,666,321),(18,342,135,482)]
 for line in (ROOT/'imports/nintendo-transcription.tsv').read_text().splitlines():
@@ -140,7 +141,7 @@ release_file=ROOT/'imports/release-years.json'
 if release_file.exists():
  for g in games.values():g.update(json.loads(release_file.read_text()).get(g['id'],{}))
 
-result={'version':1,'datasetRevision':'library-import-2026-11-27-v2','games':list(games.values()),'collectionArtwork':json.loads((ROOT/'imports/collection-artwork.json').read_text()) if (ROOT/'imports/collection-artwork.json').exists() else {}}
+result={'version':1,'datasetRevision':'library-import-2026-11-28-v4','games':list(games.values()),'collectionArtwork':json.loads((ROOT/'imports/collection-artwork.json').read_text()) if (ROOT/'imports/collection-artwork.json').exists() else {}}
 (ROOT/'seed.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'imports/library-import.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
 (ROOT/'imports/observations.json').write_text(json.dumps(observations,ensure_ascii=False,indent=2)+'\n')

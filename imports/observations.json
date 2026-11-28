@@ -1122,430 +1122,1108 @@
     "source": "Steam screenshot 5, row 3, column 5 (2026-11-26)"
   },
   {
+    "title": "Crimson Desert Enhanced",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Hell Let Loose",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "DRAGON QUEST III HD-2D Remake",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Atomfall",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Atomfall",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "DEATH STRANDING 2: ON THE BEACH",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Grand Theft Auto VI",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "KINGDOM HEARTS - HD 1.5 + 2.5 ReMIX",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "KINGDOM HEARTS HD 2.8 Final Chapter Prologue",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "KINGDOM HEARTS III + Re Mind",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Warhammer Survivors",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Monster Train 2",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Tomb Raider IV-VI Remastered",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Tomb Raider IV-VI Remastered",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 1, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.23 PM.png"
+  },
+  {
+    "title": "Dead Island 2",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Dead Island 2",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "F1 25",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "EARTH DEFENSE FORCE: WORLD BROTHERS 2",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "EARTH DEFENSE FORCE: WORLD BROTHERS 2",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Hunt: Showdown 1896",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Fallout 76",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Fallout 76",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "RuneScape: Dragonwilds",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Date Everything!",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 2, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.28 PM.png"
+  },
+  {
+    "title": "Monster Hunter World: Iceborne",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Chained Echoes",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Sniper Elite: Resistance",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Sniper Elite: Resistance",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Wobbly Life",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Wobbly Life",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Forza Horizon 5",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Wuthering Waves",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Vampire Survivors",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Vampire Survivors",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "SIGNALIS",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Dying Light 2 Stay Human",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Dying Light 2 Stay Human",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Big Walk",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 3, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.35 PM.png"
+  },
+  {
+    "title": "Tales of Arise",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Tales of Arise",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Outer Wilds",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Outer Wilds",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Riders Republic",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Riders Republic",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Watch Dogs: Legion",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Watch Dogs: Legion",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "What Remains of Edith Finch",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "What Remains of Edith Finch",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 4, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.41 PM.png"
+  },
+  {
+    "title": "Undertale",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Eternights",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Eternights",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Tainted Grail: The Fall of Avalon",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Romancing SaGa 2: Revenge of the Seven",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "FINAL FANTASY VII REBIRTH",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Romancing SaGa 2: Revenge of the Seven",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Hogwarts Legacy",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Shin Megami Tensei V: Vengeance",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "CrossCode",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "CrossCode",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Call of Duty: Modern Warfare III (2023)",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 5, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.49 PM.png"
+  },
+  {
+    "title": "Call of Duty: Modern Warfare III (2023)",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "For The King II",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "For The King II",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "1000xRESIST",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "Tales of Xillia Remastered",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "Assetto Corsa Competizione",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "Assetto Corsa Competizione",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "Farming Simulator 25",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "The Long Dark",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "The Long Dark",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 6, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.10.56 PM.png"
+  },
+  {
+    "title": "Police Simulator: Patrol Officers",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Police Simulator: Patrol Officers",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "For The King",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Persona 3 Reload",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Persona 3 Reload",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Tales of Berseria Remastered",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Kingdom Come: Deliverance",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Kingdom Come: Deliverance",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "Skull and Bones",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 7, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.03 PM.png"
+  },
+  {
+    "title": "FINAL FANTASY VII REMAKE",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "SHADOW OF THE COLOSSUS",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "Far Cry 6",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "Far Cry 6",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "Zenless Zone Zero",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "FINAL FANTASY XV",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "NieR:Automata",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "13 Sentinels: Aegis Rim",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "BLEACH Rebirth of Souls",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 8, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.11 PM.png"
+  },
+  {
+    "title": "BLEACH Rebirth of Souls",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Catherine: Full Body",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Cat Quest III",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Cat Quest III",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Cat Quest II",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Star Wars Outlaws",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Warhammer: Chaosbane - Slayer Edition",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Assassin's Creed Valhalla",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Assassin's Creed Valhalla",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Cat Quest",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Warhammer 40,000: Space Marine 2",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "NTE",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Alan Wake 2",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Divinity: Original Sin 2 - Definitive Edition",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 9, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.19 PM.png"
+  },
+  {
+    "title": "Divinity: Original Sin 2 - Definitive Edition",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Divinity: Original Sin - Enhanced Edition",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Where Winds Meet",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Marvel Rivals",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Yakuza 0 Director's Cut",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "FINAL FANTASY XVI",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Alan Wake Remastered",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Alan Wake Remastered",
+    "platform": "PS5",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Dragon Age: Inquisition",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
+    "title": "Resident Evil 2 (2019)",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 10, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.25 PM.png"
+  },
+  {
     "title": "Resident Evil 3 (2020)",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Resident Evil Resistance",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Resident Evil 4 (2023)",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Resident Evil 3 (2020)",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Resident Evil 2 (2019)",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 5 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Resident Evil 4 (2023)",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Sakura Wars",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "One Piece Odyssey",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "One Piece Odyssey",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Red Dead Redemption 2",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 10 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "The Witcher 3: Wild Hunt",
     "platform": "PS4",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 11 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "The Witcher 3: Wild Hunt",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 12 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Trails in the Sky 1st Chapter",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 1, row 13 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Persona 5 Royal",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 1, row 14 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 11, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.35 PM.png"
   },
   {
     "title": "Pathfinder: Wrath of the Righteous",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Pathfinder: Wrath of the Righteous",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Pacific Drive",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Monster Hunter Stories 2: Wings of Ruin",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Melty Blood: Type Lumina",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 5 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Marvel's Spider-Man Remastered",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "INDIKA",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Hogwarts Legacy",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Heavy Rain",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Granblue Fantasy: Relink",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 2, row 10 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 12, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.41 PM.png"
   },
   {
     "title": "Granblue Fantasy: Relink",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Ghost of Tsushima DIRECTOR'S CUT",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Ghost of Tsushima DIRECTOR'S CUT",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Fate/Samurai Remnant",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Fate/Samurai Remnant",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 5 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Fallout 4",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Fallout 4",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Detroit: Become Human",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Demon's Souls (2020)",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "DEATH STRANDING DIRECTOR'S CUT",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 10 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Darkest Dungeon II",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 11 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Darkest Dungeon II",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 12 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Crime Boss: Rockay City",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 13 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Coral Island",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 3, row 14 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 13, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.48 PM.png"
   },
   {
     "title": "Call of Cthulhu",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "Blue Prince",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "Bloodborne",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "A Space for the Unbound",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "Until Dawn (2024)",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 5 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "The Thaumaturge",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "The Elder Scrolls V: Skyrim Special Edition",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "The Elder Scrolls V: Skyrim Special Edition",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "STORY OF SEASONS: A Wonderful Life",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "Still Wakes the Deep",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 4, row 10 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 14, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.11.54 PM.png"
   },
   {
     "title": "Marathon",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 5, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Stellar Blade",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 5, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Baldur's Gate 3",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 5, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "MindsEye",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "AI: THE SOMNIUM FILES - nirvanA Initiative",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 5 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Metaphor: ReFantazio",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "MLB The Show 26",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Vampire: The Masquerade - Bloodlines 2",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Cyberpunk 2077",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Cyberpunk 2077",
     "platform": "PS5",
-    "ownership": "Library access",
-    "source": "PlayStation screenshot 5, row 10 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 10 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "The Crew Motorfest",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 11 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 11 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "The Crew Motorfest",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 12 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 12 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Grand Theft Auto V",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 13 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 13 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Warhammer 40,000: Darktide",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 5, row 14 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 15, row 14 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.00 PM.png"
   },
   {
     "title": "Grand Theft Auto V",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 1 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 1 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Warhammer 40,000: Darktide",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 2 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 2 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Nickelodeon All-Star Brawl 2",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 3 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 3 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Nickelodeon All-Star Brawl 2",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 4 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 4 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
+  },
+  {
+    "title": "EA SPORTS FC 26",
+    "platform": "PS4",
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 5 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "EA SPORTS FC 26",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 5 (2026-11-26)"
-  },
-  {
-    "title": "EA SPORTS FC 26",
-    "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 6 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 6 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Grounded",
     "platform": "PS4",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 7 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 7 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Grounded",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 8 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 8 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "Clair Obscur: Expedition 33",
     "platform": "PS5",
-    "ownership": "PS Plus (unverified)",
-    "source": "PlayStation screenshot 6, row 9 (2026-11-26)"
+    "ownership": "Digital",
+    "source": "PlayStation screenshot 16, row 9 (2026-11-26); file: Screenshot 2026-11-26 at 10.12.12 PM.png"
   },
   {
     "title": "TSUKIHIME -A piece of blue glass moon-",
@@ -1806,22 +2484,10 @@
     "source": "Backloggd screenshot 1, row 1, column 7 (2026-11-26)"
   },
   {
-    "title": "FINAL FANTASY XVI",
-    "platform": "Unspecified",
-    "ownership": "Unknown",
-    "source": "Backloggd screenshot 1, row 1, column 8 (2026-11-26)"
-  },
-  {
     "title": "Forza Horizon 6",
     "platform": "Unspecified",
     "ownership": "Unknown",
     "source": "Backloggd screenshot 1, row 2, column 1 (2026-11-26)"
-  },
-  {
-    "title": "Vampire Survivors",
-    "platform": "Unspecified",
-    "ownership": "Unknown",
-    "source": "Backloggd screenshot 1, row 2, column 2 (2026-11-26)"
   },
   {
     "title": "Sid Meier's Civilization VI",
@@ -1840,12 +2506,6 @@
     "platform": "Unspecified",
     "ownership": "Unknown",
     "source": "Backloggd screenshot 1, row 2, column 5 (2026-11-26)"
-  },
-  {
-    "title": "Marvel Rivals",
-    "platform": "Unspecified",
-    "ownership": "Unknown",
-    "source": "Backloggd screenshot 1, row 2, column 6 (2026-11-26)"
   },
   {
     "title": "Frostpunk",
@@ -1908,12 +2568,6 @@
     "source": "Backloggd screenshot 1, row 3, column 9 (2026-11-26)"
   },
   {
-    "title": "Forza Horizon 5",
-    "platform": "Unspecified",
-    "ownership": "Unknown",
-    "source": "Backloggd screenshot 1, row 4, column 1 (2026-11-26)"
-  },
-  {
     "title": "Disco Elysium - The Final Cut",
     "platform": "Unspecified",
     "ownership": "Unknown",
@@ -1930,12 +2584,6 @@
     "platform": "Unspecified",
     "ownership": "Unknown",
     "source": "Backloggd screenshot 1, row 4, column 5 (2026-11-26)"
-  },
-  {
-    "title": "Grand Theft Auto VI",
-    "platform": "Unspecified",
-    "ownership": "Unknown",
-    "source": "Backloggd screenshot 2, row 1, column 1 (2026-11-26)"
   },
   {
     "title": "A Hat in Time",
@@ -3102,13 +3750,13 @@
     "source": "https://store.playstation.com/en-us/concept/231486"
   },
   {
-    "title": "FARCRY 6",
+    "title": "Far Cry 6",
     "platform": "PS4",
     "ownership": "PS Plus catalog",
     "source": "https://store.playstation.com/en-us/concept/233961"
   },
   {
-    "title": "FARCRY 6",
+    "title": "Far Cry 6",
     "platform": "PS5",
     "ownership": "PS Plus catalog",
     "source": "https://store.playstation.com/en-us/concept/233961"

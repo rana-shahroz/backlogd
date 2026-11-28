@@ -1,45 +1,55 @@
-"""Export personal PlayStation entries, excluding catalog-only discoveries."""
-import csv,json,shutil,zipfile
+"""Export owned PlayStation titles absent from the reviewed Steam library."""
+import csv,json,shutil,zipfile,re,unicodedata
 from pathlib import Path
-ROOT=Path(__file__).resolve().parents[1];out=ROOT/'exports/playstation-steam';out.mkdir(parents=True,exist_ok=True);(out/'artwork').mkdir(exist_ok=True)
-seed=json.loads((ROOT/'seed.json').read_text())
+ROOT=Path(__file__).resolve().parents[1];out=ROOT/'exports/playstation-steam'
+seed=json.loads((ROOT/'seed.json').read_text());aliases=json.loads((ROOT/'imports/steam-overlap-aliases.json').read_text())
 def personal(c):return c['platform'] in ['PS4','PS5'] and (c.get('source','').startswith('PlayStation screenshot') or c['ownership'] in ['Physical','Bundle code (unredeemed)'])
+def norm(s):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',s).lower())
+steam={norm(g['title']):g for g in seed['games'] if any(c['platform']=='Steam' and c['ownership']!='Not owned' for c in g['copies'])}
 games=sorted([g for g in seed['games'] if any(personal(c) for c in g['copies'])],key=lambda g:g['title'].casefold())
-rows=[]
+# This directory is generated; recreating it prevents excluded old art from entering the new ZIP.
+if out.exists():shutil.rmtree(out)
+(out/'artwork').mkdir(parents=True)
+rows=[];overlaps=[];all_owned=[]
 for g in games:
- copies=[c for c in g['copies'] if personal(c)];cover=Path(g['cover']);target=out/'artwork'/(g['id']+cover.suffix);shutil.copyfile(ROOT/cover,target)
- rows.append({'game_name':g['title'],'game_art':'https://rana-shahroz.github.io/backlogd/'+g['cover'].removeprefix('./'),'art_file':str(target.relative_to(out)),'platforms':'; '.join(sorted(set(c['platform'] for c in copies))),'access_evidence':'; '.join(sorted(set(c['ownership'] for c in copies))),'screenshot_entry':any(c.get('source','').startswith('PlayStation screenshot') for c in copies),'purchase_confirmed':any(c['ownership'] in ['Physical','Bundle code (unredeemed)'] for c in copies),'game_id':g['id']})
+ copies=[c for c in g['copies'] if personal(c)];match=steam.get(norm(aliases.get(g['title'],g['title'])))
+ all_owned.append({'game_name':g['title'],'platforms':'; '.join(sorted(set(c['platform'] for c in copies))),'excluded_from_steam_import':bool(match),'steam_match':match['title'] if match else ''})
+ if match:overlaps.append({'game_name':g['title'],'steam_match':match['title'],'reason':'Reviewed same-game edition alias' if g['title'] in aliases else 'Same game in Steam screenshot library'});continue
+ assert g.get('cover'),g['title']
+ cover=Path(g['cover']);target=out/'artwork'/(g['id']+cover.suffix);shutil.copyfile(ROOT/cover,target)
+ rows.append({'game_name':g['title'],'game_art':'https://rana-shahroz.github.io/backlogd/'+g['cover'].removeprefix('./'),'art_file':str(target.relative_to(out)),'platforms':'; '.join(sorted(set(c['platform'] for c in copies))),'access_evidence':'; '.join(sorted(set(c['ownership'] for c in copies))),'screenshot_entry':any(c.get('source','').startswith('PlayStation screenshot') for c in copies),'purchase_confirmed':True,'game_id':g['id']})
 def write(name,rs,fields):
  with (out/name).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.DictWriter(f,fieldnames=fields,extrasaction='ignore',lineterminator='\n');w.writeheader();w.writerows(rs)
-write('playstation-games.csv',rows,['game_name','game_art'])
-write('playstation-games-details.csv',rows,list(rows[0]))
-screens=[r for r in rows if r['screenshot_entry']];write('screenshot-games.csv',screens,['game_name','game_art'])
-no_plus=[r for r in rows if any(x in r['access_evidence'].split('; ') for x in ['Library access','Physical','Bundle code (unredeemed)'])];write('without-plus-only-entries.csv',no_plus,list(rows[0]))
-(out/'README.txt').write_text(f'''PLAYSTATION LIBRARY EXPORT
+write('playstation-games.csv',rows,['game_name','game_art']);write('playstation-games-details.csv',rows,list(rows[0]));write('all-owned-playstation.csv',all_owned,list(all_owned[0]));write('steam-overlaps.csv',overlaps,['game_name','steam_match','reason'])
+audit=json.loads((ROOT/'imports/playstation-recheck.json').read_text());summary={**audit,'all_owned_playstation_titles':len(games),'excluded_steam_overlaps':len(overlaps),'steam_shortcuts_to_import':len(rows),'steam_match_basis':'187 reviewed Steam screenshot entries; exact normalized title plus four documented same-game edition aliases. PC availability alone is not ownership.'}
+(out/'import-summary.json').write_text(json.dumps(summary,indent=2)+'\n')
+(out/'README.txt').write_text(f'''PLAYSTATION LIBRARY EXPORT — REBUILT 28 NOV 2026
 
-{len(rows)} distinct personal-library titles: {len(screens)} screenshot titles plus physical/code additions not already present. PS4 and PS5 copies are combined into one title. The newly browsed PS Plus catalog is excluded unless the game independently appears in your personal records.
+16 screenshots, {audit['visible_rows']} visible rows, {audit['unique_full_game_titles']} distinct full games after merging PS4/PS5 copies and excluding demo/bonus apps. Including physical/code additions: {len(games)} owned PlayStation titles.
 
-playstation-games.csv: requested two-column export (game_name, game_art HTTPS URL).
-playstation-games-details.csv: local artwork filenames, platform and access evidence.
-screenshot-games.csv: only the {len(screens)} screenshot titles.
-without-plus-only-entries.csv: {len(no_plus)} titles with a no-badge screenshot entry or user-reported physical/code ownership. No badge is NOT proof of purchase; see purchase_confirmed and access_evidence.
-artwork/: actual original-quality cover files, not screenshots. Some covers illustrate the game rather than the precise console edition.
+{len(overlaps)} titles already in your reviewed Steam library are excluded. The default importer adds {len(rows)} PlayStation cards. All screenshot titles count as owned per your instructions, even when they display a PS Plus badge. Catalog-only discoveries are excluded.
 
-STEAM IMPORT
-Steam has no built-in CSV library import. These CSVs are an export/interchange format, not a Steam-native import file. The included import_into_steam.py creates non-Steam shortcuts and installs artwork on macOS and Windows. Read START-HERE.txt for commands. Your existing Steam shortcuts must be merged and backed up, not replaced. A suitable launcher or display-only target must be chosen; this export does not launch console games or grant PC licenses. Artwork retains its original format; some import tools may need PNG/JPEG conversion.
+playstation-games.csv: names and original artwork URLs for the filtered import.
+playstation-games-details.csv: importer input, including bundled artwork paths.
+all-owned-playstation.csv: full owned list before Steam overlap exclusions.
+steam-overlaps.csv: every excluded title and its matching Steam game.
+screenshot-audit.csv: every source row, including demos, bonus apps and repeated rows.
+import-summary.json: exact reconciliation counts.
+artwork/: only covers used by the new filtered import; original-quality art, not crops.
 
-Valve's supported manual route: Games > Add a Non-Steam Game to My Library.
-https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC
+Read START-HERE.txt. Preview first, quit Steam fully, then run with --apply.
+The importer replaces previous Backlogd PlayStation shortcuts with this filtered list. It recognizes our launch URLs plus Backlogd tags or [PlayStation]/[PlayStation5]/[PS5] suffixes. It does not delete arbitrary unrelated shortcuts that happen to use those suffixes. A backup is written before any changes. Your normal Steam games are untouched. Custom art and stable app IDs for retained cards are preserved; unused old artwork is left in place.
 
-No Steam account or installation has been changed by this export.
+Cards open their Backlogd detail pages. They do not grant PC licenses or launch the console game. Run separately on each computer.
 ''')
 for p in (ROOT/'scripts/steam-import').iterdir():
  if p.is_file():shutil.copyfile(p,out/p.name)
+shutil.copyfile(ROOT/'imports/playstation-screenshot-audit.csv',out/'screenshot-audit.csv')
 archive=ROOT/'exports/playstation-steam.zip'
 with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
  for p in sorted(out.rglob('*')):
   if p.is_file():z.write(p,p.relative_to(out.parent))
 assert len({r['game_id'] for r in rows})==len(rows)
-assert all((out/r['art_file']).is_file() for r in rows)
-print(json.dumps({'personal_games':len(rows),'screenshot_games':len(screens),'without_plus_only':len(no_plus),'zip_MB':round(archive.stat().st_size/1e6,1)}))
+assert not {norm(aliases.get(r['game_name'],r['game_name'])) for r in rows}&set(steam)
+print(json.dumps(summary,indent=2))

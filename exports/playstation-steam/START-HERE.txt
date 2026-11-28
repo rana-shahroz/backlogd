@@ -1,40 +1,47 @@
-PLAYSTATION CARDS IN STEAM — macOS and Windows
+REBUILD PLAYSTATION CARDS IN STEAM — macOS and Windows
 
-These are display-only non-Steam shortcuts, not PC licenses. Launching a card opens that game's Backlogd page in your default browser. No console login, Remote Play setup, or API key is needed. The shortcuts are local to each computer; run the import separately on each one.
+This complete replacement imports 106 PlayStation games after excluding 37 Steam overlaps from 143 owned PlayStation titles. 16 screenshots contain 192 rows: 134 distinct full games after combining platform versions and excluding 8 demo/bonus rows and 2 repeats. Physical/code copies add 9 more titles.
 
-1. Install Python 3.10 or newer from https://www.python.org/downloads/ if needed.
-2. Unzip the whole bundle. Keep the artwork folder beside the importer.
+The CSV and ZIP are NEW. Extract into a NEW folder, not over the previous download. All screenshot games, including PS Plus-badged ones, count as owned per your instruction. The separate PS Plus catalog is not imported.
+
+1. Install Python 3.10+ from https://www.python.org/downloads/ if needed.
+2. Extract the whole ZIP. Keep artwork/ beside import_into_steam.py.
 3. Open Terminal (Mac) or PowerShell (Windows) in the extracted playstation-steam folder.
-4. Run the commands below. The first import command previews changes only.
-5. Completely quit Steam (Steam > Quit/Exit, not just close its window).
-6. Run the final --apply command and reopen Steam.
+4. Preview using the commands below; it lists previous imported cards to remove and new cards to add.
+5. Quit Steam completely with Steam > Quit/Exit.
+6. Run the final --apply command, then reopen Steam.
 
-macOS:
+macOS — your confirmed Steam account:
   python3 -m venv .venv
   .venv/bin/python -m pip install -r requirements.txt
-  .venv/bin/python import_into_steam.py
-  .venv/bin/python import_into_steam.py --apply
+  .venv/bin/python import_into_steam.py --account 201236121
+  .venv/bin/python import_into_steam.py --account 201236121 --apply
 
-Windows PowerShell:
+Windows PowerShell — same Steam account:
   py -3 -m venv .venv
   .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-  .\.venv\Scripts\python.exe import_into_steam.py
-  .\.venv\Scripts\python.exe import_into_steam.py --apply
+  .\.venv\Scripts\python.exe import_into_steam.py --account 201236121
+  .\.venv\Scripts\python.exe import_into_steam.py --account 201236121 --apply
 
-The default imports 63 personal-library titles, including those with PS Plus badges. It excludes catalog-only discoveries. For the 24 titles with no-badge screenshot evidence or physical/code ownership, append:
-  --csv without-plus-only-entries.csv
-Use this option for BOTH preview and apply commands if you want that subset. No-badge screenshot evidence alone does not prove purchase.
+Custom Steam location: add --steam-root "path to Steam".
+Multiple profiles: --account selects the numeric userdata folder; the tool does not guess.
 
-Multiple Steam accounts: the tool lists numeric profile folders and stops. Add --account NUMBER to both commands after checking the intended profile. It never guesses between multiple accounts.
-Custom Steam installation: add --steam-root "path to Steam".
+REPLACEMENT SCOPE
+The importer removes and recreates ONLY recognized Backlogd PlayStation web shortcuts. It matches the Backlogd game URL plus the Backlogd tag or [PlayStation], [PlayStation5], [PlayStation 5] or [PS5] suffix (case-insensitive). An unrelated game bearing a similar suffix is preserved. Normal Steam games and unrelated non-Steam shortcuts are untouched. Old unused artwork is left in place. Retained games keep app IDs, custom art and existing tags. Re-running rebuilds the same filtered list without multiplying entries.
 
-Cards have a [PlayStation] suffix and PlayStation/Backlogd tags. Depending on your Steam library layout, use the PlayStation collection/tag filter. Portrait cover art, landscape tile and hero slots use the supplied cover image; landscape slots may be letterboxed or cropped by Steam. Existing shortcut names, categories and custom artwork are preserved. Re-running skips previously imported cards.
+FIND THE CARDS
+Search [PlayStation] in Steam's left library search box. Steam may initially place the cards in Uncategorized. To create a collection: click the first search result, Shift-click the last, right-click > Add selected to > New collection > PlayStation.
 
-Undo: quit Steam. The importer prints a timestamped backup folder beside config/shortcuts.vdf. Restore its shortcuts.vdf to the parent config folder. If the backup has no shortcuts.vdf, there was no previous file; remove the newly created config/shortcuts.vdf instead. This restores the complete pre-import shortcut list, so do not use it if you need shortcuts added after that backup without merging first. created-artwork.txt lists only images this import created; those may be removed after restoring.
+WHAT PLAY DOES
+These are display-only non-Steam shortcuts. Play opens the game's Backlogd page in your browser. They do not grant PC licenses or launch PS5 games. Run the import separately on each computer; Steam does not automatically sync these local shortcuts.
 
-Validation: tested with synthetic Steam profiles for both OS layouts, merging an existing shortcut, repeat imports, UTF-8 titles and artwork preservation. Actual Steam client rendering/launch still needs a check on your machines.
+UNDO
+Quit Steam. The importer prints a timestamped backup folder beside config/shortcuts.vdf. Restore its shortcuts.vdf to the parent config folder. If none exists in the backup, there was no previous shortcut file; remove the newly created config/shortcuts.vdf instead. This restores the entire pre-import list, so it also reverses shortcuts added after that backup. removed-shortcuts.txt lists replaced cards; created-artwork.txt lists only images created during this run.
 
-Technical references:
-https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC
-https://github.com/ValvePython/vdf
-https://github.com/DavidoTek/ProtonUp-Qt/blob/main/pupgui2/steamutil.py
+AUDIT FILES
+all-owned-playstation.csv: all 143 titles before Steam filtering.
+steam-overlaps.csv: the 37 excluded titles and exact Steam matches (including reviewed edition aliases).
+screenshot-audit.csv: every source row, including excluded demos and bonus content.
+playstation-games-details.csv: the 106 rows imported by default.
+
+Tested with temporary Steam profiles for macOS and Windows, old-import replacement, preservation of unrelated shortcuts and artwork, repeat runs, backups, active-Steam refusal and changed-file protection. Check rendering and launching in your actual Steam client after importing.

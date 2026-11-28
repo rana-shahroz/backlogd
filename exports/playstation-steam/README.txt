@@ -1,17 +1,18 @@
-PLAYSTATION LIBRARY EXPORT
+PLAYSTATION LIBRARY EXPORT — REBUILT 28 NOV 2026
 
-63 distinct personal-library titles: 53 screenshot titles plus physical/code additions not already present. PS4 and PS5 copies are combined into one title. The newly browsed PS Plus catalog is excluded unless the game independently appears in your personal records.
+16 screenshots, 192 visible rows, 134 distinct full games after merging PS4/PS5 copies and excluding demo/bonus apps. Including physical/code additions: 143 owned PlayStation titles.
 
-playstation-games.csv: requested two-column export (game_name, game_art HTTPS URL).
-playstation-games-details.csv: local artwork filenames, platform and access evidence.
-screenshot-games.csv: only the 53 screenshot titles.
-without-plus-only-entries.csv: 24 titles with a no-badge screenshot entry or user-reported physical/code ownership. No badge is NOT proof of purchase; see purchase_confirmed and access_evidence.
-artwork/: actual original-quality cover files, not screenshots. Some covers illustrate the game rather than the precise console edition.
+37 titles already in your reviewed Steam library are excluded. The default importer adds 106 PlayStation cards. All screenshot titles count as owned per your instructions, even when they display a PS Plus badge. Catalog-only discoveries are excluded.
 
-STEAM IMPORT
-Steam has no built-in CSV library import. These CSVs are an export/interchange format, not a Steam-native import file. The included import_into_steam.py creates non-Steam shortcuts and installs artwork on macOS and Windows. Read START-HERE.txt for commands. Your existing Steam shortcuts must be merged and backed up, not replaced. A suitable launcher or display-only target must be chosen; this export does not launch console games or grant PC licenses. Artwork retains its original format; some import tools may need PNG/JPEG conversion.
+playstation-games.csv: names and original artwork URLs for the filtered import.
+playstation-games-details.csv: importer input, including bundled artwork paths.
+all-owned-playstation.csv: full owned list before Steam overlap exclusions.
+steam-overlaps.csv: every excluded title and its matching Steam game.
+screenshot-audit.csv: every source row, including demos, bonus apps and repeated rows.
+import-summary.json: exact reconciliation counts.
+artwork/: only covers used by the new filtered import; original-quality art, not crops.
 
-Valve's supported manual route: Games > Add a Non-Steam Game to My Library.
-https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC
+Read START-HERE.txt. Preview first, quit Steam fully, then run with --apply.
+The importer replaces previous Backlogd PlayStation shortcuts with this filtered list. It recognizes our launch URLs plus Backlogd tags or [PlayStation]/[PlayStation5]/[PS5] suffixes. It does not delete arbitrary unrelated shortcuts that happen to use those suffixes. A backup is written before any changes. Your normal Steam games are untouched. Custom art and stable app IDs for retained cards are preserved; unused old artwork is left in place.
 
-No Steam account or installation has been changed by this export.
+Cards open their Backlogd detail pages. They do not grant PC licenses or launch the console game. Run separately on each computer.

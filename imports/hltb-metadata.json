@@ -457,7 +457,7 @@
     },
     "hltbUrl": "https://howlongtobeat.com/game/83146",
     "hltbChecked": "2026-11-27",
-    "hltbSourceTitle": "God of War: Ragnar\u00f6k"
+    "hltbSourceTitle": "God of War: Ragnarök"
   },
   "library-grim-dawn": {
     "hltb": {
@@ -4687,7 +4687,7 @@
     },
     "hltbUrl": "https://howlongtobeat.com/game/130447",
     "hltbChecked": "2026-11-27",
-    "hltbSourceTitle": "Umamusume: Pretty Derby \u2013 Party Dash"
+    "hltbSourceTitle": "Umamusume: Pretty Derby – Party Dash"
   },
   "library-under-the-waves": {
     "hltb": {
@@ -5168,5 +5168,15 @@
     "hltbUrl": "https://howlongtobeat.com/game/10477",
     "hltbChecked": "2026-11-27",
     "hltbSourceTitle": "Tomb Raider: Legend"
+  },
+  "library-far-cry-6": {
+    "hltb": {
+      "main": 25.1,
+      "extra": 42.0,
+      "complete": 65.6
+    },
+    "hltbUrl": "https://howlongtobeat.com/game/80870",
+    "hltbChecked": "2026-11-27",
+    "hltbSourceTitle": "Far Cry 6"
   }
 }
