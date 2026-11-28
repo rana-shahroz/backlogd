@@ -57,11 +57,11 @@ export function mergeGames(existing,incoming,removeSamples=false){
 
 // Explicit reviewed-library upgrade: preserve personal work, discard only untouched demo entries.
 export function mergeCurated(existing, incoming){
- const titleKey=s=>s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');
+ const titleKey=s=>s.replace(/^farcry /i,'far cry ').toLowerCase().normalize('NFKD').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
  const personal=g=>g.status!=='Backlog'||g.rating!=null||g.notes||g.playthroughs.length||g.collections.length||g.purchaseYear!=null;
  const result=incoming.map(g=>structuredClone(g));
  for(const old of existing){
-  const found=result.find(g=>g.id===old.id||(g.appid&&g.appid===old.appid)||titleKey(g.title)===titleKey(old.title));
+  const found=result.find(g=>g.id===old.id)||result.find(g=>g.appid&&g.appid===old.appid)||result.find(g=>titleKey(g.title)===titleKey(old.title));
   if(!found){if(!old.sample||personal(old))result.push(structuredClone(old));continue;}
   if(!old.sample){for(const c of old.copies)if(!found.copies.some(x=>x.platform===c.platform&&x.ownership===c.ownership&&x.edition===c.edition&&x.bundle===c.bundle))found.copies.push(structuredClone(c));}
   if(!old.sample||personal(old)){
@@ -90,13 +90,21 @@ export function enrichMetadata(existing,incoming){
 
 // One-time user-requested status reset plus replace only old bundled artwork.
 export function upgradePresentation(existing,incoming,resetStatuses=false){
- const key=s=>s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g,'');
+ const key=s=>s.toLowerCase().normalize('NFKD').replace(/&/g,' and ').replace(/[^a-z0-9]+/g,' ').trim();
  return existing.map(old=>{
-  const g=structuredClone(old),source=incoming.find(x=>x.id===g.id||(x.appid&&x.appid===g.appid)||key(x.title)===key(g.title));
+  const g=structuredClone(old),source=incoming.find(x=>x.id===g.id)||incoming.find(x=>x.appid&&x.appid===g.appid)||incoming.find(x=>key(x.title)===key(g.title));
   if(resetStatuses){
    if(g.status!=='Completed 100%'&&g.status!=='Wishlist')g.status=g.status==='Finished'||source?.status==='Finished'?'Finished':'Backlog';
   }
   if(source&&g.title==="ZERO PARADOX: Director's Cut")g.title=source.title;
+  // Apply the user's owned-library correction without resetting personal progress.
+  const screenshotCopy=c=>['PS4','PS5'].includes(c.platform)&&c.source?.startsWith('PlayStation screenshot');
+  const ownedCopies=source?.copies.filter(c=>screenshotCopy(c)&&c.ownership==='Digital')||[];
+  if(ownedCopies.length){
+   g.copies=[...g.copies.filter(c=>!screenshotCopy(c)),...structuredClone(ownedCopies)];
+   g.importNotes=source.importNotes;
+   g.sources=[...new Set([...g.sources,...source.sources])];
+  }
   if(source&&(!g.cover||/^\.?\/?assets\/(library|covers)\//.test(g.cover))){g.cover=source.cover;g.sources=[...new Set([...g.sources,...source.sources.filter(x=>/artwork/i.test(x))])];}
   return g;
  });

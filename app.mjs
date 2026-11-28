@@ -104,6 +104,12 @@ $('#load-curated').onclick=()=>{try{localStorage.setItem(KEY+'-before-curated-im
 window.addEventListener('storage',evt=>{if(evt.key===KEY){try{library=normalizeLibrary(JSON.parse(evt.newValue));render();toast('Library updated from another tab.');}catch{toast('Another tab changed storage. Export a backup before refreshing.');}}});
 try{const savedSort=localStorage.getItem('backlogd-sort');if([...$('#sort').options].some(o=>o.value===savedSort))$('#sort').value=savedSort;}catch{}
 if(!storageRecovery){const reset=localStorage.getItem(PRESENTATION)!=='done';const base=reset?mergeCurated(library.games,normalizeLibrary(seed).games):library.games;const enriched=upgradePresentation(enrichMetadata(base,normalizeLibrary(seed).games),normalizeLibrary(seed).games,reset);if(JSON.stringify(enriched)!==JSON.stringify(library.games)){if(reset)localStorage.setItem(KEY+'-before-presentation-v2',JSON.stringify(library));if(persist({version:1,games:enriched}))localStorage.setItem(PRESENTATION,'done');}else localStorage.setItem(PRESENTATION,'done');}
+// Reconcile the completed PS screenshot set once, retaining personal edits.
+if(!storageRecovery&&localStorage.getItem('backlogd-ps-review')!==seed.datasetRevision){
+ const reviewed=normalizeLibrary(seed).games;
+ const merged=upgradePresentation(mergeCurated(library.games,reviewed),reviewed);
+ if(persist({version:1,games:merged}))localStorage.setItem('backlogd-ps-review',seed.datasetRevision);
+}
 render();
 
 // Stable links for exported personal-library shortcuts.
