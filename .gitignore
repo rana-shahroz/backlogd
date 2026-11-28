@@ -12,3 +12,5 @@ imports/raw/
 Screenshot*.png
 
 __pycache__/
+
+exports/playstation-steam/artwork/

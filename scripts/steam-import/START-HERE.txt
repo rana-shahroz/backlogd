@@ -1,0 +1,40 @@
+PLAYSTATION CARDS IN STEAM — macOS and Windows
+
+These are display-only non-Steam shortcuts, not PC licenses. Launching a card opens that game's Backlogd page in your default browser. No console login, Remote Play setup, or API key is needed. The shortcuts are local to each computer; run the import separately on each one.
+
+1. Install Python 3.10 or newer from https://www.python.org/downloads/ if needed.
+2. Unzip the whole bundle. Keep the artwork folder beside the importer.
+3. Open Terminal (Mac) or PowerShell (Windows) in the extracted playstation-steam folder.
+4. Run the commands below. The first import command previews changes only.
+5. Completely quit Steam (Steam > Quit/Exit, not just close its window).
+6. Run the final --apply command and reopen Steam.
+
+macOS:
+  python3 -m venv .venv
+  .venv/bin/python -m pip install -r requirements.txt
+  .venv/bin/python import_into_steam.py
+  .venv/bin/python import_into_steam.py --apply
+
+Windows PowerShell:
+  py -3 -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+  .\.venv\Scripts\python.exe import_into_steam.py
+  .\.venv\Scripts\python.exe import_into_steam.py --apply
+
+The default imports 63 personal-library titles, including those with PS Plus badges. It excludes catalog-only discoveries. For the 24 titles with no-badge screenshot evidence or physical/code ownership, append:
+  --csv without-plus-only-entries.csv
+Use this option for BOTH preview and apply commands if you want that subset. No-badge screenshot evidence alone does not prove purchase.
+
+Multiple Steam accounts: the tool lists numeric profile folders and stops. Add --account NUMBER to both commands after checking the intended profile. It never guesses between multiple accounts.
+Custom Steam installation: add --steam-root "path to Steam".
+
+Cards have a [PlayStation] suffix and PlayStation/Backlogd tags. Depending on your Steam library layout, use the PlayStation collection/tag filter. Portrait cover art, landscape tile and hero slots use the supplied cover image; landscape slots may be letterboxed or cropped by Steam. Existing shortcut names, categories and custom artwork are preserved. Re-running skips previously imported cards.
+
+Undo: quit Steam. The importer prints a timestamped backup folder beside config/shortcuts.vdf. Restore its shortcuts.vdf to the parent config folder. If the backup has no shortcuts.vdf, there was no previous file; remove the newly created config/shortcuts.vdf instead. This restores the complete pre-import shortcut list, so do not use it if you need shortcuts added after that backup without merging first. created-artwork.txt lists only images this import created; those may be removed after restoring.
+
+Validation: tested with synthetic Steam profiles for both OS layouts, merging an existing shortcut, repeat imports, UTF-8 titles and artwork preservation. Actual Steam client rendering/launch still needs a check on your machines.
+
+Technical references:
+https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC
+https://github.com/ValvePython/vdf
+https://github.com/DavidoTek/ProtonUp-Qt/blob/main/pupgui2/steamutil.py
